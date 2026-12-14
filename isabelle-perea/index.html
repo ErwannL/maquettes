@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isabelle Perea</title>
+<meta name="claude:search" content="Maquette de site vitrine pour un cabinet de thérapie bien-être : accueil illustré, accompagnements proposés, déroulé d'une séance et coordonnées avec bouton de prise de rendez-vous. Proposition de design pour un indépendant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#14262e;--deep:#163a4a;--soft:#e7f0f2;--acc:#ffc978;--on:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Lexend',Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+a{color:inherit}
+.strip{background:#111;color:#fff;font-size:13px;text-align:center;padding:7px 16px}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px max(5vw,16px);background:var(--deep);color:var(--on)}
+nav b{font-family:'Lexend',Georgia,serif;font-size:20px;font-weight:600}
+nav span{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+nav span a{text-decoration:none;opacity:.85}
+.hero{background:var(--deep);color:var(--on);padding-top:8px;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5.2vw,54px)}
+.hero p{font-size:18px;max-width:34em;opacity:.92}
+.kick{font-size:15px;opacity:.8;margin-bottom:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 34px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--acc);color:var(--deep);font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--on);border:1.5px solid currentColor}
+.art svg{display:block;width:100%;height:auto}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--soft);border-radius:18px;padding:22px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{margin:0;font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;counter-reset:s}
+.steps div{border-top:2px solid var(--deep);padding-top:16px}
+.steps b{display:block;font-family:'Lexend',Georgia,serif;font-size:22px;margin-bottom:6px}
+.about{background:var(--soft)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);align-items:center}
+.photo{aspect-ratio:4/5;border-radius:24px;background:var(--deep);color:var(--on);display:grid;place-items:center;text-align:center;padding:20px;font-size:14px;opacity:.9}
+.contact{background:var(--deep);color:var(--on)}
+.contact .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;align-items:start}
+.big{font-family:'Lexend',Georgia,serif;font-size:clamp(26px,3.4vw,36px)}
+footer{background:var(--deep);color:var(--on);opacity:.75;font-size:13px;padding:18px max(5vw,16px);border-top:1px solid color-mix(in srgb,var(--on) 20%,transparent)}
+@media(max-width:760px){.hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}.art{order:-1}.photo{aspect-ratio:16/9}}
+</style>
+</head>
+<body>
+<div class="strip">Maquette proposée par Erwann, développeur web à La Valette-du-Var · textes et photos provisoires</div>
+<nav><b>Isabelle Perea</b><span><a href="#accompagnements">Accompagnements</a><a href="#seance">La séance</a><a href="#contact">Contact</a></span></nav>
+<section class="band hero"><div class="wrap">
+<div>
+<div class="kick">Sophrologue à Toulon</div>
+<h1>Isabelle Perea</h1>
+<p>Je vous reçois en séance individuelle à Toulon (17 avenue Vauban) pour apprendre à mieux gérer le stress, retrouver le sommeil et avancer plus sereinement.</p>
+<div class="btns"><a class="btn" href="#contact">Prendre rendez-vous</a><a class="btn ghost" href="#contact">06 46 34 69 03</a></div>
+</div>
+<div class="art"><svg viewBox="0 0 600 470" role="img" aria-label="Lever de soleil sur la mer et les collines du Var">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6f86"/><stop offset="1" stop-color="#f6c98e"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f8aa0"/><stop offset="1" stop-color="#163a4a"/></linearGradient>
+<clipPath id="c"><rect width="600" height="470" rx="28"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="600" height="470" fill="url(#sk)"/>
+<circle cx="390" cy="285" r="78" fill="#ffd9a0"/><circle cx="390" cy="285" r="58" fill="#ffe9c4"/>
+<path d="M0 250 C90 200 170 215 250 245 C320 270 360 240 430 225 C500 210 560 230 600 245 V320 H0Z" fill="#7aa9b5" opacity=".75"/>
+<path d="M0 285 C70 255 140 262 210 282 C260 296 300 292 340 300 V320 H0Z" fill="#4f8597"/>
+<rect y="300" width="600" height="170" fill="url(#sea)"/>
+<g stroke="#ffe3b8" stroke-linecap="round" stroke-width="4" opacity=".8"><path d="M340 322h100M325 344h130M352 366h76M370 390h40"/></g>
+<g stroke="#a9d3dc" stroke-linecap="round" stroke-width="3" opacity=".45"><path d="M40 360h90M90 400h120M470 420h90M480 360h60"/></g>
+<path d="M0 470 V430 C80 410 150 420 220 438 C260 448 300 470 300 470Z" fill="#0f2b37"/>
+<path d="M118 300 C120 270 126 245 140 222" stroke="#0f2b37" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="140" cy="214" rx="62" ry="20" fill="#0f2b37"/><ellipse cx="128" cy="206" rx="40" ry="12" fill="#1d4554"/>
+</g></svg></div>
+</div></section>
+<section class="band" id="accompagnements"><div class="wrap">
+<h2>Ce que la sophrologie peut vous apporter</h2>
+<div class="grid"><div class="card"><h3>Gestion du stress</h3><p>Des exercices de respiration et de relâchement à refaire seul, chez vous ou au travail.</p></div><div class="card"><h3>Sommeil</h3><p>Apprendre à ralentir le soir et retrouver des nuits plus calmes.</p></div><div class="card"><h3>Préparation mentale</h3><p>Examens, permis, compétition, prise de parole : arriver serein le jour J.</p></div><div class="card"><h3>Confiance en soi</h3><p>Mieux se connaître et oser avancer sur ses projets.</p></div></div>
+</div></section>
+<section class="band about"><div class="wrap">
+<div class="photo">Emplacement pour votre photo<br>(cabinet ou portrait)</div>
+<div><h2>Qui suis-je ?</h2><p>Ici, quelques lignes pour vous présenter : votre parcours, votre formation et ce qui vous a amené à ce métier. C'est souvent la partie la plus lue du site.</p></div>
+</div></section>
+<section class="band" id="seance"><div class="wrap">
+<h2>Comment se passe une séance</h2>
+<div class="steps"><div><b>Un premier échange</b>On fait le point sur ce qui vous amène et vos attentes.</div><div><b>La pratique</b>Respiration, détente musculaire et visualisation, assis et habillé.</div><div><b>Chez vous</b>Vous repartez avec des exercices simples pour pratiquer entre les séances.</div></div>
+</div></section>
+<section class="band contact" id="contact"><div class="wrap">
+<div><h2>Prendre rendez-vous</h2><p>Séances sur rendez-vous au cabinet à Toulon (17 avenue Vauban).</p></div>
+<div><div class="big">06 46 34 69 03</div><p>Appel ou SMS</p></div>
+<div><a class="btn" href="#contact">Réserver en ligne</a><p style="font-size:14px;opacity:.8">Le bouton ouvrira votre agenda en ligne.</p></div>
+</div></section>
+<footer>Isabelle Perea · Sophrologue à Toulon · Mentions légales</footer>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Katy Rignanese</title>
+<meta name="claude:search" content="Maquette de site vitrine pour un cabinet de thérapie bien-être : accueil illustré, accompagnements proposés, déroulé d'une séance et coordonnées avec bouton de prise de rendez-vous. Proposition de design pour un indépendant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#1c2a1f;--deep:#23472f;--soft:#eef3e6;--acc:#f2b33d;--on:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Young Serif',Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+a{color:inherit}
+.strip{background:#111;color:#fff;font-size:13px;text-align:center;padding:7px 16px}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px max(5vw,16px);background:var(--deep);color:var(--on)}
+nav b{font-family:'Young Serif',Georgia,serif;font-size:20px;font-weight:400}
+nav span{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+nav span a{text-decoration:none;opacity:.85}
+.hero{background:var(--deep);color:var(--on);padding-top:8px;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5.2vw,54px)}
+.hero p{font-size:18px;max-width:34em;opacity:.92}
+.kick{font-size:15px;opacity:.8;margin-bottom:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 34px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--acc);color:var(--deep);font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--on);border:1.5px solid currentColor}
+.art svg{display:block;width:100%;height:auto}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--soft);border-radius:18px;padding:22px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{margin:0;font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;counter-reset:s}
+.steps div{border-top:2px solid var(--deep);padding-top:16px}
+.steps b{display:block;font-family:'Young Serif',Georgia,serif;font-size:22px;margin-bottom:6px}
+.about{background:var(--soft)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);align-items:center}
+.photo{aspect-ratio:4/5;border-radius:24px;background:var(--deep);color:var(--on);display:grid;place-items:center;text-align:center;padding:20px;font-size:14px;opacity:.9}
+.contact{background:var(--deep);color:var(--on)}
+.contact .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;align-items:start}
+.big{font-family:'Young Serif',Georgia,serif;font-size:clamp(26px,3.4vw,36px)}
+footer{background:var(--deep);color:var(--on);opacity:.75;font-size:13px;padding:18px max(5vw,16px);border-top:1px solid color-mix(in srgb,var(--on) 20%,transparent)}
+@media(max-width:760px){.hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}.art{order:-1}.photo{aspect-ratio:16/9}}
+</style>
+</head>
+<body>
+<div class="strip">Maquette proposée par Erwann, développeur web à La Valette-du-Var · textes et photos provisoires</div>
+<nav><b>Katy Rignanese</b><span><a href="#accompagnements">Accompagnements</a><a href="#seance">La séance</a><a href="#contact">Contact</a></span></nav>
+<section class="band hero"><div class="wrap">
+<div>
+<div class="kick">Naturopathe à Bandol</div>
+<h1>Katy Rignanese</h1>
+<p>Je vous accompagne à Bandol pour faire le point sur votre hygiène de vie et retrouver de l&#x27;énergie, avec des conseils simples et adaptés à votre quotidien.</p>
+<div class="btns"><a class="btn" href="#contact">Prendre rendez-vous</a><a class="btn ghost" href="#contact">07 61 69 75 58</a></div>
+</div>
+<div class="art"><svg viewBox="0 0 600 470" role="img" aria-label="Branche de feuilles et plantes au soleil">
+<defs><linearGradient id="nb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e6b8"/><stop offset="1" stop-color="#e6efd6"/></linearGradient><clipPath id="c"><rect width="600" height="470" rx="28"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="600" height="470" fill="url(#nb)"/>
+<circle cx="440" cy="130" r="70" fill="#f2b33d" opacity=".85"/>
+<path d="M0 360 C120 320 220 340 330 365 C430 388 520 360 600 345 V470 H0Z" fill="#9cb98a"/>
+<path d="M0 410 C140 380 260 400 380 420 C470 435 540 425 600 415 V470 H0Z" fill="#4d7a52"/>
+<path d="M150 470 C170 360 210 250 300 140" stroke="#23472f" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g fill="#3e6b45"><path d="M300 140 c30 -40 80 -40 100 -30 c-20 30 -60 50 -100 30z"/><path d="M262 205 c-40 -30 -90 -20 -110 0 c30 25 75 30 110 0z"/><path d="M240 250 c35 -35 90 -35 110 -20 c-25 30 -70 45 -110 20z"/><path d="M205 320 c-45 -20 -95 -5 -110 20 c35 18 80 15 110 -20z"/><path d="M195 345 c40 -30 95 -25 112 -5 c-30 25 -78 32 -112 5z"/></g>
+<g fill="#6f9a5d"><path d="M285 170 c25 -30 60 -32 75 -24 c-15 22 -45 36 -75 24z"/><path d="M222 290 c-35 -20 -75 -12 -88 5 c28 18 62 18 88 -5z"/></g>
+<g fill="#d9534f"><circle cx="330" cy="300" r="9"/><circle cx="348" cy="292" r="9"/><circle cx="338" cy="316" r="9"/></g>
+<path d="M440 470 v-60 M440 420 c-20 -20 -38 -18 -46 -10 M440 432 c18 -22 36 -22 46 -14" stroke="#23472f" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g></svg></div>
+</div></section>
+<section class="band" id="accompagnements"><div class="wrap">
+<h2>Mes accompagnements</h2>
+<div class="grid"><div class="card"><h3>Bilan de vitalité</h3><p>Un premier rendez-vous complet pour faire le point sur votre hygiène de vie.</p></div><div class="card"><h3>Alimentation</h3><p>Des repères simples et adaptés à votre quotidien, sans régime strict.</p></div><div class="card"><h3>Fatigue et stress</h3><p>Retrouver de l&#x27;énergie grâce au sommeil, au mouvement et à la détente.</p></div><div class="card"><h3>Plantes et saisons</h3><p>Des conseils pour accompagner chaque saison en douceur.</p></div></div>
+</div></section>
+<section class="band about"><div class="wrap">
+<div class="photo">Emplacement pour votre photo<br>(cabinet ou portrait)</div>
+<div><h2>Qui suis-je ?</h2><p>Ici, quelques lignes pour vous présenter : votre parcours, votre formation et ce qui vous a amené à ce métier. C'est souvent la partie la plus lue du site.</p></div>
+</div></section>
+<section class="band" id="seance"><div class="wrap">
+<h2>Comment se passe une séance</h2>
+<div class="steps"><div><b>Le bilan</b>On échange longuement sur vos habitudes, votre rythme et vos objectifs.</div><div><b>Votre programme</b>Vous recevez des conseils écrits, concrets et progressifs.</div><div><b>Le suivi</b>Un rendez-vous quelques semaines plus tard pour ajuster ensemble.</div></div>
+</div></section>
+<section class="band contact" id="contact"><div class="wrap">
+<div><h2>Prendre rendez-vous</h2><p>Séances sur rendez-vous au cabinet à Bandol.</p></div>
+<div><div class="big">07 61 69 75 58</div><p>Appel ou SMS</p></div>
+<div><a class="btn" href="#contact">Réserver en ligne</a><p style="font-size:14px;opacity:.8">Le bouton ouvrira votre agenda en ligne.</p></div>
+</div></section>
+<footer>Katy Rignanese · Naturopathe à Bandol · Mentions légales</footer>
+</body>
+</html>
