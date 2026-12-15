@@ -4,124 +4,128 @@
 <meta name="robots" content="noindex">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Domaine de l&#x27;Allamande · Vins de Provence à Cuers</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>:root{--paper:#fbf8f2;--ink:#231d1a;--line:#e6dccd;--soft:#f3ece0;--deep:#2e3a26;--acc:#d2a24c;--onacc:#1d1410;--acc2:#6b7f3a;--sky1:#f4c99a;--sky2:#e9a27a;--sun:#f8e3b5;--hill1:#a3a36a;--hill2:#6e7a45;--row:#3f4a28;--cypress:#2f3a22;--house:#efe3cf;--roof:#b8653f}
-:root{color-scheme:light}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.65 'Inter',system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em}
-a{color:inherit}img,svg{display:block;max-width:100%}
-.strip{background:#111;color:#eee;font-size:12.5px;text-align:center;padding:7px 16px}
-.wrap{max-width:1160px;margin:0 auto}.band{padding:clamp(56px,8vw,110px) max(5vw,18px)}
-nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px max(5vw,18px);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .logo{white-space:nowrap;font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;font-weight:700;text-decoration:none;letter-spacing:.02em}
-nav .links{display:flex;gap:22px;align-items:center;font-size:14.5px}nav .links a{text-decoration:none;opacity:.8}nav .links a:hover{opacity:1}
-.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}.lang button{border:0;background:none;padding:5px 11px;font:600 12.5px Inter,sans-serif;cursor:pointer;color:var(--ink)}.lang button.on{background:var(--ink);color:var(--paper)}
-.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15.5px;transition:transform .15s}
-.cta:hover{transform:translateY(-1px)}.cta.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
-.hero{background:var(--deep);color:#fff;padding:clamp(40px,6vw,80px) max(5vw,18px) 0;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:end}
-.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:12.5px;font-weight:600;opacity:.75;margin-bottom:18px}
-.hero h1{font-size:clamp(46px,7vw,86px)}.hero h1 em{font-style:italic;color:var(--sun)}
-.hero p.lead{font-size:19px;max-width:30em;opacity:.88;margin:22px 0 30px}
-.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,80px)}.hero .cta.ghost{color:#fff}
-.hero .art{border-radius:220px 220px 0 0;overflow:hidden;align-self:end}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
-.facts div{background:var(--paper);padding:26px max(2vw,14px);text-align:center}.facts b{display:block;font-family:'Cormorant Garamond',serif;font-size:38px;line-height:1;color:var(--acc2)}.facts span{font-size:13.5px;opacity:.7}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
-h2{font-size:clamp(36px,4.6vw,56px);margin-bottom:18px}.sub{font-size:18px;opacity:.78;max-width:36em}
-.quote{font-family:'Cormorant Garamond',serif;font-size:28px;line-height:1.3;font-style:italic;border-left:2px solid var(--acc);padding-left:22px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:10px}
-.card .tag{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:600;color:var(--acc2)}
-.card h3{font-size:28px}.card .price{font-weight:700;font-size:18px;margin-top:auto}
-.bottle{height:120px;display:flex;align-items:end;justify-content:center;background:var(--soft);border-radius:12px;margin-bottom:6px}
-.qty{display:flex;align-items:center;gap:10px}.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;cursor:pointer}.qty output{min-width:22px;text-align:center;font-weight:700}
-.alt{background:var(--soft)}
-.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px);box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
-.panel h3{font-size:30px;margin-bottom:6px}
-label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;opacity:.8}
-input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.slots{display:flex;gap:8px;flex-wrap:wrap}.slots button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font:600 14px Inter,sans-serif}.slots button.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}.slots button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
-.ok{display:none;margin-top:16px;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,var(--acc) 12%,#fff);font-size:15px}.ok.show{display:block}
-.total{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:26px;padding:18px 22px;border-radius:16px;background:var(--deep);color:#fff}
-.total b{font-size:22px}
-.how{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}.how div{counter-increment:s;padding-top:16px;border-top:1px solid var(--line)}.how div::before{content:"0" counter(s);font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--acc2);display:block}
-.estimate{font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:var(--acc2)}
-footer{background:var(--deep);color:#fff;padding:50px max(5vw,18px)}footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}footer h3{font-size:30px}footer p{opacity:.8;margin:6px 0}
-.note{font-size:13px;opacity:.6;margin-top:10px}
-@media(max-width:520px){nav .links>.cta{display:none}}
-@media(max-width:860px){.hero .wrap,.split,footer .wrap{grid-template-columns:1fr}.grid3,.how{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,1fr)}nav .links a:not(.cta){display:none}.hero .art{max-width:520px}}
+<title>Domaine de l'Allamande · Vins de Cuers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
+.mq{position:fixed;left:14px;bottom:14px;z-index:60;pointer-events:none}.mq span{display:block;pointer-events:auto;max-width:min(440px,80vw)!important;text-align:left!important;background:#111;color:#eee;font:500 11.5px/1.3 system-ui,sans-serif;letter-spacing:.02em;padding:8px 14px;border-radius:2px;max-width:92vw;text-align:center}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s cubic-bezier(.2,.7,.1,1),transform 1.1s cubic-bezier(.2,.7,.1,1)}.rv.in{opacity:1;transform:none}
+.ph{background-size:cover;background-position:center}
+.marq{overflow:hidden;white-space:nowrap}.marq div{display:inline-block;animation:mq 38s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.grain:after{content:"";position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(4) infinite}
+@keyframes gr{50%{transform:translate(3%,-4%)}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.marq div,.grain:after{animation:none}}
 
-.chat .log{height:260px;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:16px;background:var(--soft);border-radius:14px;margin:14px 0}
-.msg{max-width:85%;padding:10px 14px;border-radius:14px 14px 14px 4px;background:#fff;font-size:15px;border:1px solid var(--line)}
-.msg.me{align-self:flex-end;background:var(--deep);color:#fff;border-color:var(--deep);border-radius:14px 14px 4px 14px}
-.chat .qs{display:flex;gap:8px;flex-wrap:wrap}.chat .qs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;cursor:pointer;font:500 13.5px Inter,sans-serif}
+:root{--paper:#eef0e6;--ink:#1c2118;--mute:#5f6a55;--ox:#4a5d23;--line:#1c211833}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+.serif{font-family:'Fraunces',Georgia,serif;font-weight:400}
+header.top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:22px 4vw;color:#f6efe4;mix-blend-mode:difference}
+header.top nav{display:flex;gap:34px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.lang button{background:none;border:0;cursor:pointer;opacity:.5;font-size:13px;letter-spacing:.14em}.lang button.on{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.hero{position:relative;height:100svh;min-height:640px;color:#f6efe4;overflow:hidden}
+.hero .ph{position:absolute;inset:0;transform:scale(1.08);animation:kb 18s ease-out forwards;background-color:#4a3a28}
+@keyframes kb{to{transform:scale(1)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,14,8,.35),rgba(20,14,8,.05) 40%,rgba(20,14,8,.65))}
+.hero .meta{position:absolute;z-index:2;top:110px;left:4vw;right:4vw;display:flex;justify-content:space-between;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
+.hero h1{position:absolute;z-index:2;left:3vw;right:3vw;bottom:5vh;font-size:clamp(84px,17.5vw,300px);line-height:.82;letter-spacing:-.035em}
+.hero h1 i{display:block;font-size:.34em;letter-spacing:-.01em;margin:0 0 .25em .12em;line-height:1}
+.intro{display:grid;grid-template-columns:1fr 2fr;gap:6vw;padding:16vh 4vw 12vh;border-bottom:1px solid var(--line)}
+.lbl{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.intro p.big{font-size:clamp(30px,3.6vw,54px);line-height:1.12;letter-spacing:-.01em}
+.intro p.big em{color:var(--ox)}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.nums div{padding:5vh 4vw 6vh;border-right:1px solid var(--line)}.nums div:last-child{border:0}
+.nums b{display:block;font:400 clamp(56px,7vw,110px)/1 'Fraunces',serif;letter-spacing:-.03em}
+.nums span{font-size:14px;color:var(--mute)}
+.marq{border-bottom:1px solid var(--line);padding:3vh 0;font:400 clamp(40px,6vw,92px)/1 'Fraunces',serif;font-style:italic}
+.marq span{padding:0 .5em}.marq span:nth-child(even){color:var(--ox);font-style:normal}
+.chap{display:flex;justify-content:space-between;align-items:baseline;padding:14vh 4vw 6vh}
+.chap h2{font-size:clamp(64px,10vw,170px);line-height:.88;letter-spacing:-.035em}
+.chap .n{font:400 18px 'Fraunces',serif}
+.wines{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.wine{border-right:1px solid var(--line);padding:4vh 2.6vw 5vh;display:flex;flex-direction:column}.wine:last-child{border-right:0}
+.wine .ph{aspect-ratio:3/4;margin-bottom:28px;background-color:#c9b79c;filter:saturate(.9)}
+.wine h3{font:400 46px/1 'Fraunces',serif;letter-spacing:-.02em}.wine p{color:var(--mute);margin:10px 0 24px;font-size:15.5px}
+.wine .row{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px}
+.qty{display:flex;align-items:center;gap:16px}.qty button{width:34px;height:34px;border:1px solid var(--ink);background:none;border-radius:50%;cursor:pointer;font-size:16px;transition:.2s}.qty button:hover{background:var(--ink);color:var(--paper)}
+#cartBar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 4vw;background:var(--ink);color:var(--paper);transform:translateY(110%);transition:transform .5s cubic-bezier(.2,.7,.1,1)}#cartBar.show{transform:none}
+#cartBar b{font:400 34px 'Fraunces',serif}
+.btn{display:inline-flex;align-items:center;gap:14px;background:var(--ox);color:#f6efe4;border:0;padding:17px 28px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:gap .3s}.btn:hover{gap:22px}.btn:after{content:"→"}
+.btn.light{background:var(--paper);color:var(--ink)}
+.stay{display:grid;grid-template-columns:1.35fr 1fr;min-height:92vh;border-top:1px solid var(--line)}
+.stay .ph{background-color:#8c7a5c}
+.stay .txt{padding:10vh 4vw;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.stay h2{font-size:clamp(56px,6.5vw,110px);line-height:.9;letter-spacing:-.03em}
+.gites{border-top:1px solid var(--line)}.gites a{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line);font:400 30px 'Fraunces',serif;transition:padding .3s}.gites a:hover{padding-left:14px;color:var(--ox)}.gites small{font:400 14px 'DM Sans',sans-serif;color:var(--mute)}
+.book{background:var(--ink);color:var(--paper);display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:14vh 4vw}
+.book h2{font-size:clamp(60px,8vw,140px);line-height:.88;letter-spacing:-.035em}.book h2 em{color:#c8d48a}
+.book .lbl{color:#b3a898}
+form label{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.65;margin:26px 0 10px}
+form input,form select{width:100%;background:none;border:0;border-bottom:1px solid currentColor;padding:10px 0;font-size:22px;font-family:'Fraunces',serif;outline:none;border-radius:0;color-scheme:dark}
+form select option{color:#000}
+.pick{display:flex;flex-wrap:wrap;gap:0}.pick button{flex:1 1 25%;background:none;border:1px solid #f6efe433;padding:16px 8px;cursor:pointer;font-size:15px;transition:.25s}.pick button.on{background:var(--paper);color:var(--ink)}.pick button:disabled{opacity:.28;text-decoration:line-through;cursor:not-allowed}
+.done{display:none;margin-top:24px;padding:20px 0;border-top:1px solid #f6efe455;font:400 26px/1.25 'Fraunces',serif}.done.show{display:block}
+footer{padding:14vh 4vw 9vh}
+footer .giant{font:400 clamp(90px,20vw,340px)/.8 'Fraunces',serif;letter-spacing:-.045em;color:var(--ox)}
+footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:4vw;margin-top:8vh;padding-top:4vh;border-top:1px solid var(--line);font-size:15px}
+footer .cols b{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:10px;font-weight:500}
+@media(max-width:860px){header.top nav a{display:none}.intro,.stay,.book{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr}.nums div:nth-child(2){border-right:0}.nums div{border-bottom:1px solid var(--line)}.wines{grid-template-columns:1fr}.wine{border-right:0;border-bottom:1px solid var(--line)}.stay .ph{min-height:60vh}footer .cols{grid-template-columns:1fr 1fr}.chap{flex-direction:column;gap:10px}}
+.serif,.hero h1,.chap h2,.nums b,.wine h3,footer .giant{letter-spacing:-.05em!important}html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}header.top.sc{background:var(--navy);padding-top:12px;padding-bottom:12px}
+
+.zw{position:relative;height:235vh}.zw>.hero{position:sticky!important;top:0}
+.zw .hero .ph{animation:none!important;transform:scale(calc(1.04 + var(--p,0)*.95))!important;will-change:transform}
+.zw .zt{transform-origin:50% 75%;transform:scale(calc(1 + var(--p,0)*2.4)) translateY(calc(var(--p,0)*-6vh));opacity:calc(1 - var(--p,0)*1.7);will-change:transform,opacity}
+.zw .fade{opacity:calc(1 - var(--p,0)*2.6)}
+.zw .veil{position:absolute;inset:0;z-index:3;background:var(--after,#000);opacity:calc(var(--p,0)*1.25 - .25);pointer-events:none}
+.pz{overflow:hidden;position:relative}.pz>.ph{position:absolute;inset:-12% 0;transform:translateY(calc(var(--y,0)*-7%)) scale(calc(1.06 + (1 - var(--c,0))*.12));will-change:transform}
+.cr{clip-path:inset(calc(var(--c,1)*16%) calc(var(--c,1)*22%) calc(var(--c,1)*16%) calc(var(--c,1)*22%));will-change:clip-path}
+.tun{position:relative;height:260vh}.tun>div{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+.tun .ph{position:absolute;inset:0;transform:scale(calc(.55 + var(--p,0)*1.1));border-radius:calc((1 - var(--p,0))*40px);filter:brightness(calc(1 - var(--p,0)*.25))}
+.tun .w{position:relative;z-index:2;font-size:clamp(70px,16vw,280px);line-height:.85;text-align:center;color:#fff;mix-blend-mode:difference;transform:scale(calc(.6 + var(--p,0)*2.2));opacity:calc(1.6 - var(--p,0)*1.7);letter-spacing:-.03em;padding:0 3vw}
+.tun small{position:absolute;z-index:2;bottom:6vh;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:calc(1 - var(--p,0)*2)}
+.depth{position:fixed;right:18px;top:50%;z-index:45;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;mix-blend-mode:difference;font:500 12px 'JetBrains Mono',monospace}
+.depth i{display:block;width:1px;height:28vh;background:linear-gradient(currentColor var(--d,0%),#ffffff33 0)}
+@media(max-width:860px){.zw{height:190vh}.tun{height:210vh}.depth{display:none}}
+@media (prefers-reduced-motion:reduce){.zw,.tun{height:auto}.zw .zt,.zw .hero .ph,.tun .ph,.tun .w,.pz>.ph{transform:none!important;opacity:1!important}.cr{clip-path:none}.zw .veil{display:none}}
+
 </style>
 </head>
-<body>
-<div class="strip">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var. Ce n'est pas le site officiel de Domaine de l&#x27;Allamande.</div>
-<nav><a class="logo" href="#">L&#x27;Allamande</a><div class="links"><a href="#degustation">Dégustation</a><a href="#boutique">Nos vins</a><a href="#contact">Contact</a><div class="lang"><button class="on" data-l="fr">FR</button><button data-l="en">EN</button></div><a class="cta" href="#degustation" data-en="Book a tasting">Réserver une dégustation</a></div></nav>
-<header class="hero"><div class="wrap"><div>
-<div class="kicker">Cuers · Côtes de Provence · Domaine familial</div>
-<h1 data-en="A young winemaker, &lt;em&gt;30 hectares&lt;/em&gt; of passion">Un jeune vigneron, <em>30 hectares</em> de passion</h1>
-<p class="lead" data-en="Visit the cellar, taste our wines and book your slot in two clicks, even while we are out in the vineyard.">Visitez la cave, goûtez nos vins et réservez votre créneau en deux clics, même quand nous sommes dans les vignes.</p>
-<div class="btns"><a class="cta" href="#degustation" data-en="Book a tasting">Réserver une dégustation</a><a class="cta ghost" href="#boutique">Nos vins</a></div>
-</div><div class="art"><svg viewBox="0 0 600 460" role="img" aria-label="Vignes au coucher du soleil">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient></defs>
-<rect width="600" height="460" fill="url(#sky)"/><circle cx="430" cy="150" r="62" fill="var(--sun)" opacity=".9"/>
-<path d="M0 250 Q120 190 250 230 T600 200 V460 H0Z" fill="var(--hill1)"/>
-<path d="M0 300 Q160 250 320 290 T600 270 V460 H0Z" fill="var(--hill2)"/>
-<g stroke="var(--row)" stroke-width="5" stroke-linecap="round" opacity=".75">
-<path d="M-20 460 L250 300"/><path d="M60 460 L290 305"/><path d="M150 460 L330 310"/><path d="M240 460 L370 312"/><path d="M330 460 L410 314"/><path d="M420 460 L450 316"/><path d="M510 460 L490 318"/><path d="M600 460 L530 318"/></g>
-<g fill="var(--cypress)"><path d="M84 260 q10 -70 20 0 z"/><path d="M110 268 q8 -52 16 0 z"/><path d="M520 240 q9 -60 18 0 z"/></g>
-<rect x="250" y="210" width="70" height="40" fill="var(--house)"/><path d="M244 212 L285 188 L326 212Z" fill="var(--roof)"/><rect x="278" y="228" width="14" height="22" fill="var(--hill2)"/>
-</svg></div></div></header>
-<div class="facts"><div><b>30 ha</b><span>de Côtes de Provence</span></div><div><b>2 clics</b><span>pour réserver</span></div><div><b>30</b><span>places de parking</span></div><div><b>Click & Collect</b><span>commande prête à l'arrivée</span></div></div>
-<section class="band" id="histoire"><div class="wrap split"><div>
-<div class="kicker" style="color:var(--acc2)">La famille Quiroga</div><h2>Terroir et technicité</h2><p class="sub">Un domaine familial au cœur de Cuers, repris par un jeune vigneron qui allie le savoir-faire de la famille et une approche moderne de la vinification.</p></div>
-<div><p class="quote">« Nous préférons être dans les vignes qu'au téléphone. Maintenant, nos visiteurs réservent seuls. »</p></div></div></section>
-<section class="band alt" id="degustation"><div class="wrap split"><div><div class="kicker" style="color:var(--acc2)">Visite et dégustation</div><h2>Choisissez votre créneau</h2><p class="sub">Visite du domaine et de la cave, dégustation de nos vins. La confirmation arrive aussitôt, et un rappel part la veille.</p></div><div class="panel"><h3>Réserver une dégustation</h3><p style="opacity:.75;margin:0">Groupes acceptés, bus bienvenus.</p>
-<form data-ok="tok"><div class="row2"><div><label>Date</label><input type="date" name="date" value="2027-04-17"></div><div><label>Personnes</label><select name="pers"><option>2</option><option>4</option><option>6</option><option>8</option></select></div></div>
-<label>Créneau</label><div class="slots"><button type="button">10 h</button><button type="button">11 h 30</button><button type="button" disabled>15 h</button><button type="button">17 h</button></div>
-<label>E-mail</label><input type="email" placeholder="vous@exemple.fr">
-<button class="cta" style="margin-top:18px;width:100%">Réserver</button>
-<div class="ok" id="tok">Réservation confirmée : <span></span>. Un rappel part automatiquement la veille.</div></form></div></div></section><section class="band" id="boutique"><div class="wrap">
-<div class="kicker" style="color:var(--acc2)">Boutique en ligne</div><h2 data-en="Order our wines">Commandez nos vins</h2>
-<p class="sub" data-en="Pay online, collect at the estate or get it delivered.">Paiement en ligne, retrait au domaine ou livraison. Votre commande arrive directement dans notre tableau de suivi, sans ressaisie.</p>
-<div class="grid3"><div class="card" data-id="0" data-p="14"><div class="bottle"><svg width="44" height="104" viewBox="0 0 44 104"><path d="M17 0h10v26c0 6 13 12 13 26v46a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V52c0-14 13-20 13-26Z" fill="#f2b8a8"/><rect x="8" y="58" width="28" height="22" rx="2" fill="#fffdf6" opacity=".92"/></svg></div><div class="tag">Rosé</div><h3>Cuvée du domaine</h3><p>Fruité, frais, robe pâle. L&#x27;été en bouteille.</p><div class="price">14 € <small style="font-weight:400;opacity:.6">la bouteille</small></div><div class="qty"><button class="minus" aria-label="Retirer">−</button><output>0</output><button class="plus" aria-label="Ajouter">+</button></div></div><div class="card" data-id="1" data-p="16"><div class="bottle"><svg width="44" height="104" viewBox="0 0 44 104"><path d="M17 0h10v26c0 6 13 12 13 26v46a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V52c0-14 13-20 13-26Z" fill="#e8dc9a"/><rect x="8" y="58" width="28" height="22" rx="2" fill="#fffdf6" opacity=".92"/></svg></div><div class="tag">Blanc</div><h3>Cuvée du domaine</h3><p>Floral et minéral, pour les poissons grillés.</p><div class="price">16 € <small style="font-weight:400;opacity:.6">la bouteille</small></div><div class="qty"><button class="minus" aria-label="Retirer">−</button><output>0</output><button class="plus" aria-label="Ajouter">+</button></div></div><div class="card" data-id="2" data-p="19"><div class="bottle"><svg width="44" height="104" viewBox="0 0 44 104"><path d="M17 0h10v26c0 6 13 12 13 26v46a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V52c0-14 13-20 13-26Z" fill="#6d1f2b"/><rect x="8" y="58" width="28" height="22" rx="2" fill="#fffdf6" opacity=".92"/></svg></div><div class="tag">Rouge</div><h3>Cuvée du domaine</h3><p>Ample et épicé, à garder quelques années.</p><div class="price">19 € <small style="font-weight:400;opacity:.6">la bouteille</small></div><div class="qty"><button class="minus" aria-label="Retirer">−</button><output>0</output><button class="plus" aria-label="Ajouter">+</button></div></div></div>
-<div class="total"><div><span id="nb">0 bouteille</span><br><b id="tot">0 €</b></div><div style="display:flex;gap:10px;flex-wrap:wrap"><select style="width:auto"><option>Retrait au domaine (Click &amp; Collect)</option><option>Livraison à domicile</option></select><button class="cta" id="order">Commander</button></div></div>
-<div class="ok" id="orderok">Commande reçue. Un e-mail de confirmation part automatiquement, et le domaine est prévenu de préparer les cartons.</div>
-<p class="note">Cuvées et prix d'exemple, à remplacer par les vôtres.</p></div></section>
-<section class="band alt"><div class="wrap"><div class="kicker" style="color:var(--acc2)">Ce qui se passe en coulisses</div><h2>Moins de téléphone, plus de ventes</h2>
-<div class="how"><div><h3 style="font-size:24px;margin:6px 0">Commande reçue</h3><p style="margin:0;opacity:.8">Le client paie en ligne. Vous recevez un récapitulatif clair, prêt à préparer.</p></div><div><h3 style="font-size:24px;margin:6px 0">Rappels automatiques</h3><p style="margin:0;opacity:.8">Confirmation, rappel la veille de la dégustation, demande d'avis Google après la visite.</p></div><div><h3 style="font-size:24px;margin:6px 0">Clients fidélisés</h3><p style="margin:0;opacity:.8">Au nouveau millésime, un e-mail part tout seul aux clients des années précédentes.</p></div></div></div></section>
-<footer id="contact"><div class="wrap"><div><h3>Domaine de l&#x27;Allamande</h3><p>83390 Cuers</p><p>04 94 75 71 98 · contact@allamande.net</p></div>
-<div><p><b>Horaires</b></p><p>Caveau ouvert du lundi au samedi</p></div><div><p><b>Suivez-nous</b></p><p>Instagram · Facebook</p><p style="font-size:13px;opacity:.6;margin-top:20px">Maquette réalisée par Erwann Laplante<br>erwann.laplante.pro@gmail.com · 06 95 52 40 99</p></div></div></footer>
+<body class="grain">
+<header class="top"><a class="serif" style="font-size:26px" href="#">Allamande</a><nav><a href="#reserver">Dégustation</a><a href="#vins">Les vins</a><span class="lang"><button data-lang="fr" class="on">FR</button> / <button data-lang="en">EN</button></span></nav></header>
+<div class="zw" style="--after:#eef0e6"><section class="hero"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=format&fit=crop&w=2400&q=80')"></div>
+<div class="meta fade"><span>Cuers</span><span>Côtes de Provence</span><span>Domaine familial</span></div>
+<h1 class="serif zt"><i data-en="A young winemaker, thirty hectares">Un jeune vigneron, trente hectares</i>Allamande</h1><div class="veil"></div></section></div>
+<section class="intro"><div class="lbl rv">Le domaine</div><p class="big serif rv">La famille Quiroga cultive trente hectares au cœur de Cuers. On vous reçoit au caveau, on vous fait goûter, et vous <em>réservez seul</em>, même quand on est dans les vignes.</p></section>
+<section class="nums"><div class="rv"><b>30</b><span>hectares</span></div><div class="rv"><b>2</b><span>clics pour réserver</span></div><div class="rv"><b>30</b><span>places de parking</span></div><div class="rv"><b>Bus</b><span>groupes bienvenus</span></div></section>
+<div class="marq"><div><span>Terroir</span><span>Technicité</span><span>Caveau</span><span>Click & Collect</span><span>Groupes</span><span>Terroir</span><span>Technicité</span><span>Caveau</span><span>Click & Collect</span><span>Groupes</span><span>Terroir</span><span>Technicité</span><span>Caveau</span><span>Click & Collect</span><span>Groupes</span><span>Terroir</span><span>Technicité</span><span>Caveau</span><span>Click & Collect</span><span>Groupes</span></div></div><section class="book" id="reserver"><div><div class="lbl">01 — Réserver</div><h2 class="serif" style="margin-top:22px">Réservez<br><em>votre créneau</em>.</h2><p style="opacity:.7;margin-top:28px;max-width:26em">Visite du domaine et de la cave, dégustation des vins. La confirmation arrive aussitôt, un rappel part la veille.</p></div>
+<form data-calc="x"><label>Expérience</label><select><option>Dégustation au caveau · gratuite</option><option>Visite de la cave et dégustation · 12 €</option><option>Dégustation commentée des cuvées · 20 €</option></select>
+<label>Date</label><input type="date" value="2027-04-17"><label>Créneau</label><div class="pick"><button type="button">10 h</button><button type="button" class=on>11 h 30</button><button type="button" disabled>15 h</button><button type="button">16 h 30</button></div>
+<label>Personnes</label><select><option>2</option><option>4</option><option>6</option><option>8 et plus</option></select>
+<button class="btn light" style="margin-top:36px">Réserver</button><div class="done">C'est réservé. Une confirmation vient de partir, et un rappel suivra la veille.</div></form></section><section class="tun"><div><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=2200&q=80')"></div><div class="w" data-en="Harvest">Vendanges</div><small>Le raisin, avant tout</small></div></section><section id="vins"><div class="chap"><h2 class="serif rv" data-en="The wines">Les vins</h2><span class="n">02 — Boutique</span></div><div class="wines"><article class="wine rv" data-sku="0" data-price="14"><div class="pz" style="aspect-ratio:3/4;margin-bottom:28px;background:#c9b79c"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=80')"></div></div>
+<div class="lbl">Rosé</div><h3>Le rosé du domaine</h3><p>Pâle, net, salin. Celui qu'on sert dès les premiers beaux jours.</p><div class="row"><span class="serif" style="font-size:30px">14&nbsp;€</span><div class="qty"><button data-d="-1" aria-label="Retirer">−</button><output>0</output><button data-d="1" aria-label="Ajouter">+</button></div></div></article><article class="wine rv" data-sku="1" data-price="16"><div class="pz" style="aspect-ratio:3/4;margin-bottom:28px;background:#c9b79c"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1472352327492-9765783b74e1?auto=format&fit=crop&w=900&q=80')"></div></div>
+<div class="lbl">Blanc</div><h3>Le blanc du domaine</h3><p>Fleurs blanches et agrumes, une finale qui rappelle la pierre chaude.</p><div class="row"><span class="serif" style="font-size:30px">16&nbsp;€</span><div class="qty"><button data-d="-1" aria-label="Retirer">−</button><output>0</output><button data-d="1" aria-label="Ajouter">+</button></div></div></article><article class="wine rv" data-sku="2" data-price="19"><div class="pz" style="aspect-ratio:3/4;margin-bottom:28px;background:#c9b79c"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1615780324244-29b71ae12f7d?auto=format&fit=crop&w=900&q=80')"></div></div>
+<div class="lbl">Rouge</div><h3>Le rouge du domaine</h3><p>Fruits noirs et garrigue, à garder quelques années.</p><div class="row"><span class="serif" style="font-size:30px">19&nbsp;€</span><div class="qty"><button data-d="-1" aria-label="Retirer">−</button><output>0</output><button data-d="1" aria-label="Ajouter">+</button></div></div></article></div>
+<p style="padding:14px 4vw;font-size:13px;color:var(--mute)">Cuvées et prix d'exemple, à remplacer par ceux du domaine.</p></section>
+<div id="cartBar"><div><div class="lbl" style="color:#b3a898" id="cartN">0 bouteille</div><b id="cartT">0 €</b></div><div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span style="font-size:14px;opacity:.7">Retrait au domaine ou livraison</span><button class="btn light" onclick="this.textContent='Commande envoyée ✓'">Commander</button></div></div><footer><div class="giant rv">Allamande</div><div class="cols"><div><b>Adresse</b>83390 Cuers</div><div><b>Contact</b>04 94 75 71 98<br>contact@allamande.net</div><div><b>Caveau</b>Lundi au samedi</div><div><b>Accès</b>Parking 30 places<br>Bus bienvenus</div></div></footer><div class="mq"><span>Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (erwann.laplante.pro@gmail.com). Ce n'est pas le site officiel de Domaine de l'Allamande.</span></div>
 <script>
-const L=document.documentElement;
-document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{L.lang=b.dataset.l;document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('on',x===b));
-document.querySelectorAll('[data-en]').forEach(e=>{if(!e.dataset.fr)e.dataset.fr=e.innerHTML;e.innerHTML=L.lang==='en'?e.dataset.en:e.dataset.fr})});
-const eur=n=>n.toLocaleString('fr-FR')+' €';
-// boutique
-const cart={};function upd(){let t=0,n=0;document.querySelectorAll('.card[data-p]').forEach(c=>{const q=cart[c.dataset.id]||0;c.querySelector('output').textContent=q;t+=q*+c.dataset.p;n+=q});
-const T=document.getElementById('tot');if(T){T.textContent=eur(t);document.getElementById('nb').textContent=n+(n>1?' bouteilles':' bouteille')}}
-document.querySelectorAll('.card[data-p]').forEach(c=>{c.querySelector('.plus').onclick=()=>{cart[c.dataset.id]=(cart[c.dataset.id]||0)+1;upd()};c.querySelector('.minus').onclick=()=>{cart[c.dataset.id]=Math.max(0,(cart[c.dataset.id]||0)-1);upd()}});upd();
-const go=document.getElementById('order');if(go)go.onclick=()=>{document.getElementById('orderok').classList.add('show')};
-// créneaux
-document.querySelectorAll('.slots').forEach(s=>s.querySelectorAll('button').forEach(b=>b.onclick=()=>{s.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on')}));
-document.querySelectorAll('form[data-ok]').forEach(f=>f.onsubmit=e=>{e.preventDefault();const o=document.getElementById(f.dataset.ok);o.classList.add('show');
-const d=f.querySelector('[name=date]'),p=f.querySelector('[name=pers]'),s=f.querySelector('.slots .on');o.querySelector('span').textContent=[d&&d.value?new Date(d.value).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}):'',s?s.textContent:'',p?p.value+' pers.':''].filter(Boolean).join(' · ')});
-// estimation événement
-const ev=document.getElementById('ev');if(ev){const r=()=>{const g=+ev.guests.value||0,k=ev.kind.value,base={mariage:4200,seminaire:1500,anniversaire:1900}[k],pp={mariage:28,seminaire:22,anniversaire:18}[k];const est=base+g*pp;
-document.getElementById('est').textContent=eur(Math.round(est/100)*100);document.getElementById('estd').textContent=g+' invités · '+ev.kind.options[ev.kind.selectedIndex].text};ev.oninput=r;r()}
-// location bateaux
-const bk=document.getElementById('bk');if(bk){const r=()=>{const o=bk.boat.options[bk.boat.selectedIndex],d=+bk.days.value||1,t=+o.dataset.p*d;document.getElementById('bkt').textContent=eur(t);document.getElementById('bka').textContent=eur(Math.round(t*.3))};bk.oninput=r;r()}
+addEventListener("scroll",()=>{const h=document.querySelector("header.top");if(h)h.classList.toggle("sc",scrollY>innerHeight*.6)},{passive:true});
 
-document.querySelectorAll('.chat').forEach(c=>{const log=c.querySelector('.log');c.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{
-const q=document.createElement('div');q.className='msg me';q.textContent=b.textContent;log.appendChild(q);
-setTimeout(()=>{const a=document.createElement('div');a.className='msg';a.textContent=b.dataset.a;log.appendChild(a);log.scrollTop=log.scrollHeight},450)})});
+(function(){const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(rm)return;let tk=0;const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const Z=[...document.querySelectorAll('.zw,.tun')],P=[...document.querySelectorAll('.pz,.cr')],D=document.querySelector('.depth');
+function f(){tk=0;const vh=innerHeight;Z.forEach(e=>{const r=e.getBoundingClientRect();e.style.setProperty('--p',cl(-r.top/(r.height-vh),0,1).toFixed(4))});
+P.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;e.style.setProperty('--y',cl((r.top+r.height/2-vh/2)/vh,-1.3,1.3).toFixed(4));e.style.setProperty('--c',cl((r.top-vh*.3)/(vh*.7),0,1).toFixed(4))});
+if(D){const t=scrollY/(document.documentElement.scrollHeight-vh);D.style.setProperty('--d',(t*100).toFixed(1)+'%');D.querySelector('b').textContent='−'+Math.round(t*D.dataset.max)+' m'}}
+addEventListener('scroll',()=>{if(!tk){tk=1;requestAnimationFrame(f)}},{passive:true});addEventListener('resize',f);f()})();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{const en=b.dataset.lang==='en';document.documentElement.lang=en?'en':'fr';document.querySelectorAll('[data-lang]').forEach(x=>x.classList.toggle('on',x===b));
+document.querySelectorAll('[data-en]').forEach(e=>{if(!e.dataset.fr)e.dataset.fr=e.innerHTML;e.innerHTML=en?e.dataset.en:e.dataset.fr})});
+const eur=n=>n.toLocaleString('fr-FR')+' €';
+document.querySelectorAll('.pick').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.disabled)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');g.dispatchEvent(new Event('input',{bubbles:true}))}));
+document.querySelectorAll('form[data-calc]').forEach(f=>{const run=()=>{const fn=window[f.dataset.calc];if(fn)fn(f)};f.addEventListener('input',run);f.addEventListener('change',run);run();
+f.onsubmit=e=>{e.preventDefault();const o=f.querySelector('.done');o.classList.add('show');setTimeout(()=>o.scrollIntoView({block:'nearest',behavior:'smooth'}),50)}});
+const cart={};document.querySelectorAll('[data-sku]').forEach(c=>{const o=c.querySelector('output');c.querySelectorAll('button').forEach(b=>b.onclick=()=>{cart[c.dataset.sku]=Math.max(0,(cart[c.dataset.sku]||0)+(+b.dataset.d));o.textContent=cart[c.dataset.sku];
+let t=0,n=0;document.querySelectorAll('[data-sku]').forEach(x=>{const q=cart[x.dataset.sku]||0;t+=q*+x.dataset.price;n+=q});const T=document.getElementById('cartT');if(T){T.textContent=eur(t);document.getElementById('cartN').textContent=n+(n>1?' bouteilles':' bouteille');document.getElementById('cartBar').classList.toggle('show',n>0)}})});
 </script>
 </body></html>

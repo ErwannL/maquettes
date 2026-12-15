@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Château de la Pascalette · Mariages et réceptions à La Londe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Manrope:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
 .mq{position:fixed;left:14px;bottom:14px;z-index:60;pointer-events:none}.mq span{display:block;pointer-events:auto;max-width:min(440px,80vw)!important;text-align:left!important;background:#111;color:#eee;font:500 11.5px/1.3 system-ui,sans-serif;letter-spacing:.02em;padding:8px 14px;border-radius:2px;max-width:92vw;text-align:center}
@@ -48,7 +48,7 @@ header .logo{font:italic 400 30px 'Bodoni Moda',serif;letter-spacing:.01em}
 input[type=range]{-webkit-appearance:none;appearance:none;height:1px;background:#f6f0e680;border:0;padding:0;margin:22px 0 8px}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--blush);cursor:pointer}
 .price{display:flex;justify-content:space-between;align-items:flex-end;margin-top:34px;padding-top:24px;border-top:1px solid #f6f0e640}
 .price b{font:400 clamp(48px,5vw,78px)/1 'Bodoni Moda',serif;letter-spacing:-.02em;color:var(--blush)}
-.btn{display:inline-flex;gap:14px;align-items:center;background:var(--blush);color:var(--green);border:0;padding:18px 30px;font:600 12px Manrope,sans-serif;letter-spacing:.24em;text-transform:uppercase;cursor:pointer;margin-top:30px;transition:gap .3s}.btn:hover{gap:22px}.btn:after{content:"→"}
+.btn{display:inline-flex;gap:14px;align-items:center;background:var(--blush);color:var(--green);border:0;padding:18px 30px;font:600 12px 'Manrope',sans-serif;letter-spacing:.24em;text-transform:uppercase;cursor:pointer;margin-top:30px;transition:gap .3s}.btn:hover{gap:22px}.btn:after{content:"→"}
 .done{display:none;margin-top:22px;font:italic 400 22px/1.3 'Bodoni Moda',serif;color:var(--blush)}.done.show{display:block}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
 .steps div{padding:8vh 3vw;border-right:1px solid var(--line)}.steps div:last-child{border:0}
@@ -62,31 +62,54 @@ footer{background:var(--ink);color:var(--cream);padding:12vh 4vw 10vh;text-align
 footer .giant{font:italic 400 clamp(70px,14vw,240px)/.85 'Bodoni Moda',serif;letter-spacing:-.02em}
 footer .cols{display:flex;justify-content:center;gap:6vw;flex-wrap:wrap;margin-top:8vh;font-size:14px;opacity:.8}
 @media(max-width:860px){header.top{grid-template-columns:1fr auto}header.top nav:first-child{display:none}header.top nav a{display:none}.trio,.quote,.steps,.wide div{grid-template-columns:1fr}.steps div{border-right:0;border-bottom:1px solid var(--line)}}
+.trio figure .pz{background:#a99a83}html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}header.top.sc{background:var(--navy);padding-top:12px;padding-bottom:12px}
+
+.zw{position:relative;height:235vh}.zw>.hero{position:sticky!important;top:0}
+.zw .hero .ph{animation:none!important;transform:scale(calc(1.04 + var(--p,0)*.95))!important;will-change:transform}
+.zw .zt{transform-origin:50% 75%;transform:scale(calc(1 + var(--p,0)*2.4)) translateY(calc(var(--p,0)*-6vh));opacity:calc(1 - var(--p,0)*1.7);will-change:transform,opacity}
+.zw .fade{opacity:calc(1 - var(--p,0)*2.6)}
+.zw .veil{position:absolute;inset:0;z-index:3;background:var(--after,#000);opacity:calc(var(--p,0)*1.25 - .25);pointer-events:none}
+.pz{overflow:hidden;position:relative}.pz>.ph{position:absolute;inset:-12% 0;transform:translateY(calc(var(--y,0)*-7%)) scale(calc(1.06 + (1 - var(--c,0))*.12));will-change:transform}
+.cr{clip-path:inset(calc(var(--c,1)*16%) calc(var(--c,1)*22%) calc(var(--c,1)*16%) calc(var(--c,1)*22%));will-change:clip-path}
+.tun{position:relative;height:260vh}.tun>div{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+.tun .ph{position:absolute;inset:0;transform:scale(calc(.55 + var(--p,0)*1.1));border-radius:calc((1 - var(--p,0))*40px);filter:brightness(calc(1 - var(--p,0)*.25))}
+.tun .w{position:relative;z-index:2;font-size:clamp(70px,16vw,280px);line-height:.85;text-align:center;color:#fff;mix-blend-mode:difference;transform:scale(calc(.6 + var(--p,0)*2.2));opacity:calc(1.6 - var(--p,0)*1.7);letter-spacing:-.03em;padding:0 3vw}
+.tun small{position:absolute;z-index:2;bottom:6vh;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:calc(1 - var(--p,0)*2)}
+.depth{position:fixed;right:18px;top:50%;z-index:45;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;mix-blend-mode:difference;font:500 12px 'JetBrains Mono',monospace}
+.depth i{display:block;width:1px;height:28vh;background:linear-gradient(currentColor var(--d,0%),#ffffff33 0)}
+@media(max-width:860px){.zw{height:190vh}.tun{height:210vh}.depth{display:none}}
+@media (prefers-reduced-motion:reduce){.zw,.tun{height:auto}.zw .zt,.zw .hero .ph,.tun .ph,.tun .w,.pz>.ph{transform:none!important;opacity:1!important}.cr{clip-path:none}.zw .veil{display:none}}
 
 </style>
 </head>
 <body class="grain">
 <header class="top"><nav><a href="#receptions">Réceptions</a><a href="#sejour">Séjourner</a></nav><a class="logo" href="#">la Pascalette</a><nav><span class="lang"><button data-lang="fr" class="on">FR</button> <button data-lang="en">EN</button></span><a href="#devis">Devis</a></nav></header>
-<section class="hero"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1769812344081-92b3e2ac39c0?auto=format&fit=crop&w=2400&q=80')"></div><div class="in">
-<small>Château de la Pascalette · La Londe-les-Maures</small><h1 class="d" data-en="Say yes<br><em>by the sea</em>">Dites oui<br><em>face à la mer</em></h1><small>Mariages · Séminaires · Fêtes de famille</small></div><div class="sc">Défiler</div></section>
+<div class="zw" style="--after:#f6f0e6"><section class="hero"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1769812344081-92b3e2ac39c0?auto=format&fit=crop&w=2400&q=80')"></div><div class="in zt">
+<small>Château de la Pascalette · La Londe-les-Maures</small><h1 class="d" data-en="Say yes&lt;br&gt;&lt;em&gt;by the sea&lt;/em&gt;">Dites oui<br><em>face à la mer</em></h1><small>Mariages · Séminaires · Fêtes de famille</small></div><div class="sc fade">Défiler</div><div class="veil"></div></section></div>
 <section class="manifest"><span class="lbl rv">Le domaine</span><p class="rv">Trente hectares de vignes qui descendent jusqu'aux Vieux Salins. Vos invités dînent au domaine, dorment dans nos gîtes, et repartent <em>le dimanche, après un dernier verre</em>.</p></section>
-<section class="trio" id="receptions"><figure class="rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1775126964424-913480443772?auto=format&fit=crop&w=1000&q=80')"></div><figcaption><span>La table</span><span>I</span></figcaption></figure>
-<figure class="rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1568930157403-9ad464e5f075?auto=format&fit=crop&w=1200&q=80')"></div><figcaption><span>Les vignes</span><span>II</span></figcaption></figure>
-<figure class="rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=1000&q=80')"></div><figcaption><span>La fête</span><span>III</span></figcaption></figure></section>
+<section class="trio" id="receptions"><figure class="rv"><div class="pz" style="aspect-ratio:3/4"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1775126964424-913480443772?auto=format&fit=crop&w=1200&q=80')"></div></div><figcaption><span>La table</span><span>I</span></figcaption></figure><figure class="rv"><div class="pz" style="aspect-ratio:4/5"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1568930157403-9ad464e5f075?auto=format&fit=crop&w=1200&q=80')"></div></div><figcaption><span>Les vignes</span><span>II</span></figcaption></figure><figure class="rv"><div class="pz" style="aspect-ratio:1"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=1200&q=80')"></div></div><figcaption><span>La fête</span><span>III</span></figcaption></figure></section>
+<section class="tun"><div><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1670529776180-60e4132ab90c?auto=format&fit=crop&w=2200&q=80')"></div><div class="w" data-en="The big day">Le grand jour</div><small>Entre vignes et mer</small></div></section>
 <section class="quote" id="devis"><div><span class="lbl" style="color:var(--blush)">Votre réception</span><h2 class="d rv">Un prix,<br><em>tout de suite.</em></h2><p style="opacity:.75;margin-top:30px;max-width:24em">Choisissez le type d'événement et le nombre d'invités : l'estimation s'affiche. Nous recevons une demande complète et vous envoyons le devis détaillé sous 48 h.</p></div>
-<form class="est rv" data-calc="pas"><label>Événement</label><div class="kind pick"><button type="button" class="on" data-k="mariage">Mariage</button><button type="button" data-k="seminaire">Séminaire</button><button type="button" data-k="fete">Fête</button></div>
-<label>Invités · <span id="gv">90</span></label><input type="range" name="guests" min="20" max="250" value="90">
+<form class="est rv" data-calc="lux"><label>Événement</label><div class="kind pick"><button type="button" class=on data-b="4200" data-pp="28">Mariage</button><button type="button" data-b="1500" data-pp="22">Séminaire</button><button type="button" data-b="1900" data-pp="18">Fête</button></div>
+<label>Invités · <span id="gv">0</span></label><input type="range" name="guests" min="20" max="250" value="90">
 <label>Date souhaitée</label><input type="date" value="2027-06-12"><label>E-mail</label><input type="email" placeholder="vous@exemple.fr">
 <div class="price"><div><div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;opacity:.6">Estimation indicative</div><b id="pv">0 €</b></div></div>
-<button class="btn">Recevoir mon devis</button><div class="done">Merci. Votre devis détaillé arrive sous 48 h, et nous vous recontactons si vous avez des questions.</div>
-<p style="font-size:12px;opacity:.5;margin-top:18px">Tarifs d'exemple, à remplacer par ceux du domaine.</p></form></section>
-<section class="steps"><div class="rv"><i>i.</i><h3>Une demande complète</h3><p>Date, invités, budget : tout arrive dans le premier message. Fini les allers-retours.</p></div><div class="rv"><i>ii.</i><h3>Un devis déjà prêt</h3><p>Le premier devis se prépare tout seul à partir des tarifs du domaine. Il ne reste qu'à le relire.</p></div><div class="rv"><i>iii.</i><h3>La relance qui fait signer</h3><p>Sans réponse sous trois jours, un message part automatiquement aux futurs mariés.</p></div></section>
-<section class="wide" id="sejour"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=2200&q=80')"></div><div><h2 class="d">Toute la noce<br><em style="color:var(--blush)">dort sur place</em></h2>
+<button class="btn">Recevoir mon devis</button><div class="done">Merci. Votre devis détaillé arrive sous 48 h.</div>
+<p style="font-size:12px;opacity:.5;margin-top:18px">Tarifs d'exemple, à remplacer par les vôtres.</p></form></section>
+<section class="steps"><div class="rv"><i>i.</i><h3>Une demande complète</h3><p>Date, invités, budget : tout arrive dans le premier message. Fini les allers-retours.</p></div><div class="rv"><i>ii.</i><h3>Un devis déjà prêt</h3><p>Le premier devis se prépare tout seul à partir des tarifs du domaine.</p></div><div class="rv"><i>iii.</i><h3>La relance qui fait signer</h3><p>Sans réponse sous trois jours, un message part automatiquement.</p></div></section>
+<section class="wide" id="sejour"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=2200&q=80')"></div><div><h2 class="d">Toute la noce<br><em style='color:var(--blush)'>dort sur place</em></h2>
 <div class="list"><a href="#devis"><span>Six gîtes classés</span><span>→</span></a><a href="#devis"><span>Chambres d'hôtes</span><span>→</span></a><a href="#devis"><span>Gîte Les Amandiers</span><span>→</span></a></div></div></section>
 <footer><div class="giant">la Pascalette</div><div class="cols"><span>83250 La Londe-les-Maures</span><span>04 94 01 28 64</span><span>evenements@chateaupascalette.com</span></div></footer><div class="mq"><span>Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (erwann.laplante.pro@gmail.com). Ce n'est pas le site officiel de Château de la Pascalette.</span></div>
 <script>
-window.pas=f=>{const g=+f.guests.value,k=(f.querySelector('.kind .on')||{}).dataset||{k:'mariage'};const base={mariage:4200,seminaire:1500,fete:1900}[k.k],pp={mariage:28,seminaire:22,fete:18}[k.k];
-document.getElementById('gv').textContent=g;document.getElementById('pv').textContent=eur(Math.round((base+g*pp)/100)*100)};
+window.lux=f=>{const g=+f.guests.value,b=f.querySelector('.kind .on');const base=+b.dataset.b,pp=+b.dataset.pp;
+document.getElementById('gv').textContent=g;document.getElementById('pv').textContent=eur(Math.round((base+g*pp)/100)*100)};addEventListener("scroll",()=>{const h=document.querySelector("header.top");if(h)h.classList.toggle("sc",scrollY>innerHeight*.6)},{passive:true});
+
+(function(){const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(rm)return;let tk=0;const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const Z=[...document.querySelectorAll('.zw,.tun')],P=[...document.querySelectorAll('.pz,.cr')],D=document.querySelector('.depth');
+function f(){tk=0;const vh=innerHeight;Z.forEach(e=>{const r=e.getBoundingClientRect();e.style.setProperty('--p',cl(-r.top/(r.height-vh),0,1).toFixed(4))});
+P.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;e.style.setProperty('--y',cl((r.top+r.height/2-vh/2)/vh,-1.3,1.3).toFixed(4));e.style.setProperty('--c',cl((r.top-vh*.3)/(vh*.7),0,1).toFixed(4))});
+if(D){const t=scrollY/(document.documentElement.scrollHeight-vh);D.style.setProperty('--d',(t*100).toFixed(1)+'%');D.querySelector('b').textContent='−'+Math.round(t*D.dataset.max)+' m'}}
+addEventListener('scroll',()=>{if(!tk){tk=1;requestAnimationFrame(f)}},{passive:true});addEventListener('resize',f);f()})();
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{const en=b.dataset.lang==='en';document.documentElement.lang=en?'en':'fr';document.querySelectorAll('[data-lang]').forEach(x=>x.classList.toggle('on',x===b));
