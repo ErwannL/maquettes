@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Château de la Pascalette · Domaine, gîtes et réceptions à La Londe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--paper:#fbf8f2;--ink:#231d1a;--line:#e6dccd;--soft:#f3ece0;--deep:#1f3340;--acc:#c9a46a;--onacc:#1d1410;--acc2:#2f6f86;--sky1:#bcdbe6;--sky2:#f2d3b0;--sun:#f8e3b5;--hill1:#94a07a;--hill2:#6c7d55;--row:#3f4a28;--cypress:#2f3a22;--house:#efe3cf;--roof:#b8653f}
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.65 'Inter',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em}
+a{color:inherit}img,svg{display:block;max-width:100%}
+.strip{background:#111;color:#eee;font-size:12.5px;text-align:center;padding:7px 16px}
+.wrap{max-width:1160px;margin:0 auto}.band{padding:clamp(56px,8vw,110px) max(5vw,18px)}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px max(5vw,18px);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .logo{white-space:nowrap;font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;font-weight:700;text-decoration:none;letter-spacing:.02em}
+nav .links{display:flex;gap:22px;align-items:center;font-size:14.5px}nav .links a{text-decoration:none;opacity:.8}nav .links a:hover{opacity:1}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}.lang button{border:0;background:none;padding:5px 11px;font:600 12.5px Inter,sans-serif;cursor:pointer;color:var(--ink)}.lang button.on{background:var(--ink);color:var(--paper)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15.5px;transition:transform .15s}
+.cta:hover{transform:translateY(-1px)}.cta.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.hero{background:var(--deep);color:#fff;padding:clamp(40px,6vw,80px) max(5vw,18px) 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:end}
+.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:12.5px;font-weight:600;opacity:.75;margin-bottom:18px}
+.hero h1{font-size:clamp(46px,7vw,86px)}.hero h1 em{font-style:italic;color:var(--sun)}
+.hero p.lead{font-size:19px;max-width:30em;opacity:.88;margin:22px 0 30px}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,80px)}.hero .cta.ghost{color:#fff}
+.hero .art{border-radius:220px 220px 0 0;overflow:hidden;align-self:end}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.facts div{background:var(--paper);padding:26px max(2vw,14px);text-align:center}.facts b{display:block;font-family:'Cormorant Garamond',serif;font-size:38px;line-height:1;color:var(--acc2)}.facts span{font-size:13.5px;opacity:.7}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+h2{font-size:clamp(36px,4.6vw,56px);margin-bottom:18px}.sub{font-size:18px;opacity:.78;max-width:36em}
+.quote{font-family:'Cormorant Garamond',serif;font-size:28px;line-height:1.3;font-style:italic;border-left:2px solid var(--acc);padding-left:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.card .tag{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:600;color:var(--acc2)}
+.card h3{font-size:28px}.card .price{font-weight:700;font-size:18px;margin-top:auto}
+.bottle{height:120px;display:flex;align-items:end;justify-content:center;background:var(--soft);border-radius:12px;margin-bottom:6px}
+.qty{display:flex;align-items:center;gap:10px}.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;cursor:pointer}.qty output{min-width:22px;text-align:center;font-weight:700}
+.alt{background:var(--soft)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px);box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
+.panel h3{font-size:30px;margin-bottom:6px}
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;opacity:.8}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.slots{display:flex;gap:8px;flex-wrap:wrap}.slots button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font:600 14px Inter,sans-serif}.slots button.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}.slots button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.ok{display:none;margin-top:16px;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,var(--acc) 12%,#fff);font-size:15px}.ok.show{display:block}
+.total{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:26px;padding:18px 22px;border-radius:16px;background:var(--deep);color:#fff}
+.total b{font-size:22px}
+.how{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}.how div{counter-increment:s;padding-top:16px;border-top:1px solid var(--line)}.how div::before{content:"0" counter(s);font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--acc2);display:block}
+.estimate{font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:var(--acc2)}
+footer{background:var(--deep);color:#fff;padding:50px max(5vw,18px)}footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}footer h3{font-size:30px}footer p{opacity:.8;margin:6px 0}
+.note{font-size:13px;opacity:.6;margin-top:10px}
+@media(max-width:520px){nav .links>.cta{display:none}}
+@media(max-width:860px){.hero .wrap,.split,footer .wrap{grid-template-columns:1fr}.grid3,.how{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,1fr)}nav .links a:not(.cta){display:none}.hero .art{max-width:520px}}
+
+.chat .log{height:260px;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:16px;background:var(--soft);border-radius:14px;margin:14px 0}
+.msg{max-width:85%;padding:10px 14px;border-radius:14px 14px 14px 4px;background:#fff;font-size:15px;border:1px solid var(--line)}
+.msg.me{align-self:flex-end;background:var(--deep);color:#fff;border-color:var(--deep);border-radius:14px 14px 4px 14px}
+.chat .qs{display:flex;gap:8px;flex-wrap:wrap}.chat .qs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;cursor:pointer;font:500 13.5px Inter,sans-serif}
+</style>
+</head>
+<body>
+<div class="strip">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var. Ce n'est pas le site officiel de Château de la Pascalette.</div>
+<nav><a class="logo" href="#">La Pascalette</a><div class="links"><a href="#evenements">Réceptions</a><a href="#boutique">Nos vins</a><a href="#sejour">Séjourner</a><a href="#contact">Contact</a><div class="lang"><button class="on" data-l="fr">FR</button><button data-l="en">EN</button></div><a class="cta" href="#evenements" data-en="Plan an event">Organiser un événement</a></div></nav>
+<header class="hero"><div class="wrap"><div>
+<div class="kicker">La Londe-les-Maures · Vue mer · Côtes de Provence</div>
+<h1 data-en="Your wedding between &lt;em&gt;vines and sea&lt;/em&gt;">Votre mariage entre <em>vignes et mer</em></h1>
+<p class="lead" data-en="A 30-hectare estate near Hyères, gîtes and guest rooms for your guests, and an estimate for your event in one minute.">Un domaine de 30 hectares aux portes d'Hyères, des gîtes et chambres d'hôtes pour vos invités, et une estimation de votre réception en une minute.</p>
+<div class="btns"><a class="cta" href="#evenements" data-en="Plan an event">Organiser un événement</a><a class="cta ghost" href="#boutique">Découvrir nos vins</a></div>
+</div><div class="art"><svg viewBox="0 0 600 460" role="img" aria-label="Vignes au coucher du soleil">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient></defs>
+<rect width="600" height="460" fill="url(#sky)"/><circle cx="430" cy="150" r="62" fill="var(--sun)" opacity=".9"/>
+<path d="M0 250 Q120 190 250 230 T600 200 V460 H0Z" fill="var(--hill1)"/>
+<path d="M0 300 Q160 250 320 290 T600 270 V460 H0Z" fill="var(--hill2)"/>
+<g stroke="var(--row)" stroke-width="5" stroke-linecap="round" opacity=".75">
+<path d="M-20 460 L250 300"/><path d="M60 460 L290 305"/><path d="M150 460 L330 310"/><path d="M240 460 L370 312"/><path d="M330 460 L410 314"/><path d="M420 460 L450 316"/><path d="M510 460 L490 318"/><path d="M600 460 L530 318"/></g>
+<g fill="var(--cypress)"><path d="M84 260 q10 -70 20 0 z"/><path d="M110 268 q8 -52 16 0 z"/><path d="M520 240 q9 -60 18 0 z"/></g>
+<rect x="250" y="210" width="70" height="40" fill="var(--house)"/><path d="M244 212 L285 188 L326 212Z" fill="var(--roof)"/><rect x="278" y="228" width="14" height="22" fill="var(--hill2)"/>
+</svg></div></div></header>
+<div class="facts"><div><b>30 ha</b><span>de vignes jusqu'aux Vieux Salins</span></div><div><b>6</b><span>gîtes classés</span></div><div><b>FR · EN · DE</b><span>pour vos invités</span></div><div><b>48 h</b><span>pour un devis détaillé</span></div></div>
+<section class="band" id="histoire"><div class="wrap split"><div>
+<div class="kicker" style="color:var(--acc2)">Le domaine</div><h2>Un domaine ouvert sur la mer</h2><p class="sub">À l'entrée de La Londe, le château de la Pascalette accueille mariages, séminaires et fêtes de famille. Vos invités dorment sur place, et nos vins accompagnent le repas.</p></div>
+<div><p class="quote">« Les invités arrivent pour la cérémonie et repartent le dimanche, après un dernier verre face à la mer. »</p></div></div></section>
+<section class="band alt" id="evenements"><div class="wrap split"><div><div class="kicker" style="color:var(--acc2)">Réceptions</div><h2>Une estimation immédiate</h2><p class="sub">Indiquez le type d'événement, le nombre d'invités et la date. Vous voyez tout de suite un ordre de prix, et nous recevons une demande complète, prête à chiffrer.</p>
+<div class="how" style="grid-template-columns:1fr"><div><h3 style="font-size:24px">Fini les allers-retours</h3><p style="margin:0;opacity:.8">Date, invités, budget : toutes les informations arrivent dès le premier message.</p></div></div></div><div class="panel"><h3>Demande de devis</h3><p style="opacity:.75;margin:0">Une estimation immédiate, puis un devis détaillé sous 48 h.</p>
+<form id="ev" data-ok="evok"><div class="row2"><div><label>Type d'événement</label><select name="kind"><option value="mariage">Mariage</option><option value="seminaire">Séminaire</option><option value="anniversaire">Anniversaire</option></select></div>
+<div><label>Nombre d'invités</label><input type="number" name="guests" value="90" min="10" max="300"></div></div>
+<div class="row2"><div><label>Date souhaitée</label><input type="date" name="date" value="2027-06-12"></div><div><label>Budget</label><select><option>Moins de 8 000 €</option><option selected>8 000 à 15 000 €</option><option>Plus de 15 000 €</option></select></div></div>
+<div style="margin-top:20px;padding:18px;border-radius:14px;background:var(--soft)"><div style="font-size:13px;opacity:.7">Estimation indicative · <span id="estd"></span></div><div class="estimate" id="est">0 €</div></div>
+<label>E-mail</label><input type="email" placeholder="vous@exemple.fr">
+<button class="cta" style="margin-top:18px;width:100%">Recevoir mon devis</button>
+<div class="ok" id="evok">Demande reçue pour le <span></span>. Le devis détaillé est préparé automatiquement, et une relance part si vous n'avez pas répondu sous 3 jours.</div></form>
+<p class="note">Tarifs d'exemple, à remplacer par les vôtres.</p></div></div></section><section class="band" id="boutique"><div class="wrap">
+<div class="kicker" style="color:var(--acc2)">Boutique en ligne</div><h2 data-en="Order our wines">Commandez nos vins</h2>
+<p class="sub" data-en="Pay online, collect at the estate or get it delivered.">Paiement en ligne, retrait au domaine ou livraison. Votre commande arrive directement dans notre tableau de suivi, sans ressaisie.</p>
+<div class="grid3"><div class="card" data-id="0" data-p="14"><div class="bottle"><svg width="44" height="104" viewBox="0 0 44 104"><path d="M17 0h10v26c0 6 13 12 13 26v46a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V52c0-14 13-20 13-26Z" fill="#f2b8a8"/><rect x="8" y="58" width="28" height="22" rx="2" fill="#fffdf6" opacity=".92"/></svg></div><div class="tag">Rosé</div><h3>Cuvée du domaine</h3><p>Fruité, frais, robe pâle. L&#x27;été en bouteille.</p><div class="price">14 € <small style="font-weight:400;opacity:.6">la bouteille</small></div><div class="qty"><button class="minus" aria-label="Retirer">−</button><output>0</output><button class="plus" aria-label="Ajouter">+</button></div></div><div class="card" data-id="1" data-p="16"><div class="bottle"><svg width="44" height="104" viewBox="0 0 44 104"><path d="M17 0h10v26c0 6 13 12 13 26v46a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V52c0-14 13-20 13-26Z" fill="#e8dc9a"/><rect x="8" y="58" width="28" height="22" rx="2" fill="#fffdf6" opacity=".92"/></svg></div><div class="tag">Blanc</div><h3>Cuvée du domaine</h3><p>Floral et minéral, pour les poissons grillés.</p><div class="price">16 € <small style="font-weight:400;opacity:.6">la bouteille</small></div><div class="qty"><button class="minus" aria-label="Retirer">−</button><output>0</output><button class="plus" aria-label="Ajouter">+</button></div></div><div class="card" data-id="2" data-p="19"><div class="bottle"><svg width="44" height="104" viewBox="0 0 44 104"><path d="M17 0h10v26c0 6 13 12 13 26v46a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V52c0-14 13-20 13-26Z" fill="#6d1f2b"/><rect x="8" y="58" width="28" height="22" rx="2" fill="#fffdf6" opacity=".92"/></svg></div><div class="tag">Rouge</div><h3>Cuvée du domaine</h3><p>Ample et épicé, à garder quelques années.</p><div class="price">19 € <small style="font-weight:400;opacity:.6">la bouteille</small></div><div class="qty"><button class="minus" aria-label="Retirer">−</button><output>0</output><button class="plus" aria-label="Ajouter">+</button></div></div></div>
+<div class="total"><div><span id="nb">0 bouteille</span><br><b id="tot">0 €</b></div><div style="display:flex;gap:10px;flex-wrap:wrap"><select style="width:auto"><option>Retrait au domaine (Click &amp; Collect)</option><option>Livraison à domicile</option></select><button class="cta" id="order">Commander</button></div></div>
+<div class="ok" id="orderok">Commande reçue. Un e-mail de confirmation part automatiquement, et le domaine est prévenu de préparer les cartons.</div>
+<p class="note">Cuvées et prix d'exemple, à remplacer par les vôtres.</p></div></section><section class="band alt" id="sejour"><div class="wrap"><div class="kicker" style="color:var(--acc2)">Séjourner</div><h2>Gîtes et chambres d'hôtes</h2><div class="grid3"><div class="card"><div class="tag">Gîte</div><h3>Les Amandiers</h3><p>Au calme, au milieu des vignes.</p><a class="cta ghost" href="#">Réserver</a></div><div class="card"><div class="tag">Chambres d'hôtes</div><h3>Le Château</h3><p>Petit-déjeuner servi en terrasse.</p><a class="cta ghost" href="#">Réserver</a></div><div class="card"><div class="tag">Gîtes</div><h3>Pour vos invités</h3><p>Toute la noce loge sur place.</p><a class="cta ghost" href="#">Réserver</a></div></div></div></section>
+<section class="band alt"><div class="wrap"><div class="kicker" style="color:var(--acc2)">Ce qui se passe en coulisses</div><h2>Moins de téléphone, plus de ventes</h2>
+<div class="how"><div><h3 style="font-size:24px;margin:6px 0">Demande complète</h3><p style="margin:0;opacity:.8">Le formulaire collecte date, invités et budget. Plus de messages incomplets.</p></div><div><h3 style="font-size:24px;margin:6px 0">Devis préparé</h3><p style="margin:0;opacity:.8">Un premier devis se prépare automatiquement à partir de vos tarifs.</p></div><div><h3 style="font-size:24px;margin:6px 0">Relance automatique</h3><p style="margin:0;opacity:.8">Si le client ne répond pas sous 3 jours, un e-mail de relance part tout seul.</p></div></div></div></section>
+<footer id="contact"><div class="wrap"><div><h3>Château de la Pascalette</h3><p>83250 La Londe-les-Maures</p><p>04 94 01 28 64 · evenements@chateaupascalette.com</p></div>
+<div><p><b>Horaires</b></p><p>Caveau ouvert toute l'année<br>Réceptions sur rendez-vous</p></div><div><p><b>Suivez-nous</b></p><p>Instagram · Facebook</p><p style="font-size:13px;opacity:.6;margin-top:20px">Maquette réalisée par Erwann Laplante<br>erwann.laplante.pro@gmail.com · 06 95 52 40 99</p></div></div></footer>
+<script>
+const L=document.documentElement;
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{L.lang=b.dataset.l;document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('on',x===b));
+document.querySelectorAll('[data-en]').forEach(e=>{if(!e.dataset.fr)e.dataset.fr=e.innerHTML;e.innerHTML=L.lang==='en'?e.dataset.en:e.dataset.fr})});
+const eur=n=>n.toLocaleString('fr-FR')+' €';
+// boutique
+const cart={};function upd(){let t=0,n=0;document.querySelectorAll('.card[data-p]').forEach(c=>{const q=cart[c.dataset.id]||0;c.querySelector('output').textContent=q;t+=q*+c.dataset.p;n+=q});
+const T=document.getElementById('tot');if(T){T.textContent=eur(t);document.getElementById('nb').textContent=n+(n>1?' bouteilles':' bouteille')}}
+document.querySelectorAll('.card[data-p]').forEach(c=>{c.querySelector('.plus').onclick=()=>{cart[c.dataset.id]=(cart[c.dataset.id]||0)+1;upd()};c.querySelector('.minus').onclick=()=>{cart[c.dataset.id]=Math.max(0,(cart[c.dataset.id]||0)-1);upd()}});upd();
+const go=document.getElementById('order');if(go)go.onclick=()=>{document.getElementById('orderok').classList.add('show')};
+// créneaux
+document.querySelectorAll('.slots').forEach(s=>s.querySelectorAll('button').forEach(b=>b.onclick=()=>{s.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on')}));
+document.querySelectorAll('form[data-ok]').forEach(f=>f.onsubmit=e=>{e.preventDefault();const o=document.getElementById(f.dataset.ok);o.classList.add('show');
+const d=f.querySelector('[name=date]'),p=f.querySelector('[name=pers]'),s=f.querySelector('.slots .on');o.querySelector('span').textContent=[d&&d.value?new Date(d.value).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}):'',s?s.textContent:'',p?p.value+' pers.':''].filter(Boolean).join(' · ')});
+// estimation événement
+const ev=document.getElementById('ev');if(ev){const r=()=>{const g=+ev.guests.value||0,k=ev.kind.value,base={mariage:4200,seminaire:1500,anniversaire:1900}[k],pp={mariage:28,seminaire:22,anniversaire:18}[k];const est=base+g*pp;
+document.getElementById('est').textContent=eur(Math.round(est/100)*100);document.getElementById('estd').textContent=g+' invités · '+ev.kind.options[ev.kind.selectedIndex].text};ev.oninput=r;r()}
+// location bateaux
+const bk=document.getElementById('bk');if(bk){const r=()=>{const o=bk.boat.options[bk.boat.selectedIndex],d=+bk.days.value||1,t=+o.dataset.p*d;document.getElementById('bkt').textContent=eur(t);document.getElementById('bka').textContent=eur(Math.round(t*.3))};bk.oninput=r;r()}
+
+document.querySelectorAll('.chat').forEach(c=>{const log=c.querySelector('.log');c.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{
+const q=document.createElement('div');q.className='msg me';q.textContent=b.textContent;log.appendChild(q);
+setTimeout(()=>{const a=document.createElement('div');a.className='msg';a.textContent=b.dataset.a;log.appendChild(a);log.scrollTop=log.scrollHeight},450)})});
+</script>
+</body></html>
