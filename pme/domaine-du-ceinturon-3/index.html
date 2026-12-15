@@ -5,115 +5,119 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Domaine du Ceinturon 3 · Camping 4 étoiles à Hyères</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>:root{--paper:#f7f9fa;--ink:#13232e;--line:#dbe4ea;--soft:#ecf3f6;--deep:#123247;--acc:#f0b44c;--onacc:#1d1405;--acc2:#1c7c74;--sky1:#bfe3ef;--sky2:#f3dcc0;--sun:#ffe2a8;--hill1:#5f8f7a;--hill2:#1d6e8c;--row:#e9f6fb;--cypress:#2f3a22;--house:#ffffff;--roof:#b8653f;--sail:#fdfaf3}
-:root{color-scheme:light}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.65 'Inter',system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em}
-a{color:inherit}img,svg{display:block;max-width:100%}
-.strip{background:#111;color:#eee;font-size:12.5px;text-align:center;padding:7px 16px}
-.wrap{max-width:1160px;margin:0 auto}.band{padding:clamp(56px,8vw,110px) max(5vw,18px)}
-nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px max(5vw,18px);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .logo{white-space:nowrap;font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;font-weight:700;text-decoration:none;letter-spacing:.02em}
-nav .links{display:flex;gap:22px;align-items:center;font-size:14.5px}nav .links a{text-decoration:none;opacity:.8}nav .links a:hover{opacity:1}
-.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}.lang button{border:0;background:none;padding:5px 11px;font:600 12.5px Inter,sans-serif;cursor:pointer;color:var(--ink)}.lang button.on{background:var(--ink);color:var(--paper)}
-.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15.5px;transition:transform .15s}
-.cta:hover{transform:translateY(-1px)}.cta.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
-.hero{background:var(--deep);color:#fff;padding:clamp(40px,6vw,80px) max(5vw,18px) 0;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:end}
-.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:12.5px;font-weight:600;opacity:.75;margin-bottom:18px}
-.hero h1{font-size:clamp(46px,7vw,86px)}.hero h1 em{font-style:italic;color:var(--sun)}
-.hero p.lead{font-size:19px;max-width:30em;opacity:.88;margin:22px 0 30px}
-.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,80px)}.hero .cta.ghost{color:#fff}
-.hero .art{border-radius:220px 220px 0 0;overflow:hidden;align-self:end}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
-.facts div{background:var(--paper);padding:26px max(2vw,14px);text-align:center}.facts b{display:block;font-family:'Cormorant Garamond',serif;font-size:38px;line-height:1;color:var(--acc2)}.facts span{font-size:13.5px;opacity:.7}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
-h2{font-size:clamp(36px,4.6vw,56px);margin-bottom:18px}.sub{font-size:18px;opacity:.78;max-width:36em}
-.quote{font-family:'Cormorant Garamond',serif;font-size:28px;line-height:1.3;font-style:italic;border-left:2px solid var(--acc);padding-left:22px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:10px}
-.card .tag{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:600;color:var(--acc2)}
-.card h3{font-size:28px}.card .price{font-weight:700;font-size:18px;margin-top:auto}
-.bottle{height:120px;display:flex;align-items:end;justify-content:center;background:var(--soft);border-radius:12px;margin-bottom:6px}
-.qty{display:flex;align-items:center;gap:10px}.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;cursor:pointer}.qty output{min-width:22px;text-align:center;font-weight:700}
-.alt{background:var(--soft)}
-.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px);box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
-.panel h3{font-size:30px;margin-bottom:6px}
-label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;opacity:.8}
-input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.slots{display:flex;gap:8px;flex-wrap:wrap}.slots button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font:600 14px Inter,sans-serif}.slots button.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}.slots button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
-.ok{display:none;margin-top:16px;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,var(--acc) 12%,#fff);font-size:15px}.ok.show{display:block}
-.total{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:26px;padding:18px 22px;border-radius:16px;background:var(--deep);color:#fff}
-.total b{font-size:22px}
-.how{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}.how div{counter-increment:s;padding-top:16px;border-top:1px solid var(--line)}.how div::before{content:"0" counter(s);font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--acc2);display:block}
-.estimate{font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:var(--acc2)}
-footer{background:var(--deep);color:#fff;padding:50px max(5vw,18px)}footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}footer h3{font-size:30px}footer p{opacity:.8;margin:6px 0}
-.note{font-size:13px;opacity:.6;margin-top:10px}
-@media(max-width:520px){nav .links>.cta{display:none}}
-@media(max-width:860px){.hero .wrap,.split,footer .wrap{grid-template-columns:1fr}.grid3,.how{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,1fr)}nav .links a:not(.cta){display:none}.hero .art{max-width:520px}}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
+.mq{position:fixed;left:14px;bottom:14px;z-index:60;pointer-events:none}.mq span{display:block;pointer-events:auto;max-width:min(440px,80vw)!important;text-align:left!important;background:#111;color:#eee;font:500 11.5px/1.3 system-ui,sans-serif;letter-spacing:.02em;padding:8px 14px;border-radius:2px;max-width:92vw;text-align:center}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s cubic-bezier(.2,.7,.1,1),transform 1.1s cubic-bezier(.2,.7,.1,1)}.rv.in{opacity:1;transform:none}
+.ph{background-size:cover;background-position:center}
+.marq{overflow:hidden;white-space:nowrap}.marq div{display:inline-block;animation:mq 38s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.grain:after{content:"";position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(4) infinite}
+@keyframes gr{50%{transform:translate(3%,-4%)}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.marq div,.grain:after{animation:none}}
 
-.chat .log{height:260px;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:16px;background:var(--soft);border-radius:14px;margin:14px 0}
-.msg{max-width:85%;padding:10px 14px;border-radius:14px 14px 14px 4px;background:#fff;font-size:15px;border:1px solid var(--line)}
-.msg.me{align-self:flex-end;background:var(--deep);color:#fff;border-color:var(--deep);border-radius:14px 14px 4px 14px}
-.chat .qs{display:flex;gap:8px;flex-wrap:wrap}.chat .qs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;cursor:pointer;font:500 13.5px Inter,sans-serif}
+:root{--navy:#13261c;--blue:#d9622b;--white:#f4f1e8;--sand:#e9e1d2;--line:#13261c22}
+body{background:var(--white);color:var(--navy);font:400 16px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
+.x{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+header.top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:18px 3vw;color:var(--white)}
+header.top .logo{font-size:26px}header.top nav{display:flex;gap:26px;align-items:center;font:600 13px Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.lang button{background:none;border:1px solid currentColor;color:inherit;padding:4px 8px;cursor:pointer;font-size:11px;opacity:.5}.lang button.on{opacity:1;background:var(--white);color:var(--navy)}
+.cta{background:var(--blue);color:#fff;padding:12px 20px}
+.hero{position:relative;height:100svh;min-height:640px;color:var(--white);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:0 3vw 4vh}
+.hero .ph{position:absolute;inset:0;background-color:#1d4d6e;animation:kb 20s ease-out forwards;transform:scale(1.1)}@keyframes kb{to{transform:scale(1)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(5,15,25,.35),rgba(5,15,25,0) 35%,rgba(5,15,25,.55))}
+.hero>*{position:relative;z-index:2}
+.hero h1{font-size:clamp(90px,19vw,330px);line-height:.8}
+.hero .bar{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;border-top:1px solid #f5f6f266;padding-top:18px;margin-top:2vh;font-size:14px}
+.hero .bar p{max-width:30em;font-size:17px}
+.coord{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.05em}
+.marq{background:var(--blue);color:#fff;padding:16px 0;font-size:clamp(30px,4vw,60px)}.marq span{padding:0 .6em}.marq span:nth-child(even){-webkit-text-stroke:1.5px #fff;color:transparent}
+.sec{padding:16vh 3vw}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:end;margin-bottom:8vh}
+.head h2{font-size:clamp(70px,11vw,190px);line-height:.82}
+.head p{font-size:19px;max-width:28em}
+.fleet{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--navy)}
+.boat{background:var(--white);display:flex;flex-direction:column}
+.boat .ph{aspect-ratio:4/5;background-color:#7fa6bf;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}.boat .im{overflow:hidden}.boat:hover .ph{transform:scale(1.05)}
+.boat .t{padding:22px 22px 26px;display:grid;grid-template-columns:1fr auto;gap:6px 16px}
+.boat h3{font-size:44px;line-height:.9}.boat .p{font-size:44px;line-height:.9;color:var(--blue)}
+.boat small{font:500 12px 'JetBrains Mono',monospace;opacity:.6;text-transform:uppercase}
+.split{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;background:var(--navy);color:var(--white)}
+.split .ph{background-color:#2a5675}
+.split form{padding:12vh 4vw;display:flex;flex-direction:column}
+.split h2{font-size:clamp(64px,8vw,140px);line-height:.82;margin-bottom:5vh}
+form label{font:500 11.5px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.08em;opacity:.6;margin:22px 0 10px;display:block}
+form select,form input{width:100%;background:none;border:1px solid #f5f6f240;padding:14px 16px;font:600 17px Inter,sans-serif;outline:none;color-scheme:dark;border-radius:0}form option{color:#000}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.cal b{font:500 10.5px 'JetBrains Mono',monospace;opacity:.5;text-align:center;padding-bottom:4px}
+.cal button{aspect-ratio:1;border:1px solid #f5f6f230;background:none;cursor:pointer;font:600 14px Inter,sans-serif;transition:.2s}.cal button:hover{border-color:#fff}.cal button.on{background:var(--blue);border-color:var(--blue)}.cal button:disabled{opacity:.2;background:repeating-linear-gradient(45deg,transparent 0 4px,#f5f6f220 4px 5px);cursor:not-allowed}
+.sum{display:grid;grid-template-columns:1fr 1fr;margin-top:28px;border-top:1px solid #f5f6f240}
+.sum div{padding:18px 0}.sum div+div{border-left:1px solid #f5f6f240;padding-left:20px}
+.sum span{font:500 11px 'JetBrains Mono',monospace;text-transform:uppercase;opacity:.6}.sum b{display:block;font-size:54px;line-height:1}
+.btn{margin-top:26px;background:var(--blue);color:#fff;border:0;padding:20px;font-size:26px;cursor:pointer;display:flex;justify-content:space-between;transition:background .3s}.btn:hover{background:#fff;color:var(--navy)}.btn:after{content:"→"}
+.done{display:none;margin-top:18px;padding:16px;border:1px solid #f5f6f240;font-size:15px}.done.show{display:block}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--navy)}.steps div{padding:6vh 2vw 8vh 0}.steps div+div{padding-left:2vw;border-left:1px solid var(--line)}
+.steps b{font-size:80px;line-height:1;color:var(--blue)}.steps h3{font-size:34px;line-height:1;margin:16px 0 10px}
+footer{background:var(--blue);color:#fff;padding:10vh 3vw 8vh;overflow:hidden}
+footer .giant{font-size:clamp(80px,17vw,300px);line-height:.8;white-space:nowrap}
+footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin-top:8vh;padding-top:20px;border-top:1px solid #ffffff66;font-size:14px}
+@media(max-width:860px){header.top nav a:not(.cta){display:none}.head,.split,.steps,footer .cols{grid-template-columns:1fr}.fleet{grid-template-columns:1fr}.split .ph{min-height:50vh}.steps div+div{border-left:0;padding-left:0;border-top:1px solid var(--line)}.hero .bar{flex-direction:column;align-items:flex-start}}
+.chat{padding:12vh 4vw;display:flex;flex-direction:column}.chat .log{flex:1;min-height:300px;max-height:46vh;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:18px;border:1px solid #f5f6f230;margin:22px 0}
+.msg{max-width:82%;padding:12px 16px;background:#f5f6f214;font-size:15px}.msg.me{align-self:flex-end;background:var(--blue);color:#fff}
+.chat .qs{display:flex;gap:8px;flex-wrap:wrap}.chat .qs button{background:none;border:1px solid #f5f6f250;padding:10px 14px;cursor:pointer;font-size:14px;transition:.2s}.chat .qs button:hover{background:#fff;color:var(--navy)}.boat .im .ph{aspect-ratio:auto}html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}header.top.sc{background:var(--navy);padding-top:12px;padding-bottom:12px}
+
+.zw{position:relative;height:235vh}.zw>.hero{position:sticky!important;top:0}
+.zw .hero .ph{animation:none!important;transform:scale(calc(1.04 + var(--p,0)*.95))!important;will-change:transform}
+.zw .zt{transform-origin:50% 75%;transform:scale(calc(1 + var(--p,0)*2.4)) translateY(calc(var(--p,0)*-6vh));opacity:calc(1 - var(--p,0)*1.7);will-change:transform,opacity}
+.zw .fade{opacity:calc(1 - var(--p,0)*2.6)}
+.zw .veil{position:absolute;inset:0;z-index:3;background:var(--after,#000);opacity:calc(var(--p,0)*1.25 - .25);pointer-events:none}
+.pz{overflow:hidden;position:relative}.pz>.ph{position:absolute;inset:-12% 0;transform:translateY(calc(var(--y,0)*-7%)) scale(calc(1.06 + (1 - var(--c,0))*.12));will-change:transform}
+.cr{clip-path:inset(calc(var(--c,1)*16%) calc(var(--c,1)*22%) calc(var(--c,1)*16%) calc(var(--c,1)*22%));will-change:clip-path}
+.tun{position:relative;height:260vh}.tun>div{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+.tun .ph{position:absolute;inset:0;transform:scale(calc(.55 + var(--p,0)*1.1));border-radius:calc((1 - var(--p,0))*40px);filter:brightness(calc(1 - var(--p,0)*.25))}
+.tun .w{position:relative;z-index:2;font-size:clamp(70px,16vw,280px);line-height:.85;text-align:center;color:#fff;mix-blend-mode:difference;transform:scale(calc(.6 + var(--p,0)*2.2));opacity:calc(1.6 - var(--p,0)*1.7);letter-spacing:-.03em;padding:0 3vw}
+.tun small{position:absolute;z-index:2;bottom:6vh;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:calc(1 - var(--p,0)*2)}
+.depth{position:fixed;right:18px;top:50%;z-index:45;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;mix-blend-mode:difference;font:500 12px 'JetBrains Mono',monospace}
+.depth i{display:block;width:1px;height:28vh;background:linear-gradient(currentColor var(--d,0%),#ffffff33 0)}
+@media(max-width:860px){.zw{height:190vh}.tun{height:210vh}.depth{display:none}}
+@media (prefers-reduced-motion:reduce){.zw,.tun{height:auto}.zw .zt,.zw .hero .ph,.tun .ph,.tun .w,.pz>.ph{transform:none!important;opacity:1!important}.cr{clip-path:none}.zw .veil{display:none}}
+
 </style>
 </head>
-<body>
-<div class="strip">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var. Ce n'est pas le site officiel de Domaine du Ceinturon 3.</div>
-<nav><a class="logo" href="#">Ceinturon 3</a><div class="links"><a href="#assistant">Assistant</a><a href="#sejour">Votre séjour</a><a href="#contact">Contact</a><div class="lang"><button class="on" data-l="fr">FR</button><button data-l="en">EN</button></div><a class="cta" href="#assistant" data-en="Book">Réserver</a></div></nav>
-<header class="hero"><div class="wrap"><div>
-<div class="kicker">Hyères · Plage de l'Almanarre · 4 étoiles</div>
-<h1 data-en="Your guests get &lt;em&gt;an answer&lt;/em&gt;, even at midnight">Vos campeurs ont <em>une réponse</em>, même à minuit</h1>
-<p class="lead" data-en="An assistant that answers in 4 languages from your own information, plus automatic emails before and after each stay.">Un assistant qui répond en 4 langues à partir de vos informations, et des e-mails automatiques avant et après chaque séjour.</p>
-<div class="btns"><a class="cta" href="#assistant" data-en="Book">Réserver</a><a class="cta ghost" href="#sejour">Le parcours client</a></div>
-</div><div class="art"><svg viewBox="0 0 600 460" role="img" aria-label="Voilier au large des îles">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient></defs>
-<rect width="600" height="460" fill="url(#sky)"/><circle cx="120" cy="120" r="48" fill="var(--sun)" opacity=".9"/>
-<path d="M300 250 Q380 200 470 235 Q540 220 600 240 V260 H300Z" fill="var(--hill1)"/>
-<rect y="255" width="600" height="205" fill="var(--hill2)"/>
-<g stroke="var(--row)" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6">
-<path d="M20 300 q20 -8 40 0 t40 0"/><path d="M380 330 q20 -8 40 0 t40 0"/><path d="M120 380 q20 -8 40 0 t40 0 t40 0"/><path d="M440 410 q20 -8 40 0 t40 0"/></g>
-<path d="M230 300 L340 300 L322 326 L246 326Z" fill="var(--house)"/>
-<path d="M286 296 L286 150 L346 290Z" fill="var(--sail)"/><path d="M280 296 L280 170 L232 290Z" fill="var(--sail)" opacity=".85"/>
-<rect x="282" y="146" width="3" height="152" fill="var(--house)"/>
-</svg></div></div></header>
-<div class="facts"><div><b>4</b><span>langues</span></div><div><b>24 h/24</b><span>réponses</span></div><div><b>J-3</b><span>e-mail de bienvenue</span></div><div><b>J+1</b><span>demande d'avis</span></div></div>
-<section class="band" id="histoire"><div class="wrap split"><div>
-<div class="kicker" style="color:var(--acc2)">Le camping</div><h2>Au bord de la mer, à Hyères</h2><p class="sub">Votre réservation en ligne et vos quatre langues sont déjà en place. Il reste à alléger l'accueil des questions qui reviennent tout l'été.</p></div>
-<div><p class="quote">« En juillet, l'accueil répond aux mêmes dix questions deux cents fois par jour. »</p></div></div></section>
-<section class="band alt" id="assistant"><div class="wrap split"><div><div class="kicker" style="color:var(--acc2)">Assistant</div><h2>Essayez l'assistant</h2><p class="sub">Il répond aux questions fréquentes et passe la main à l'accueil quand c'est nécessaire.</p></div><div class="panel chat"><h3>Assistant du camping</h3><p style="opacity:.75;margin:0">Il répond 24 h/24 à partir de vos propres informations, dans la langue du client.</p>
-<div class="log"><div class="msg">Bonjour ! Posez-moi votre question, dans votre langue.</div></div><div class="qs"><button type="button" data-a="Yes, the pool is heated all season. It is open every day from 9 am to 8 pm.">Is the pool heated?</button><button type="button" data-a="Ja, Hunde sind willkommen (an der Leine). Bitte geben Sie es bei der Buchung an.">Hunde erlaubt?</button><button type="button" data-a="Pas de souci : le code du portail et le plan vous sont envoyés par e-mail le jour de l&#x27;arrivée.">Arrivée après 20 h ?</button><button type="button" data-a="La plage est à quelques minutes à pied. Le plan d&#x27;accès est dans votre e-mail de bienvenue.">Plage la plus proche ?</button></div>
-<p class="note">Essayez : cliquez sur une question.</p></div></div></section><section class="band" id="sejour"><div class="wrap"><div class="kicker" style="color:var(--acc2)">Parcours client</div><h2>Automatique, du premier clic au retour</h2><div class="grid3"><div class="card"><div class="tag">J-3</div><h3>Bienvenue</h3><p>Plan d'accès, horaires d'accueil, code du portail.</p><a class="cta ghost" href="#assistant">Voir</a></div><div class="card"><div class="tag">J+1</div><h3>Avis Google</h3><p>Un lien direct vers votre fiche, dans la langue du client.</p><a class="cta ghost" href="#assistant">Voir</a></div><div class="card"><div class="tag">Mars</div><h3>Revenez</h3><p>Les clients des deux dernières saisons sont invités en premier.</p><a class="cta ghost" href="#assistant">Voir</a></div></div><p class="note">Exemples, rédigés à votre image.</p></div></section>
-<section class="band alt"><div class="wrap"><div class="kicker" style="color:var(--acc2)">Ce qui se passe en coulisses</div><h2>Moins de téléphone, plus de ventes</h2>
-<div class="how"><div><h3 style="font-size:24px;margin:6px 0">Avant le séjour</h3><p style="margin:0;opacity:.8">Accès, parking, heure d'arrivée : un e-mail part tout seul 3 jours avant.</p></div><div><h3 style="font-size:24px;margin:6px 0">Pendant</h3><p style="margin:0;opacity:.8">Un assistant répond aux questions fréquentes, en français et en anglais.</p></div><div><h3 style="font-size:24px;margin:6px 0">Après</h3><p style="margin:0;opacity:.8">Une demande d'avis Google part le lendemain du départ. Les avis montent, les réservations directes aussi.</p></div></div></div></section>
-<footer id="contact"><div class="wrap"><div><h3>Domaine du Ceinturon 3</h3><p>2, rue des Saraniers, 83400 Hyères</p><p>04 94 66 32 65 · contact@ceinturon3.fr</p></div>
-<div><p><b>Horaires</b></p><p>Ouvert d'avril à septembre</p></div><div><p><b>Suivez-nous</b></p><p>Instagram · Facebook</p><p style="font-size:13px;opacity:.6;margin-top:20px">Maquette réalisée par Erwann Laplante<br>erwann.laplante.pro@gmail.com · 06 95 52 40 99</p></div></div></footer>
+<body class="grain">
+<header class="top"><a class="logo x" href="#">Ceinturon 3</a><nav><a href="#hebergements">Hébergements</a><a href="#assistant">Assistant</a><span class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button></span><a class="cta" href="#assistant" data-en="Book">Essayer l'assistant</a></nav></header>
+<div class="zw" style="--after:#f4f1e8"><section class="hero"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1775984558095-4d0eaf88b4a6?auto=format&fit=crop&w=2400&q=80')"></div>
+<span class="coord fade">Hyères · Plage de l'Almanarre · 4 étoiles</span><h1 class="x zt" data-en="An answer,&lt;br&gt;even at midnight">Une réponse,<br>même à minuit</h1>
+<div class="bar fade"><p data-en="An assistant that answers in four languages, plus automatic emails before and after each stay.">Un assistant qui répond en quatre langues à partir de vos informations, et des e-mails automatiques avant et après chaque séjour.</p><span class="coord">FR · EN · DE · IT</span></div><div class="veil"></div></section></div>
+<div class="marq x"><div><span>Almanarre</span><span>Piscine chauffée</span><span>Mobil-homes</span><span>Emplacements</span><span>4 étoiles</span><span>Almanarre</span><span>Piscine chauffée</span><span>Mobil-homes</span><span>Emplacements</span><span>4 étoiles</span><span>Almanarre</span><span>Piscine chauffée</span><span>Mobil-homes</span><span>Emplacements</span><span>4 étoiles</span><span>Almanarre</span><span>Piscine chauffée</span><span>Mobil-homes</span><span>Emplacements</span><span>4 étoiles</span></div></div>
+<section class="sec" id="hebergements"><div class="head"><h2 class="x rv">Séjourner</h2><p class="rv">Votre réservation en ligne et vos quatre langues sont déjà en place. Il reste à alléger l'accueil des questions qui reviennent tout l'été.</p></div><div class="fleet"><article class="boat rv"><div class="im pz" style="aspect-ratio:4/5;background:#7fa6bf"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1781623688570-dc5a7f2a345a?auto=format&fit=crop&w=1000&q=80')"></div></div><div class="t"><h3 class="x">Mobil-home</h3><span class="p x">95€</span><small>4 à 6 pers.</small><small>/ nuit</small></div></article><article class="boat rv"><div class="im pz" style="aspect-ratio:4/5;background:#7fa6bf"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1792527424039-e765000306e8?auto=format&fit=crop&w=1000&q=80')"></div></div><div class="t"><h3 class="x">Emplacement</h3><span class="p x">38€</span><small>Tente ou van</small><small>/ nuit</small></div></article><article class="boat rv"><div class="im pz" style="aspect-ratio:4/5;background:#7fa6bf"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1771607508758-c500af77babf?auto=format&fit=crop&w=1000&q=80')"></div></div><div class="t"><h3 class="x">Premium</h3><span class="p x">129€</span><small>Terrasse couverte</small><small>/ nuit</small></div></article></div>
+<p style="font:500 12px 'JetBrains Mono',monospace;opacity:.5;margin-top:14px">Offres et tarifs d’exemple, à remplacer par les vôtres.</p></section>
+<section class="tun"><div><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1778356300202-a851baf84d93?auto=format&fit=crop&w=2200&q=80')"></div><div class="w" data-en="Almanarre">L'Almanarre</div><small>La plage à pied</small></div></section>
+<section class="split" id="assistant" style="grid-template-columns:1fr 1fr"><div class="chat"><h2 class="x" style="font-size:clamp(56px,7vw,120px);line-height:.85">Essayez<br>l'assistant</h2><p style="opacity:.75;max-width:30em;margin-top:20px">Il répond 24 h/24 à partir de vos propres informations, dans la langue du client, et passe la main à l'accueil si besoin.</p>
+<div class="log"><div class="msg">Bonjour ! Hello ! Hallo ! Ciao ! Posez votre question.</div></div><div class="qs"><button type="button" data-a="Yes, the pool is heated all season, open every day from 9 am to 8 pm.">Is the pool heated?</button><button type="button" data-a="Ja, Hunde sind willkommen (an der Leine). Bitte bei der Buchung angeben.">Hunde erlaubt?</button><button type="button" data-a="Pas de souci : le code du portail et le plan vous sont envoyés le jour de l&#x27;arrivée.">Arrivée après 20 h ?</button><button type="button" data-a="La spiaggia è a pochi minuti a piedi. Trovate la mappa nell&#x27;e-mail di benvenuto.">Spiaggia più vicina?</button></div></div><div class="pz" style="min-height:60vh"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1794941561215-bee00d64ba93?auto=format&fit=crop&w=1600&q=80')"></div></div></section>
+<section class="sec"><div class="steps"><div class="rv"><b class="x">01</b><h3 class="x">J-3 · bienvenue</h3><p>Plan d'accès, horaires d'accueil, code du portail.</p></div><div class="rv"><b class="x">02</b><h3 class="x">J+1 · avis</h3><p>Un lien direct vers votre fiche Google, dans la langue du client.</p></div><div class="rv"><b class="x">03</b><h3 class="x">Mars · revenez</h3><p>Les clients des deux dernières saisons sont invités en premier.</p></div></div></section>
+<footer><div class="giant x">Ceinturon 3</div><div class="cols"><div>2, rue des Saraniers, 83400 Hyères</div><div>04 94 66 32 65</div><div>contact@ceinturon3.fr</div><div>D'avril à septembre</div></div></footer><div class="mq"><span>Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (erwann.laplante.pro@gmail.com). Ce n'est pas le site officiel de Domaine du Ceinturon 3.</span></div>
 <script>
-const L=document.documentElement;
-document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{L.lang=b.dataset.l;document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('on',x===b));
-document.querySelectorAll('[data-en]').forEach(e=>{if(!e.dataset.fr)e.dataset.fr=e.innerHTML;e.innerHTML=L.lang==='en'?e.dataset.en:e.dataset.fr})});
-const eur=n=>n.toLocaleString('fr-FR')+' €';
-// boutique
-const cart={};function upd(){let t=0,n=0;document.querySelectorAll('.card[data-p]').forEach(c=>{const q=cart[c.dataset.id]||0;c.querySelector('output').textContent=q;t+=q*+c.dataset.p;n+=q});
-const T=document.getElementById('tot');if(T){T.textContent=eur(t);document.getElementById('nb').textContent=n+(n>1?' bouteilles':' bouteille')}}
-document.querySelectorAll('.card[data-p]').forEach(c=>{c.querySelector('.plus').onclick=()=>{cart[c.dataset.id]=(cart[c.dataset.id]||0)+1;upd()};c.querySelector('.minus').onclick=()=>{cart[c.dataset.id]=Math.max(0,(cart[c.dataset.id]||0)-1);upd()}});upd();
-const go=document.getElementById('order');if(go)go.onclick=()=>{document.getElementById('orderok').classList.add('show')};
-// créneaux
-document.querySelectorAll('.slots').forEach(s=>s.querySelectorAll('button').forEach(b=>b.onclick=()=>{s.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on')}));
-document.querySelectorAll('form[data-ok]').forEach(f=>f.onsubmit=e=>{e.preventDefault();const o=document.getElementById(f.dataset.ok);o.classList.add('show');
-const d=f.querySelector('[name=date]'),p=f.querySelector('[name=pers]'),s=f.querySelector('.slots .on');o.querySelector('span').textContent=[d&&d.value?new Date(d.value).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}):'',s?s.textContent:'',p?p.value+' pers.':''].filter(Boolean).join(' · ')});
-// estimation événement
-const ev=document.getElementById('ev');if(ev){const r=()=>{const g=+ev.guests.value||0,k=ev.kind.value,base={mariage:4200,seminaire:1500,anniversaire:1900}[k],pp={mariage:28,seminaire:22,anniversaire:18}[k];const est=base+g*pp;
-document.getElementById('est').textContent=eur(Math.round(est/100)*100);document.getElementById('estd').textContent=g+' invités · '+ev.kind.options[ev.kind.selectedIndex].text};ev.oninput=r;r()}
-// location bateaux
-const bk=document.getElementById('bk');if(bk){const r=()=>{const o=bk.boat.options[bk.boat.selectedIndex],d=+bk.days.value||1,t=+o.dataset.p*d;document.getElementById('bkt').textContent=eur(t);document.getElementById('bka').textContent=eur(Math.round(t*.3))};bk.oninput=r;r()}
+window.pos=f=>{const s=f.item;if(!s)return;const o=s.options[s.selectedIndex],d=+f.days.value||1,t=+o.dataset.p*d;document.getElementById('tt').textContent=eur(t);const a=document.getElementById('ac');if(a)a.textContent=eur(Math.round(t*+a.dataset.r))};
+document.querySelectorAll('.chat').forEach(c=>{const log=c.querySelector('.log');c.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const q=document.createElement('div');q.className='msg me';q.textContent=b.textContent;log.appendChild(q);log.scrollTop=log.scrollHeight;
+setTimeout(()=>{const a=document.createElement('div');a.className='msg';a.textContent=b.dataset.a;log.appendChild(a);log.scrollTop=log.scrollHeight},500)})});addEventListener("scroll",()=>{const h=document.querySelector("header.top");if(h)h.classList.toggle("sc",scrollY>innerHeight*.6)},{passive:true});
 
-document.querySelectorAll('.chat').forEach(c=>{const log=c.querySelector('.log');c.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{
-const q=document.createElement('div');q.className='msg me';q.textContent=b.textContent;log.appendChild(q);
-setTimeout(()=>{const a=document.createElement('div');a.className='msg';a.textContent=b.dataset.a;log.appendChild(a);log.scrollTop=log.scrollHeight},450)})});
+(function(){const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(rm)return;let tk=0;const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const Z=[...document.querySelectorAll('.zw,.tun')],P=[...document.querySelectorAll('.pz,.cr')],D=document.querySelector('.depth');
+function f(){tk=0;const vh=innerHeight;Z.forEach(e=>{const r=e.getBoundingClientRect();e.style.setProperty('--p',cl(-r.top/(r.height-vh),0,1).toFixed(4))});
+P.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;e.style.setProperty('--y',cl((r.top+r.height/2-vh/2)/vh,-1.3,1.3).toFixed(4));e.style.setProperty('--c',cl((r.top-vh*.3)/(vh*.7),0,1).toFixed(4))});
+if(D){const t=scrollY/(document.documentElement.scrollHeight-vh);D.style.setProperty('--d',(t*100).toFixed(1)+'%');D.querySelector('b').textContent='−'+Math.round(t*D.dataset.max)+' m'}}
+addEventListener('scroll',()=>{if(!tk){tk=1;requestAnimationFrame(f)}},{passive:true});addEventListener('resize',f);f()})();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{const en=b.dataset.lang==='en';document.documentElement.lang=en?'en':'fr';document.querySelectorAll('[data-lang]').forEach(x=>x.classList.toggle('on',x===b));
+document.querySelectorAll('[data-en]').forEach(e=>{if(!e.dataset.fr)e.dataset.fr=e.innerHTML;e.innerHTML=en?e.dataset.en:e.dataset.fr})});
+const eur=n=>n.toLocaleString('fr-FR')+' €';
+document.querySelectorAll('.pick').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.disabled)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');g.dispatchEvent(new Event('input',{bubbles:true}))}));
+document.querySelectorAll('form[data-calc]').forEach(f=>{const run=()=>{const fn=window[f.dataset.calc];if(fn)fn(f)};f.addEventListener('input',run);f.addEventListener('change',run);run();
+f.onsubmit=e=>{e.preventDefault();const o=f.querySelector('.done');o.classList.add('show');setTimeout(()=>o.scrollIntoView({block:'nearest',behavior:'smooth'}),50)}});
+const cart={};document.querySelectorAll('[data-sku]').forEach(c=>{const o=c.querySelector('output');c.querySelectorAll('button').forEach(b=>b.onclick=()=>{cart[c.dataset.sku]=Math.max(0,(cart[c.dataset.sku]||0)+(+b.dataset.d));o.textContent=cart[c.dataset.sku];
+let t=0,n=0;document.querySelectorAll('[data-sku]').forEach(x=>{const q=cart[x.dataset.sku]||0;t+=q*+x.dataset.price;n+=q});const T=document.getElementById('cartT');if(T){T.textContent=eur(t);document.getElementById('cartN').textContent=n+(n>1?' bouteilles':' bouteille');document.getElementById('cartBar').classList.toggle('show',n>0)}})});
 </script>
 </body></html>
