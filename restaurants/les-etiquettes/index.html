@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les Etiquettes · Cuisine de saison à Ollioules</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--deep:#2f4a2b;--acc:#e0a526;--soft:#f6f1e4;--ink:#1b1a18;--on:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.08;margin:0}a{color:inherit}
+.strip{background:#111;color:#fff;font-size:13px;text-align:center;padding:7px 16px}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px max(5vw,16px);background:var(--deep);color:var(--on)}
+nav b{font-family:'Fraunces',Georgia,serif;font-size:23px}nav span{display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:15px}nav span a{text-decoration:none;opacity:.88}
+nav .call{opacity:1;background:var(--acc);color:var(--deep);font-weight:700;padding:8px 14px;border-radius:8px}
+.hero{background:var(--deep);color:var(--on);padding-top:12px}.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,68px);font-weight:800}.hero p{font-size:19px;max-width:32em;opacity:.93}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.badges span{font-size:14px;font-weight:600;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:4px 12px}.badges span:first-child{background:var(--acc);color:var(--deep);border-color:var(--acc)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 30px}.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:10px;background:var(--acc);color:var(--deep);font-weight:700;text-decoration:none;font-size:17px;border:0;cursor:pointer;justify-content:center}.btn.ghost{background:transparent;color:var(--on);border:2px solid currentColor}
+.art svg{display:block;width:100%;height:auto}h2{font-size:clamp(32px,4.2vw,46px);margin-bottom:22px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tabs span{padding:7px 16px;border-radius:999px;background:var(--soft);font-weight:600}.tabs span:first-child{background:var(--deep);color:#fff}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:4px 48px}.dish{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px dashed #d6d0c6}.dish h3{font-size:21px}.dish p{margin:2px 0 0;font-size:15px;opacity:.8}.dish span{font-weight:700;white-space:nowrap}
+.small{font-size:14px;opacity:.75}.info{background:var(--soft)}.info .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.info .grid>div{background:#fff;border-radius:14px;padding:22px}.info b{display:block;font-family:'Fraunces',Georgia,serif;font-size:22px;color:var(--deep);margin-bottom:6px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}.hours td{padding:3px 0}.hours td+td{text-align:right;font-weight:600}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.rev>div{border:1px solid #e6e1d8;border-radius:14px;padding:20px}.rev .st{color:#e0a100;letter-spacing:2px}
+.contact{background:var(--deep);color:var(--on)}.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px)}.big{font-family:'Fraunces',Georgia,serif;font-size:clamp(34px,4.5vw,50px);font-weight:800}
+form{display:grid;gap:10px;background:#fff;color:var(--ink);border-radius:14px;padding:20px}.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}label{font-size:14px;font-weight:600}input,select,textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid #cfd5db;border-radius:8px;margin-top:4px}
+footer{background:#121110;color:#cfcac2;font-size:13px;padding:18px max(5vw,16px)}.fab{position:fixed;right:16px;bottom:16px;z-index:6;display:none}
+@media(max-width:760px){.hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.art{order:-1}.fab{display:inline-flex;box-shadow:0 6px 20px rgba(0,0,0,.25)}nav span a:not(.call){display:none}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="strip">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var · <a href="mailto:erwann.laplante.pro@gmail.com" style="color:inherit">erwann.laplante.pro@gmail.com</a> · textes, prix et photos provisoires</div>
+<nav><b>Les Etiquettes</b><span><a href="#carte">La carte</a><a href="#infos">Horaires et accès</a><a href="#avis">Avis</a><a class="call" href="tel:+33786839726">07 86 83 97 26</a></span></nav>
+<section class="band hero"><div class="wrap">
+<div>
+<div class="badges"><span>Réservation en ligne</span><span>Cuisine de saison</span><span>Ollioules</span></div>
+<h1>Les Etiquettes</h1>
+<p>Une cuisine de saison, faite maison avec les produits du marché.</p>
+<div class="btns"><a class="btn" href="#reserver">Réserver une table</a><a class="btn ghost" href="#carte">Voir la carte</a></div>
+</div>
+<div class="art"><svg viewBox="0 0 600 470" role="img" aria-label="Assiette, couverts et verre"><defs><clipPath id="cl"><rect width="600" height="470" rx="26"/></clipPath></defs><g clip-path="url(#cl)"><rect width="600" height="470" fill="#f6f1e4"/><circle cx="300" cy="235" r="165" fill="#fff"/><circle cx="300" cy="235" r="120" fill="none" stroke="#e0a526" stroke-width="10"/><circle cx="300" cy="235" r="70" fill="#e0a526" opacity=".35"/><rect x="80" y="90" width="16" height="290" rx="8" fill="#2f4a2b"/><path d="M70 90v70a18 18 0 0 0 36 0V90" stroke="#2f4a2b" stroke-width="8" fill="none"/><rect x="505" y="90" width="18" height="290" rx="9" fill="#2f4a2b"/><path d="M505 90c-26 20-26 100 0 120Z" fill="#2f4a2b"/><path d="M0 430H600V470H0Z" fill="#2f4a2b"/></g></svg></div>
+</div></section>
+<section class="band" id="carte"><div class="wrap">
+<h2>La carte</h2>
+<div class="tabs"><span>Entrées</span><span>Plats</span><span>Menu du jour</span><span>Desserts</span></div>
+<div class="menu"><div class="dish"><div><h3>Tian de légumes</h3><p>Légumes du marché rôtis, huile d’olive</p></div><span>—&nbsp;€</span></div><div class="dish"><div><h3>Daube provençale</h3><p>Mijotée longuement, polenta crémeuse</p></div><span>—&nbsp;€</span></div><div class="dish"><div><h3>Poisson du jour</h3><p>Selon la pêche, sauce vierge</p></div><span>—&nbsp;€</span></div><div class="dish"><div><h3>Tarte au citron</h3><p>Citrons de Menton, meringue</p></div><span>—&nbsp;€</span></div></div>
+<p class="small">Votre carte complète ici, modifiable en deux minutes depuis votre téléphone : plats du jour, ardoise, prix.</p>
+</div></section>
+<section class="band info" id="infos"><div class="wrap">
+<h2>Horaires et accès</h2>
+<div class="grid"><div><b>Horaires</b><table class="hours"><tr><td>Lundi</td><td>Vos horaires</td></tr><tr><td>Mardi au samedi</td><td>12 h-14 h · 19 h-22 h</td></tr><tr><td>Dimanche</td><td>Vos horaires</td></tr></table></div><div><b>Adresse</b>1 place Marius Trotobas, 83190 Ollioules<br><span class="small">Plan Google Maps intégré, itinéraire en un clic.</span></div><div><b>Groupes et événements</b>Anniversaires, repas d&#x27;équipe, privatisation : demande de devis en ligne.</div></div>
+</div></section>
+<section class="band" id="avis"><div class="wrap">
+<h2>Ils en parlent</h2>
+<div class="rev"><div><div class="st">★★★★★</div><p>Ici, vos vrais avis Google s&#x27;affichent automatiquement.</p><b>Avis Google</b></div><div><div class="st">★★★★★</div><p>Exemple d&#x27;avis : accueil chaleureux, cuisine délicieuse.</p><b>Exemple</b></div><div><div class="st">★★★★★</div><p>Exemple d&#x27;avis : réservation en ligne très pratique.</p><b>Exemple</b></div></div>
+</div></section>
+<section class="band contact" id="reserver"><div class="wrap">
+<div><h2>Réserver une table</h2><p>Votre demande arrive directement sur votre téléphone.</p><div class="big">07 86 83 97 26</div><p>1 place Marius Trotobas, 83190 Ollioules</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Merci, demande envoyée (démo)'">
+<label>Votre nom<input required></label>
+<div class="row"><label>Date<input type="date" required></label><label>Heure<select><option>12:00</option><option>12:30</option><option>13:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option></select></label><label>Couverts<select><option>2</option><option>1</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 et plus</option></select></label></div>
+<label>Téléphone<input required></label>
+<label>Message<textarea rows="2"></textarea></label>
+<button class="btn" type="submit">Envoyer ma demande</button>
+</form>
+</div></section>
+<footer>Les Etiquettes · Cuisine de saison à Ollioules · Mentions légales</footer>
+<a class="btn fab" href="#reserver">Réserver</a>
+</body>
+</html>
