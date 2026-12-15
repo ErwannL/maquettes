@@ -1,75 +1,421 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="s-resto dk">
 <head>
 <meta name="robots" content="noindex">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chez Fred · Cuisine traditionnelle maison à La Garde</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#2b2b2b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--deep:#2b2b2b;--acc:#d9472b;--soft:#f5f1ec;--ink:#1b1a18;--on:#fff}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
-body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.08;margin:0}a{color:inherit}
-.strip{background:#111;color:#fff;font-size:13px;text-align:center;padding:7px 16px}
-.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
-nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px max(5vw,16px);background:var(--deep);color:var(--on)}
-nav b{font-family:'Fraunces',Georgia,serif;font-size:23px}nav span{display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:15px}nav span a{text-decoration:none;opacity:.88}
-nav .call{opacity:1;background:var(--acc);color:var(--deep);font-weight:700;padding:8px 14px;border-radius:8px}
-.hero{background:var(--deep);color:var(--on);padding-top:12px}.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(40px,6vw,68px);font-weight:800}.hero p{font-size:19px;max-width:32em;opacity:.93}
-.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.badges span{font-size:14px;font-weight:600;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:4px 12px}.badges span:first-child{background:var(--acc);color:var(--deep);border-color:var(--acc)}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 30px}.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:10px;background:var(--acc);color:var(--deep);font-weight:700;text-decoration:none;font-size:17px;border:0;cursor:pointer;justify-content:center}.btn.ghost{background:transparent;color:var(--on);border:2px solid currentColor}
-.art svg{display:block;width:100%;height:auto}h2{font-size:clamp(32px,4.2vw,46px);margin-bottom:22px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tabs span{padding:7px 16px;border-radius:999px;background:var(--soft);font-weight:600}.tabs span:first-child{background:var(--deep);color:#fff}
-.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:4px 48px}.dish{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px dashed #d6d0c6}.dish h3{font-size:21px}.dish p{margin:2px 0 0;font-size:15px;opacity:.8}.dish span{font-weight:700;white-space:nowrap}
-.small{font-size:14px;opacity:.75}.info{background:var(--soft)}.info .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.info .grid>div{background:#fff;border-radius:14px;padding:22px}.info b{display:block;font-family:'Fraunces',Georgia,serif;font-size:22px;color:var(--deep);margin-bottom:6px}
-.hours{width:100%;border-collapse:collapse;font-size:15px}.hours td{padding:3px 0}.hours td+td{text-align:right;font-weight:600}
-.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.rev>div{border:1px solid #e6e1d8;border-radius:14px;padding:20px}.rev .st{color:#e0a100;letter-spacing:2px}
-.contact{background:var(--deep);color:var(--on)}.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px)}.big{font-family:'Fraunces',Georgia,serif;font-size:clamp(34px,4.5vw,50px);font-weight:800}
-form{display:grid;gap:10px;background:#fff;color:var(--ink);border-radius:14px;padding:20px}.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}label{font-size:14px;font-weight:600}input,select,textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid #cfd5db;border-radius:8px;margin-top:4px}
-footer{background:#121110;color:#cfcac2;font-size:13px;padding:18px max(5vw,16px)}.fab{position:fixed;right:16px;bottom:16px;z-index:6;display:none}
-@media(max-width:760px){.hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.art{order:-1}.fab{display:inline-flex;box-shadow:0 6px 20px rgba(0,0,0,.25)}nav span a:not(.call){display:none}.row{grid-template-columns:minmax(0,1fr)}}
+:root{--deep:#2b2b2b;--acc:#d9472b;--onacc:#ffffff;--bg:#12100e;--fd:'Playfair Display',Georgia,serif;--fb:'Manrope',system-ui,sans-serif;--hw:500;--ht:none;--hls:-.01em;--hs:.92;--wd:100}
+:root{color-scheme:light;--ink:#15130f;--mut:color-mix(in srgb,var(--ink) 62%,var(--bg));--line:color-mix(in srgb,var(--ink) 12%,transparent);--card:#ffffff;--soft:color-mix(in srgb,var(--deep) 7%,var(--bg));--r:22px;--ease:cubic-bezier(.2,.7,.2,1)}
+.dk{color-scheme:dark;--ink:#f3eee6;--card:color-mix(in srgb,var(--deep) 18%,#1a1816);--soft:color-mix(in srgb,var(--deep) 22%,#15130f)}
+.s-artisan,.s-auto,.s-coach{--r:14px}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--fd);font-weight:var(--hw);letter-spacing:var(--hls);text-transform:var(--ht);line-height:1.02;margin:0;font-stretch:calc(var(--wd) * 1%);font-variation-settings:"wdth" var(--wd)}
+.s-be h1,.s-be h2,.s-gite h2,.s-resto h2{font-weight:500}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,20px)}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+::selection{background:var(--acc);color:var(--onacc)}
+
+/* bandeau maquette */
+.strip{position:relative;z-index:60;background:#0b0b0b;color:#d9d4cc;font:500 12.5px/1.4 var(--fb);text-align:center;padding:8px 16px;letter-spacing:.01em}
+.strip a{color:#fff}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;height:78px;margin-bottom:-78px;color:#fff;transition:background .4s,box-shadow .4s,color .4s,height .4s}
+.nav-i{height:100%;display:flex;align-items:center;gap:28px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.mono{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:600 15px/1 var(--fd);letter-spacing:.04em;border:1px solid color-mix(in srgb,currentColor 45%,transparent);font-stretch:100%}
+.s-be .mono,.s-gite .mono,.s-resto .mono{font-size:18px;font-style:italic}
+.ln{font:600 19px/1.1 var(--fd);letter-spacing:-.01em;font-stretch:calc(var(--wd) * 1%)}
+.s-be .ln,.s-gite .ln,.s-resto .ln{font-size:23px;font-weight:500}
+.s-coach .ln{text-transform:uppercase;letter-spacing:.02em}
+.links{display:flex;gap:28px;font-size:14.5px;font-weight:500}
+.links a{text-decoration:none;opacity:.82;position:relative;padding:4px 0}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:currentColor;transition:right .35s var(--ease)}
+.links a:hover{opacity:1}.links a:hover::after{right:0}
+.scrolled .nav{height:66px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+
+/* boutons */
+.btn{--h:54px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:var(--h);padding:0 26px;border-radius:999px;font:600 15.5px/1.1 var(--fb);text-decoration:none;border:0;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s,background .3s,color .3s;white-space:nowrap}
+.s-artisan .btn,.s-auto .btn,.s-coach .btn{border-radius:10px}
+.btn .ic{transition:transform .35s var(--ease)}
+.btn:hover .ic{transform:translateX(4px)}
+.btn.pri{background:var(--acc);color:var(--onacc);box-shadow:0 10px 30px -10px color-mix(in srgb,var(--acc) 70%,transparent)}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 18px 40px -12px color-mix(in srgb,var(--acc) 80%,transparent)}
+.btn.ghost{background:color-mix(in srgb,#fff 8%,transparent);color:#fff;box-shadow:inset 0 0 0 1px color-mix(in srgb,#fff 35%,transparent);backdrop-filter:blur(6px)}
+.btn.ghost:hover{background:#fff;color:var(--deep)}
+.btn.sm{--h:44px;padding:0 18px;font-size:14px}
+.btn.wide{width:100%}
+.btn.ok{background:#2e9e6a;color:#fff}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,980px);display:flex;align-items:center;padding:140px 0 110px;background:var(--deep);color:#fff;overflow:hidden;isolation:isolate}
+.dk .hero{background:color-mix(in srgb,var(--deep) 55%,#070605)}
+.hero-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.hero-bg i{position:absolute;display:block}
+.g1{width:70vw;height:70vw;left:-20vw;top:-30vw;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 38%,transparent),transparent);filter:blur(20px);animation:float 18s ease-in-out infinite alternate}
+.g2{width:60vw;height:60vw;right:-25vw;bottom:-35vw;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,#fff 16%,transparent),transparent);animation:float 22s ease-in-out infinite alternate-reverse}
+.grain{inset:0;opacity:.5;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+@keyframes float{to{transform:translate(6vw,4vw) scale(1.08)}}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(32px,6vw,96px);align-items:center;width:100%}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;margin:0 0 26px;font-size:13.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,#fff 82%,var(--acc))}
+.pulse{flex:none;width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 0 var(--acc);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 70%,transparent)}80%,100%{box-shadow:0 0 0 14px transparent}}
+.h1{font-size:calc(clamp(44px,7.2vw,104px) * var(--hs));margin-bottom:28px;text-wrap:balance}
+.h1.name{font-size:calc(clamp(52px,8.6vw,128px) * var(--hs))}
+.s-be .h1{font-style:italic;font-weight:400;line-height:.95}
+.s-resto .h1{font-style:italic;font-weight:500}
+.s-coach .h1{line-height:.92}
+.h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.h1 .w>span{display:inline-block}
+.js .h1 .w>span{transform:translateY(105%);transition:transform 1.1s var(--ease);transition-delay:calc(var(--i) * 70ms + 150ms)}
+.js.ready .h1 .w>span{transform:none}
+.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.6;max-width:33em;color:color-mix(in srgb,#fff 84%,transparent);margin:0 0 36px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:38px}
+.trust{list-style:none;margin:0;padding:24px 0 0;display:flex;flex-wrap:wrap;gap:12px 28px;border-top:1px solid color-mix(in srgb,#fff 18%,transparent);font-size:14.5px;color:color-mix(in srgb,#fff 82%,transparent)}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust .ic{color:var(--acc);width:18px;height:18px;stroke-width:2.2}
+.hero-visual{position:relative;justify-self:end;width:100%;max-width:520px}
+.vis{position:relative;filter:drop-shadow(0 40px 60px rgba(0,0,0,.35))}
+.vis svg{width:100%;height:auto}
+.js .vis{opacity:0;transform:translateY(40px) scale(.97);transition:opacity 1.4s var(--ease) .3s,transform 1.6s var(--ease) .3s}
+.js.ready .vis{opacity:1;transform:none}
+.draw path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.6s var(--ease) .8s forwards}
+.draw path:nth-child(2){animation-delay:1.2s}.draw path:nth-child(3){animation-delay:1.5s}.draw path:nth-child(4){animation-delay:1.8s}.draw path:nth-child(5){animation-delay:2s}.draw path:nth-child(6){animation-delay:2.2s}
+path.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s var(--ease) .9s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ring{animation:ring 2.4s var(--ease) .8s both}
+@keyframes ring{from{stroke-dashoffset:578}}
+.birds{animation:birds 9s ease-in-out infinite alternate}
+@keyframes birds{to{transform:translate(30px,-12px)}}
+.fl{position:absolute;display:flex;align-items:center;gap:12px;padding:14px 18px 14px 14px;border-radius:16px;background:color-mix(in srgb,#fff 90%,transparent);color:#17140f;box-shadow:0 20px 50px -18px rgba(0,0,0,.45);backdrop-filter:blur(12px);font-size:14px;line-height:1.3;animation:bob 6s ease-in-out infinite}
+.fl .ic{width:38px;height:38px;padding:9px;border-radius:12px;background:var(--deep);color:var(--acc);stroke-width:1.8}
+.fl b{display:block;font-weight:700}.fl small{color:#6b655c;font-size:12.5px}
+.fl1{left:-46px;top:18%}.fl2{right:-26px;bottom:9%;animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.js .fl{opacity:0;transition:opacity 1s var(--ease) 1.3s}.js.ready .fl{opacity:1}
+.cue{position:absolute;left:50%;bottom:28px;width:26px;height:42px;border:1.5px solid color-mix(in srgb,#fff 50%,transparent);border-radius:20px;transform:translateX(-50%)}
+.cue span{position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:#fff;animation:cue 2s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* défilement de mots */
+.marquee{overflow:hidden;background:var(--acc);color:var(--onacc);padding:20px 0;border-block:1px solid color-mix(in srgb,var(--onacc) 12%,transparent)}
+.mq-t{display:flex;width:max-content;gap:36px;align-items:center;animation:mq 40s linear infinite;font:500 clamp(20px,2.2vw,28px)/1 var(--fd);letter-spacing:var(--hls);text-transform:var(--ht);font-stretch:calc(var(--wd) * 1%)}
+.s-be .mq-t,.s-resto .mq-t,.s-gite .mq-t{font-style:italic}
+.mq-t i{font-style:normal;font-size:.6em;opacity:.6}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* sections */
+.band{position:relative;overflow-x:clip;padding-block:clamp(80px,11vw,150px);isolation:isolate}
+.band.alt{background:var(--soft)}
+.band.dark{background:var(--deep);color:#fff;overflow:hidden}
+.dk .band.dark{background:color-mix(in srgb,var(--deep) 45%,#070605)}
+.sh{max-width:760px;margin-bottom:clamp(40px,5vw,64px)}
+.eb{display:flex;align-items:center;gap:14px;margin:0 0 22px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.dark .eb{color:color-mix(in srgb,#fff 70%,transparent)}
+.eb .n{color:var(--deep);font-variant-numeric:tabular-nums}
+.dk .eb .n,.dark .eb .n{color:var(--acc)}
+.eb .bar{width:44px;height:1px;background:currentColor;opacity:.5}
+h2{font-size:calc(clamp(36px,5vw,68px) * var(--hs));text-wrap:balance}
+.s-be h2,.s-gite h2,.s-resto h2{line-height:1.04}
+.s-be h2{font-size:clamp(40px,5.4vw,74px)}
+.intro{font-size:18px;color:var(--mut);margin:22px 0 0;max-width:36em}
+.dark .intro{color:color-mix(in srgb,#fff 78%,transparent)}
+.note{display:flex;gap:10px;align-items:center;color:var(--mut);font-size:14.5px;margin:28px 0 0}
+.dark .note{color:color-mix(in srgb,#fff 70%,transparent)}
+
+/* cartes */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;gap:12px;min-height:290px;padding:34px 30px 30px;border-radius:var(--r);background:var(--card);box-shadow:0 1px 0 var(--line),0 30px 60px -40px rgba(20,15,10,.25);overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s,background .5s,color .5s}
+.card::before{content:"";position:absolute;inset:auto -30% -60% auto;width:240px;height:240px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 30%,transparent),transparent);opacity:0;transition:opacity .5s}
+.card:hover{transform:translateY(-6px);box-shadow:0 1px 0 var(--line),0 40px 70px -35px rgba(20,15,10,.35)}
+.card:hover::before{opacity:1}
+.cn{font:500 14px/1 var(--fb);letter-spacing:.1em;color:var(--mut);margin-bottom:auto;padding-bottom:40px}
+.card h3{font-size:calc(clamp(24px,2.2vw,30px) * var(--hs));line-height:1.1}
+.s-be .card h3,.s-gite .card h3,.s-resto .card h3{font-size:clamp(26px,2.4vw,32px)}
+.card p{margin:0;color:var(--mut);font-size:15.5px}
+.go{position:absolute;right:24px;top:26px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:background .4s,color .4s,transform .5s var(--ease)}
+.card:hover .go{background:var(--acc);color:var(--onacc);border-color:transparent;transform:rotate(-45deg)}
+.priced .card{min-height:330px}
+.price{font:var(--hw) clamp(34px,3.4vw,46px)/1 var(--fd)!important;color:var(--ink)!important;font-stretch:calc(var(--wd) * 1%);letter-spacing:var(--hls)}
+.card.feat{background:var(--deep);color:#fff;transform:translateY(-12px)}
+.card.feat p,.card.feat .cn{color:color-mix(in srgb,#fff 75%,transparent)}
+.card.feat .price{color:var(--acc)!important}
+.card.feat .go{border-color:color-mix(in srgb,#fff 30%,transparent)}
+.card.feat::after{content:"Le plus choisi";position:absolute;top:28px;right:78px;font:600 11.5px/1 var(--fb);letter-spacing:.1em;text-transform:uppercase;background:var(--acc);color:var(--onacc);padding:7px 10px;border-radius:99px}
+
+/* engagements */
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:color-mix(in srgb,#fff 14%,transparent);border-radius:var(--r);overflow:hidden;border:1px solid color-mix(in srgb,#fff 14%,transparent)}
+.feat-i{padding:36px 30px;background:color-mix(in srgb,var(--deep) 92%,#000);transition:background .5s}
+.dk .feat-i{background:color-mix(in srgb,var(--deep) 30%,#0b0a09)}
+.feat-i:hover{background:color-mix(in srgb,var(--deep) 80%,var(--acc))}
+.ib{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--acc);margin-bottom:26px}
+.ib .ic{width:24px;height:24px}
+.big-n{display:block;font:var(--hw) 56px/1 var(--fd);color:var(--acc);margin-bottom:22px;font-stretch:calc(var(--wd) * 1%)}
+.feat-i h3{font-size:calc(24px * var(--hs) + 2px);margin-bottom:10px;line-height:1.15}
+.feat-i p{margin:0;color:color-mix(in srgb,#fff 72%,transparent);font-size:15.5px}
+
+/* à propos (bien-être) */
+.about{background:var(--soft)}
+.about-g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center}
+.portrait{position:relative}
+.ph{aspect-ratio:4/5;border-radius:999px 999px 26px 26px;background:linear-gradient(160deg,color-mix(in srgb,var(--deep) 75%,#fff),var(--deep));display:grid;place-items:end center;padding:34px;color:#fff;text-align:center;font-size:14.5px;overflow:hidden;position:relative}
+.ph::before{content:"";position:absolute;inset:12px;border-radius:inherit;border:1px solid color-mix(in srgb,var(--acc) 60%,transparent)}
+.ph::after{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;top:14%;left:15%;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 55%,transparent),transparent)}
+.ph span{position:relative;z-index:1;opacity:.9}
+.ph-b{position:absolute;right:-18px;bottom:60px;width:110px;height:110px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font:italic 500 38px/1 var(--fd);box-shadow:0 20px 40px -20px rgba(0,0,0,.5);animation:spin 30s linear infinite}
+@keyframes spin{50%{transform:rotate(10deg)}}
+.about-t p{font-size:18.5px;color:var(--mut)}
+.sig{font:italic 500 34px/1 var(--fd)!important;color:var(--deep)!important;margin-top:30px}
+
+/* déroulé */
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(24px,4vw,56px);position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:44px;height:1px;background:var(--line)}
+.tl-i{position:relative}
+.tl-n{display:grid;place-items:center;width:88px;height:88px;border-radius:50%;background:var(--bg);border:1px solid var(--line);font:italic 500 32px/1 var(--fd);color:var(--deep);margin-bottom:30px;position:relative;transition:background .5s,color .5s}
+.tl-i:hover .tl-n{background:var(--deep);color:var(--acc)}
+.tl-i h3{font-size:30px;margin-bottom:10px}
+.tl-i p{color:var(--mut);margin:0}
+
+/* réalisations */
+.gal{display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:repeat(2,minmax(220px,1fr));gap:18px}
+.ba{grid-row:span 2;position:relative;border-radius:var(--r);overflow:hidden;min-height:460px;user-select:none}
+.ba-a,.ba-b{position:absolute;inset:0;display:flex;align-items:flex-start;padding:22px}
+.ba-a{background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 70%,#fff),var(--acc) 40%,var(--deep));}
+.ba-a::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 80px,rgba(255,255,255,.12) 80px 81px),repeating-linear-gradient(0deg,transparent 0 80px,rgba(255,255,255,.12) 80px 81px)}
+.ba-b{background:linear-gradient(135deg,#9a958c,#5f5b55);clip-path:inset(0 calc(100% - var(--p)) 0 0);filter:saturate(.3)}
+.ba-b::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(35deg,transparent 0 14px,rgba(0,0,0,.08) 14px 16px)}
+.ba span{position:relative;z-index:2;background:rgba(10,10,10,.72);color:#fff;font:600 12px/1 var(--fb);letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.ba-a{justify-content:flex-end}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
+.ba-h{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:#fff;z-index:3;pointer-events:none}
+.ba-h::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-size:22px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.ba-c{position:absolute;left:22px;bottom:22px;right:22px;z-index:4;margin:0;color:#fff;font-weight:600;text-shadow:0 2px 12px rgba(0,0,0,.4);pointer-events:none}
+.tile{border-radius:var(--r);background:linear-gradient(150deg,var(--soft),color-mix(in srgb,var(--deep) 22%,var(--bg)));display:flex;align-items:flex-end;padding:22px;color:var(--ink);font-weight:600;position:relative;overflow:hidden}
+.tile::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 25%,color-mix(in srgb,var(--acc) 35%,transparent),transparent 55%);transition:transform .8s var(--ease)}
+.tile:hover::before{transform:scale(1.3)}
+.tile span{position:relative}
+
+/* zone */
+.zone-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,90px);align-items:center}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{display:flex;align-items:center;gap:6px;padding:10px 16px;border-radius:99px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;font-weight:500;transition:background .3s,color .3s}
+.chips li:hover{background:var(--deep);color:#fff}
+.chips .ic{width:16px;height:16px;color:var(--deep)}
+.dk .chips .ic{color:var(--acc)}
+.chips li:hover .ic{color:var(--acc)}
+.radar{position:relative;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--deep) 16%,var(--bg)),color-mix(in srgb,var(--deep) 5%,var(--bg)) 70%);overflow:visible}
+.rings b{position:absolute;inset:0;border-radius:50%;border:1px dashed color-mix(in srgb,var(--deep) 28%,transparent)}
+.dk .rings b{border-color:color-mix(in srgb,var(--acc) 30%,transparent)}
+.rings b:nth-child(2){inset:14%}.rings b:nth-child(3){inset:28%}.rings b:nth-child(4){inset:42%}
+.sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,color-mix(in srgb,var(--acc) 40%,transparent),transparent 25%);animation:sweep 6s linear infinite;mask:radial-gradient(circle,#000 70%,transparent 71%)}
+@keyframes sweep{to{transform:rotate(1turn)}}
+.pt{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:13.5px;font-weight:600;background:var(--card);padding:6px 12px 6px 8px;border-radius:99px;box-shadow:0 8px 24px -12px rgba(0,0,0,.35)}
+.pt i{width:9px;height:9px;border-radius:50%;background:var(--deep)}
+.dk .pt i{background:var(--acc)}
+.pt.base{background:var(--deep);color:#fff;font-size:15px;padding:10px 16px 10px 12px;z-index:2}
+.pt.base i{background:var(--acc);box-shadow:0 0 0 0 var(--acc);animation:pulse 2.4s infinite}
+
+/* avis */
+.rvs{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px}
+.rv{margin:0;padding:34px;border-radius:var(--r);background:var(--card);box-shadow:0 1px 0 var(--line),0 30px 60px -45px rgba(0,0,0,.3);display:flex;flex-direction:column;gap:18px}
+.rv.main{background:var(--deep);color:#fff}
+.stars{color:var(--acc);letter-spacing:3px;font-size:18px}
+.rv blockquote{margin:0;font:400 19px/1.45 var(--fd);flex:1;font-stretch:100%;letter-spacing:0;text-transform:none}
+.s-be .rv blockquote,.s-gite .rv blockquote,.s-resto .rv blockquote{font-size:23px;font-style:italic}
+.rv.main blockquote{font-size:24px}
+.s-be .rv.main blockquote,.s-gite .rv.main blockquote,.s-resto .rv.main blockquote{font-size:30px}
+.rv figcaption{display:flex;align-items:center;gap:12px;font-weight:600;font-size:14.5px}
+.av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 25%,transparent);color:var(--deep);font-weight:700}
+.dk .av,.rv.main .av{color:var(--acc)}
+
+/* disponibilités */
+.dispo-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,90px);align-items:center}
+.dispo-g .btn{margin-top:30px}
+.calw{background:var(--card);border-radius:28px;padding:30px;box-shadow:0 40px 80px -50px rgba(0,0,0,.35),0 1px 0 var(--line)}
+.calh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+.calh b{font:500 30px/1 var(--fd)}.calh span{color:var(--mut);font-size:14px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal .h{text-align:center;font-size:12px;font-weight:700;color:var(--mut);padding:6px 0}
+.cal .d{aspect-ratio:1;border:0;border-radius:12px;background:var(--soft);color:var(--ink);font:600 15px/1 var(--fb);cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.cal .d:hover{transform:scale(1.08);background:color-mix(in srgb,var(--acc) 40%,var(--soft))}
+.cal .d.x{background:transparent;color:color-mix(in srgb,var(--ink) 30%,transparent);text-decoration:line-through;cursor:not-allowed;box-shadow:inset 0 0 0 1px var(--line)}
+.cal .d.in{background:color-mix(in srgb,var(--deep) 25%,var(--soft))}
+.cal .d.s{background:var(--deep);color:#fff}
+.legend{display:flex;gap:18px;margin-top:18px;font-size:13px;color:var(--mut)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px;background:var(--soft)}
+.legend .busy{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}.legend .sel{background:var(--deep)}
+.calout{margin:14px 0 0;font-weight:600;font-size:14.5px}
+
+/* carte restaurant */
+.carte-w .sh{margin-inline:auto;text-align:center}
+.carte-w .eb{justify-content:center}
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:46px}
+.tabs button{font:600 14px/1 var(--fb);padding:12px 20px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:background .3s,color .3s}
+.tabs button.on,.tabs button:hover{background:var(--acc);color:var(--onacc);border-color:transparent}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 70px;max-width:1040px;margin:0 auto;transition:opacity .3s}
+.menu.fade{opacity:.2}
+.dish{padding:24px 0;border-bottom:1px solid var(--line)}
+.dl{display:flex;align-items:baseline;gap:14px}
+.dl h3{font-size:27px;font-weight:500}
+.dl i{flex:1;border-bottom:1px dotted color-mix(in srgb,var(--ink) 35%,transparent);transform:translateY(-6px)}
+.dl span{font:500 22px/1 var(--fd);color:var(--acc)}
+.dish p{margin:8px 0 0;color:var(--mut);font-size:15px}
+.carte-w .note{justify-content:center;text-align:center}
+.infos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.info-i{background:var(--card);border-radius:var(--r);padding:34px;box-shadow:0 1px 0 var(--line)}
+.info-i h3{font-size:26px;margin-bottom:12px}
+.info-i>div{color:var(--mut);font-size:15.5px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td+td{text-align:right;color:var(--ink);font-weight:600}
+.small{font-size:13.5px;opacity:.8}
+
+/* contact */
+.contact .hero-bg .g1{left:auto;right:-30vw;top:-20vw}
+.ct-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,7vw,110px);align-items:start}
+.contact h2{color:#fff}
+.bigtel{display:inline-flex;align-items:center;gap:16px;margin:34px 0 18px;text-decoration:none;font:var(--hw) calc(clamp(34px,4.4vw,58px) * var(--hs))/1 var(--fd);letter-spacing:var(--hls);font-stretch:calc(var(--wd) * 1%);color:var(--acc)}
+.s-be .bigtel{font-style:italic}
+.bigtel .ic{width:56px;height:56px;padding:14px;border-radius:50%;background:var(--acc);color:var(--onacc);transition:transform .4s var(--ease)}
+.bigtel:hover .ic{transform:rotate(-12deg) scale(1.08)}
+.ct-l{display:flex;align-items:center;gap:12px;margin:10px 0;color:color-mix(in srgb,#fff 80%,transparent)}
+.ct-l .ic{color:var(--acc)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:clamp(26px,3vw,40px);border-radius:28px;background:color-mix(in srgb,#fff 7%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,#fff 16%,transparent);backdrop-filter:blur(10px)}
+.fld{display:flex;flex-direction:column;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:color-mix(in srgb,#fff 70%,transparent)}
+.fld.wide,.form .btn{grid-column:1/-1}
+.fld input,.fld select,.fld textarea{font:500 16px/1.4 var(--fb);color:#fff;background:color-mix(in srgb,#000 18%,transparent);border:1px solid color-mix(in srgb,#fff 18%,transparent);border-radius:12px;padding:14px 16px;outline:0;transition:border-color .3s,background .3s,box-shadow .3s;width:100%;text-transform:none;letter-spacing:0;color-scheme:dark}
+.fld select option{color:#111}
+.fld select{appearance:none;-webkit-appearance:none;width:100%;align-self:stretch;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 25%,transparent);background:color-mix(in srgb,#000 28%,transparent)}
+.form .btn{margin-top:8px}
+
+/* widget RDV bien-être */
+.bk{padding:clamp(26px,3vw,40px);border-radius:28px;background:color-mix(in srgb,#fff 8%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,#fff 16%,transparent);backdrop-filter:blur(10px)}
+.bk-t{display:flex;align-items:center;gap:10px;margin:0 0 22px;font:500 28px/1 var(--fd)}
+.bk-t span{font:600 11px/1 var(--fb);letter-spacing:.12em;text-transform:uppercase;padding:6px 9px;border-radius:99px;background:color-mix(in srgb,#fff 14%,transparent)}
+.bk-t .ic{color:var(--acc);width:26px;height:26px}
+.bk-days,.bk-times{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:14px}
+.bk-times{grid-template-columns:repeat(5,1fr);margin-bottom:24px}
+.bk button{font:600 14.5px/1 var(--fb);padding:14px 0;border-radius:12px;border:1px solid color-mix(in srgb,#fff 20%,transparent);background:transparent;color:#fff;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.bk button:hover{transform:translateY(-2px)}
+.bk button.on{background:var(--acc);color:var(--onacc);border-color:transparent}
+
+/* pied de page */
+.foot{background:#0d0c0b;color:#d8d2c8;padding:80px 0 34px;font-size:15px}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.6fr) auto auto;gap:60px;align-items:start;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.1)}
+.fw{font:var(--hw) clamp(40px,6vw,84px)/1 var(--fd);letter-spacing:var(--hls);text-transform:var(--ht);color:#fff;margin:0 0 16px;font-stretch:calc(var(--wd) * 1%)}
+.s-be .fw,.s-resto .fw{font-style:italic}
+.fl-t{margin:0;color:#9b958b}
+.foot-l,.foot-c{display:flex;flex-direction:column;gap:10px}
+.foot a{text-decoration:none}.foot a:hover{color:var(--acc)}
+.foot-c a{font-weight:700;color:#fff;font-size:18px}
+.foot-b{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:26px;font-size:13px;color:#8a847a}
+
+.fab{position:fixed;right:16px;bottom:16px;z-index:40;display:none;box-shadow:0 14px 30px -8px rgba(0,0,0,.45)}
+
+/* apparition au défilement */
+.js .reveal{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1.1s var(--ease);transition-delay:calc(var(--d,0) * 90ms)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* thèmes */
+.s-artisan .hero,.s-auto .hero{background:linear-gradient(135deg,var(--deep),color-mix(in srgb,var(--deep) 60%,#000))}
+.s-artisan .hero-bg::after,.s-auto .hero-bg::after{content:"";position:absolute;inset:0;background-image:linear-gradient(color-mix(in srgb,#fff 6%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,#fff 6%,transparent) 1px,transparent 1px);background-size:64px 64px;mask:linear-gradient(120deg,#000,transparent 75%)}
+.s-artisan .h1,.s-auto .h1{line-height:.96}
+.s-coach .hero{background:radial-gradient(120% 90% at 80% 10%,color-mix(in srgb,var(--deep) 90%,var(--acc)),#050608 70%)}
+.s-coach .h1 .w:nth-last-child(-n+1)>span,.s-artisan .h1 .w:last-child>span{color:var(--acc)}
+.s-resto .hero{background:radial-gradient(100% 80% at 70% 30%,color-mix(in srgb,var(--deep) 60%,#1d1a16),#0b0a09 75%)}
+.s-resto .card,.s-coach .card{box-shadow:inset 0 0 0 1px color-mix(in srgb,#fff 8%,transparent)}
+.dk .card::before{opacity:.35}
+.dk .card.feat{background:var(--acc);color:var(--onacc)}
+.dk .card.feat .price{color:var(--onacc)!important}
+.dk .card.feat p,.dk .card.feat .cn{color:color-mix(in srgb,var(--onacc) 75%,transparent)}
+.dk .card.feat::after{background:var(--onacc);color:var(--acc)}
+.dk .rv.main{background:color-mix(in srgb,var(--deep) 60%,#000)}
+.dk .tile{background:linear-gradient(150deg,#1d1b18,color-mix(in srgb,var(--deep) 40%,#111))}
+.dk .scrolled .nav,.dk.scrolled .nav{background:color-mix(in srgb,var(--bg) 75%,transparent)}
+.dk .sig{color:var(--acc)!important}
+.dk .tl-n{color:var(--acc)}
+.dk .info-i{box-shadow:inset 0 0 0 1px color-mix(in srgb,#fff 8%,transparent)}
+
+@media (max-width:1000px){
+ .links{display:none}
+ .hero-grid,.about-g,.zone-g,.dispo-g,.ct-g{grid-template-columns:minmax(0,1fr)}
+ .hero{padding:118px 0 90px;min-height:auto}
+ .hero-visual{justify-self:center;max-width:440px;margin-top:10px}
+ .fl1{left:-8px}.fl2{right:-8px}
+ .rvs{grid-template-columns:minmax(0,1fr)}
+ .gal{grid-template-columns:minmax(0,1fr);grid-template-rows:auto}
+ .ba{grid-row:auto;min-height:360px}.tile{min-height:200px}
+ .menu{grid-template-columns:minmax(0,1fr)}
+ .foot-top{grid-template-columns:minmax(0,1fr)}
+ .card.feat{transform:none}
+ .radar{max-width:460px;width:100%;justify-self:center}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .nav{height:68px;margin-bottom:-68px}
+ .nav .btn.sm{display:none}
+ .ln{font-size:17px}.s-be .ln,.s-gite .ln,.s-resto .ln{font-size:20px}
+ .mono{width:36px;height:36px;font-size:13px}
+ .hero{padding:100px 0 80px}
+ .cue{display:none}
+ .ctas .btn{width:100%}
+ .fl{font-size:12.5px;padding:10px 12px 10px 10px}.fl .ic{width:32px;height:32px;padding:7px}
+ .fl1{top:6%}.fl2{bottom:4%}
+ .form{grid-template-columns:minmax(0,1fr)}
+ .fab{display:inline-flex}
+ .pt{font-size:11.5px;padding:4px 9px 4px 6px}.pt.base{font-size:13px}
+ .bk-days{grid-template-columns:repeat(3,1fr)}.bk-times{grid-template-columns:repeat(3,1fr)}
+ .card{min-height:0}.cn{padding-bottom:24px}
+ .ph-b{width:84px;height:84px;font-size:30px;right:0}
+ .tl::before{display:none}
+ .dl h3{font-size:23px}
+ .foot{padding-bottom:90px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .js .reveal,.js .vis,.js .fl,.js .h1 .w>span{opacity:1!important;transform:none!important}
+ .draw path,path.draw{stroke-dashoffset:0}
+}
+
 </style>
 </head>
 <body>
 <div class="strip">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var · <a href="mailto:erwann.laplante.pro@gmail.com" style="color:inherit">erwann.laplante.pro@gmail.com</a> · textes, prix et photos provisoires</div>
-<nav><b>Chez Fred</b><span><a href="#carte">La carte</a><a href="#infos">Horaires et accès</a><a href="#avis">Avis</a><a class="call" href="tel:+33494667150">04 94 66 71 50</a></span></nav>
-<section class="band hero"><div class="wrap">
-<div>
-<div class="badges"><span>Réservation en ligne</span><span>Cuisine traditionnelle maison</span><span>La Garde</span></div>
-<h1>Chez Fred</h1>
-<p>Une cuisine maison, généreuse, midi et soir.</p>
-<div class="btns"><a class="btn" href="#reserver">Réserver une table</a><a class="btn ghost" href="#carte">Voir la carte</a></div>
-</div>
-<div class="art"><svg viewBox="0 0 600 470" role="img" aria-label="Assiette, couverts et verre"><defs><clipPath id="cl"><rect width="600" height="470" rx="26"/></clipPath></defs><g clip-path="url(#cl)"><rect width="600" height="470" fill="#f5f1ec"/><circle cx="300" cy="235" r="165" fill="#fff"/><circle cx="300" cy="235" r="120" fill="none" stroke="#d9472b" stroke-width="10"/><circle cx="300" cy="235" r="70" fill="#d9472b" opacity=".35"/><rect x="80" y="90" width="16" height="290" rx="8" fill="#2b2b2b"/><path d="M70 90v70a18 18 0 0 0 36 0V90" stroke="#2b2b2b" stroke-width="8" fill="none"/><rect x="505" y="90" width="18" height="290" rx="9" fill="#2b2b2b"/><path d="M505 90c-26 20-26 100 0 120Z" fill="#2b2b2b"/><path d="M0 430H600V470H0Z" fill="#2b2b2b"/></g></svg></div>
-</div></section>
-<section class="band" id="carte"><div class="wrap">
-<h2>La carte</h2>
-<div class="tabs"><span>Formule midi</span><span>Plats</span><span>Suggestions</span><span>Desserts</span></div>
-<div class="menu"><div class="dish"><div><h3>Formule du midi</h3><p>Entrée + plat ou plat + dessert</p></div><span>—&nbsp;€</span></div><div class="dish"><div><h3>Entrecôte grillée</h3><p>Frites maison, sauce au poivre</p></div><span>—&nbsp;€</span></div><div class="dish"><div><h3>Burger du chef</h3><p>Pain artisanal, frites maison</p></div><span>—&nbsp;€</span></div><div class="dish"><div><h3>Café gourmand</h3><p>Trois douceurs maison</p></div><span>—&nbsp;€</span></div></div>
-<p class="small">Votre carte complète ici, modifiable en deux minutes depuis votre téléphone : plats du jour, ardoise, prix.</p>
-</div></section>
-<section class="band info" id="infos"><div class="wrap">
-<h2>Horaires et accès</h2>
-<div class="grid"><div><b>Horaires</b><table class="hours"><tr><td>Lundi</td><td>Vos horaires</td></tr><tr><td>Mardi au samedi</td><td>12 h-14 h · 19 h-22 h</td></tr><tr><td>Dimanche</td><td>Vos horaires</td></tr></table></div><div><b>Adresse</b>ZAC Saint-Michel, avenue Condorcet, 83130 La Garde<br><span class="small">Plan Google Maps intégré, itinéraire en un clic.</span></div><div><b>Groupes et événements</b>Anniversaires, repas d&#x27;équipe, privatisation : demande de devis en ligne.</div></div>
-</div></section>
-<section class="band" id="avis"><div class="wrap">
-<h2>Ils en parlent</h2>
-<div class="rev"><div><div class="st">★★★★★</div><p>Ici, vos vrais avis Google s&#x27;affichent automatiquement.</p><b>Avis Google</b></div><div><div class="st">★★★★★</div><p>Exemple d&#x27;avis : accueil chaleureux, cuisine délicieuse.</p><b>Exemple</b></div><div><div class="st">★★★★★</div><p>Exemple d&#x27;avis : réservation en ligne très pratique.</p><b>Exemple</b></div></div>
-</div></section>
-<section class="band contact" id="reserver"><div class="wrap">
-<div><h2>Réserver une table</h2><p>Votre demande arrive directement sur votre téléphone.</p><div class="big">04 94 66 71 50</div><p>ZAC Saint-Michel, avenue Condorcet, 83130 La Garde</p></div>
-<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Merci, demande envoyée (démo)'">
-<label>Votre nom<input required></label>
-<div class="row"><label>Date<input type="date" required></label><label>Heure<select><option>12:00</option><option>12:30</option><option>13:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option></select></label><label>Couverts<select><option>2</option><option>1</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 et plus</option></select></label></div>
-<label>Téléphone<input required></label>
-<label>Message<textarea rows="2"></textarea></label>
-<button class="btn" type="submit">Envoyer ma demande</button>
-</form>
-</div></section>
-<footer>Chez Fred · Cuisine traditionnelle maison à La Garde · Mentions légales</footer>
-<a class="btn fab" href="#reserver">Réserver</a>
+<nav class="nav"><div class="wrap nav-i"><a class="logo" href="#top"><span class="mono">CF</span><span class="ln">Chez Fred</span></a><div class="links"><a href="#carte">La carte</a><a href="#infos">Horaires et accès</a><a href="#avis">Avis</a><a href="#reserver">Contact</a></div><a class="btn pri sm" href="#reserver"><span>Réserver</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></nav>
+<main>
+<header class="hero" id="top"><div class="hero-bg"><i class="g1"></i><i class="g2"></i><i class="grain"></i></div><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow reveal"><span class="pulse"></span>Cuisine traditionnelle maison · La Garde</p><h1 class="h1 name"><span class="w"><span style="--i:0">Chez</span></span> <span class="w"><span style="--i:1">Fred</span></span></h1><p class="lead reveal" style="--d:3">Une cuisine maison, généreuse, midi et soir.</p><div class="ctas reveal" style="--d:4"><a class="btn pri" href="#reserver"><span>Réserver une table</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="#carte"><span>Voir la carte</span></a></div><ul class="trust reveal" style="--d:5"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Réservation en ligne</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Carte maison</li></ul></div><div class="hero-visual box"><div class="vis"><svg viewBox="0 0 520 600" role="img" aria-label="Assiette dressée vue du dessus"><defs><filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0"/></filter><radialGradient id="tb" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#3a2f26"/><stop offset="1" stop-color="#141110"/></radialGradient><radialGradient id="pl" cx=".45" cy=".4"><stop offset="0" stop-color="#ffffff"/><stop offset=".8" stop-color="#efe9e1"/><stop offset="1" stop-color="#d9d0c4"/></radialGradient><radialGradient id="sc" cx=".4" cy=".4"><stop offset="0" stop-color="#d9472b"/><stop offset="1" stop-color="#2b2b2b"/></radialGradient><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient><clipPath id="rc"><rect width="520" height="600" rx="28"/></clipPath></defs><g clip-path="url(#rc)"><rect width="520" height="600" fill="url(#tb)"/><g opacity=".08" stroke="#fff"><path d="M0 40 H520"/><path d="M0 86 H520"/><path d="M0 132 H520"/><path d="M0 178 H520"/><path d="M0 224 H520"/><path d="M0 270 H520"/><path d="M0 316 H520"/><path d="M0 362 H520"/><path d="M0 408 H520"/><path d="M0 454 H520"/><path d="M0 500 H520"/><path d="M0 546 H520"/><path d="M0 592 H520"/></g><ellipse cx="270" cy="318" rx="190" ry="186" fill="#000" opacity=".35"/><circle cx="260" cy="300" r="180" fill="url(#pl)"/><circle cx="260" cy="300" r="132" fill="none" stroke="#d8cfc2" stroke-width="2"/><circle cx="260" cy="300" r="92" fill="url(#sc)" opacity=".95"/><path d="M200 270 q40 -40 110 -6 q-20 40 -70 50 q-40 0 -40 -44z" fill="#fff" opacity=".12"/><ellipse cx="298" cy="312" rx="9" ry="4" transform="rotate(17 298 312)" fill="#6f9a4a"/><ellipse cx="269" cy="354" rx="9" ry="4" transform="rotate(80 269 354)" fill="#6f9a4a"/><ellipse cx="234" cy="315" rx="9" ry="4" transform="rotate(148 234 315)" fill="#6f9a4a"/><ellipse cx="204" cy="279" rx="9" ry="4" transform="rotate(200 204 279)" fill="#6f9a4a"/><ellipse cx="246" cy="257" rx="9" ry="4" transform="rotate(251 246 257)" fill="#6f9a4a"/><ellipse cx="282" cy="273" rx="9" ry="4" transform="rotate(308 282 273)" fill="#6f9a4a"/><ellipse cx="320" cy="283" rx="9" ry="4" transform="rotate(342 320 283)" fill="#6f9a4a"/><circle cx="304" cy="355" r="3" fill="#fff4e0" opacity=".85"/><circle cx="229" cy="367" r="4" fill="#fff4e0" opacity=".85"/><circle cx="209" cy="307" r="5" fill="#fff4e0" opacity=".85"/><circle cx="210" cy="242" r="3" fill="#fff4e0" opacity=".85"/><circle cx="279" cy="237" r="4" fill="#fff4e0" opacity=".85"/><circle cx="304" cy="277" r="5" fill="#fff4e0" opacity=".85"/><g fill="#c8c2b8"><rect x="38" y="140" width="10" height="320" rx="5"/><path d="M28 140 v70 q15 14 30 0 v-70 h-6 v60 h-4 v-60 h-6 v60 h-4 v-60z"/><rect x="472" y="230" width="10" height="230" rx="5"/><path d="M466 140 q22 30 16 100 h-10 z"/></g><circle cx="440" cy="90" r="46" fill="url(#gl)" stroke="#fff" stroke-opacity=".35"/><circle cx="440" cy="90" r="30" fill="#2b2b2b" opacity=".9"/><rect width="520" height="600" filter="url(#gr)"/></g></svg></div><div class="fl fl1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/></svg><div><b>Réservation en ligne</b><small>Confirmée sur votre téléphone</small></div></div><div class="fl fl2"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><div><b>Mardi au samedi</b><small>12 h-14 h · 19 h-22 h</small></div></div></div></div><a class="cue" href="#carte" aria-label="Défiler"><span></span></a></header>
+<div class="marquee" aria-hidden="true"><div class="mq-t"><span>Formule du midi</span><i>✦</i><span>Entrecôte grillée</span><i>✦</i><span>Burger du chef</span><i>✦</i><span>Café gourmand</span><i>✦</i><span>Cuisine traditionnelle maison</span><i>✦</i><span>La Garde</span><i>✦</i><span>Formule du midi</span><i>✦</i><span>Entrecôte grillée</span><i>✦</i><span>Burger du chef</span><i>✦</i><span>Café gourmand</span><i>✦</i><span>Cuisine traditionnelle maison</span><i>✦</i><span>La Garde</span><i>✦</i></div></div>
+<section class="band" id="carte"><div class="wrap carte-w"><div class="sh reveal"><p class="eb"><span class="n">01</span><span class="bar"></span>La carte</p><h2>La carte</h2></div><div class="tabs" role="tablist"><button type="button" class="on">Formule midi</button><button type="button" class="">Plats</button><button type="button" class="">Suggestions</button><button type="button" class="">Desserts</button></div><div class="menu"><div class="dish reveal" style="--d:0"><div class="dl"><h3>Formule du midi</h3><i></i><span>— €</span></div><p>Entrée + plat ou plat + dessert</p></div><div class="dish reveal" style="--d:1"><div class="dl"><h3>Entrecôte grillée</h3><i></i><span>— €</span></div><p>Frites maison, sauce au poivre</p></div><div class="dish reveal" style="--d:2"><div class="dl"><h3>Burger du chef</h3><i></i><span>— €</span></div><p>Pain artisanal, frites maison</p></div><div class="dish reveal" style="--d:3"><div class="dl"><h3>Café gourmand</h3><i></i><span>— €</span></div><p>Trois douceurs maison</p></div></div><p class="note reveal">Votre carte complète ici, modifiable en deux minutes depuis votre téléphone : plats du jour, ardoise, prix.</p></div></section><section class="band alt" id="infos"><div class="wrap"><div class="sh reveal"><p class="eb"><span class="n">02</span><span class="bar"></span>Pratique</p><h2>Horaires et accès</h2></div><div class="infos"><div class="info-i reveal" style="--d:0"><span class="ib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><h3>Horaires</h3><div><table class="hours"><tr><td>Lundi</td><td>Vos horaires</td></tr><tr><td>Mardi au samedi</td><td>12 h-14 h · 19 h-22 h</td></tr><tr><td>Dimanche</td><td>Vos horaires</td></tr></table></div></div><div class="info-i reveal" style="--d:1"><span class="ib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span><h3>Adresse</h3><div>ZAC Saint-Michel, avenue Condorcet, 83130 La Garde<br/><span class="small">Plan Google Maps intégré, itinéraire en un clic.</span></div></div><div class="info-i reveal" style="--d:2"><span class="ib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.5c0 5.4-7.5 10-7.5 10z"/></svg></span><h3>Groupes et événements</h3><div>Anniversaires, repas d'équipe, privatisation : demande de devis en ligne.</div></div></div></div></section><section class="band alt" id="avis"><div class="wrap"><div class="sh reveal"><p class="eb"><span class="n">03</span><span class="bar"></span>Avis</p><h2>Ils en parlent</h2></div><div class="rvs"><figure class="rv reveal main" style="--d:0"><div class="stars">★★★★★</div><blockquote>Ici, vos vrais avis Google s'affichent automatiquement.</blockquote><figcaption><span class="av">A</span>Avis Google</figcaption></figure><figure class="rv reveal" style="--d:1"><div class="stars">★★★★★</div><blockquote>Exemple d'avis : accueil chaleureux, cuisine délicieuse.</blockquote><figcaption><span class="av">E</span>Exemple</figcaption></figure><figure class="rv reveal" style="--d:2"><div class="stars">★★★★★</div><blockquote>Exemple d'avis : réservation en ligne très pratique.</blockquote><figcaption><span class="av">E</span>Exemple</figcaption></figure></div></div></section>
+<section class="band dark contact" id="reserver"><div class="hero-bg"><i class="g1"></i><i class="g2"></i><i class="grain"></i></div><div class="wrap ct-g"><div class="ct-side"><div class="sh reveal"><p class="eb"><span class="n">04</span><span class="bar"></span>Contact</p><h2>Réserver une table</h2></div><p class="intro reveal">Votre demande arrive directement sur votre téléphone.</p><a class="bigtel reveal" href="tel:+33494667150"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.3a11 11 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2z"/></svg><span>04 94 66 71 50</span></a><p class="ct-l reveal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>ZAC Saint-Michel, avenue Condorcet, 83130 La Garde</p></div><form class="form reveal" onsubmit="event.preventDefault();var b=this.querySelector('button');b.classList.add('ok');b.querySelector('span').textContent='Merci, demande envoyée (démo)'"><label class="fld wide"><span>Votre nom</span><input required placeholder=" "></label><label class="fld"><span>Date</span><input type="date" required placeholder=" "></label><label class="fld"><span>Heure</span><select><option>12:00</option><option>12:30</option><option>13:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option></select></label><label class="fld"><span>Couverts</span><select><option>2</option><option>1</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 et plus</option></select></label><label class="fld"><span>Téléphone</span><input required placeholder=" "></label><label class="fld wide"><span>Message</span><textarea rows="2" placeholder=" "></textarea></label><button class="btn pri wide" type="submit"><span>Envoyer ma demande</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form></div></section>
+</main>
+<footer class="foot"><div class="wrap"><div class="foot-top"><div><p class="fw">Chez Fred</p><p class="fl-t">Chez Fred · Cuisine traditionnelle maison à La Garde · Mentions légales</p></div><div class="foot-l"><a href="#carte">La carte</a><a href="#infos">Horaires et accès</a><a href="#avis">Avis</a><a href="#reserver">Contact</a></div><div class="foot-c"><a href="tel:+33494667150">04 94 66 71 50</a><span>La Garde · Var</span></div></div><div class="foot-b"><span>© 2027 Chez Fred</span><span>Site conçu par Erwann Laplante · maquette</span></div></div></footer>
+<a class="btn pri fab" href="#reserver"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/></svg><span>Réserver</span></a>
+<script>(function(){var d=document,h=d.documentElement;h.classList.add('js');
+requestAnimationFrame(function(){requestAnimationFrame(function(){h.classList.add('ready')})});
+var onS=function(){h.classList.toggle('scrolled',scrollY>40)};onS();addEventListener('scroll',onS,{passive:true});
+var els=d.querySelectorAll('.reveal');
+if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)})}else els.forEach(function(e){e.classList.add('in')});
+setTimeout(function(){els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('in')})},60);
+d.querySelectorAll('.ba').forEach(function(b){var i=b.querySelector('input');i.addEventListener('input',function(){b.style.setProperty('--p',i.value+'%')})});
+d.querySelectorAll('.tabs').forEach(function(t){var m=t.parentNode.querySelector('.menu');t.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;t.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});if(m){m.classList.add('fade');setTimeout(function(){m.classList.remove('fade')},250)}})});
+d.querySelectorAll('.bk').forEach(function(k){var go=k.querySelector('.bk-go span');var upd=function(){var a=k.querySelector('.bk-days .on'),b=k.querySelector('.bk-times .on');go.textContent='Réserver '+a.textContent.toLowerCase()+'. à '+b.textContent};
+k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});upd()});upd()});
+d.querySelectorAll('.cal').forEach(function(c){var a=null,z=null,out=c.parentNode.querySelector('.calout'),ds=[].slice.call(c.querySelectorAll('.d'));
+function paint(){ds.forEach(function(x){var n=+x.textContent;x.classList.toggle('s',n===a||n===z);x.classList.toggle('in',a&&z&&n>a&&n<z)});
+out.textContent=a&&z?('Du '+a+' au '+z+' juin · '+(z-a)+' nuit'+(z-a>1?'s':'')+' · demande prête à envoyer'):a?('Arrivée le '+a+' juin, choisissez le départ'):'Sélectionnez une date d\'arrivée puis de départ.'}
+c.addEventListener('click',function(e){var b=e.target.closest('.d');if(!b||b.disabled)return;var n=+b.textContent;
+if(!a||z||n<=a){a=n;z=null}else{var ok=true;ds.forEach(function(x){var m=+x.textContent;if(m>a&&m<n&&x.disabled)ok=false});if(ok)z=n;else{a=n;z=null}}paint()})});
+})();
+</script>
 </body>
 </html>
