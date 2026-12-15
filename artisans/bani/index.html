@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr" class="s-artisan caps">
 <head>
-<meta name="robots" content="noindex">
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="darkreader-lock">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bani · Électricité et travaux du bâtiment à La Garde</title>
 <meta name="claude:search" content="Maquette de site vitrine pour un artisan du bâtiment : accueil avec appel direct, prestations, réalisations, zone d&#x27;intervention, avis et demande de devis. Proposition de design pour un artisan indépendant.">
@@ -338,12 +340,6 @@ footer{padding:16vh 4vw 12vh;overflow:hidden}
  .cols{grid-template-columns:minmax(0,1fr)}
  footer{padding-bottom:16vh}
 }
-@media (prefers-reduced-motion:reduce){
- *,*::before,*::after{animation:none!important;transition:none!important}
- .rv,.ln>span,.giant .ln>span{opacity:1!important;transform:none!important}
- .dive{height:100vh}.dive-in{--p:0!important}
- .curtain{display:none}
-}
 
 </style>
 </head>
@@ -357,14 +353,14 @@ footer{padding:16vh 4vw 12vh;overflow:hidden}
 <div class="mq-note"><span>Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var · <a href="mailto:erwann.laplante.pro@gmail.com" style="color:inherit">erwann.laplante.pro@gmail.com</a> · textes et photos provisoires</span></div>
 <a class="fab" href="tel:+33625021486" aria-label="Appeler"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.3a11 11 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2z"/></svg></a>
 <script>(function(){
-var d=document,H=d.documentElement,RM=matchMedia('(prefers-reduced-motion: reduce)').matches,W=innerWidth,VH=innerHeight;
+var d=document,H=d.documentElement,RM=false,W=innerWidth,VH=innerHeight;
 function cl(x,a,b){return Math.max(a,Math.min(b,x))}
 function load(){H.classList.add('loaded');setTimeout(function(){var c=d.querySelector('.curtain');if(c)c.remove()},1500)}
 if(RM)load();else{addEventListener('load',function(){setTimeout(load,350)});setTimeout(load,2200)}
 /* apparitions */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.dataset.count!==undefined)count(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
 d.querySelectorAll('.rv,.giant,[data-count]').forEach(function(e){io.observe(e)});
-function count(el){var m=el.textContent.match(/^(\d+)(.*)$/);if(!m||RM)return;var n=+m[1],t0=performance.now();(function f(t){var k=cl((t-t0)/1400,0,1);k=1-Math.pow(1-k,3);el.textContent=Math.round(n*k)+m[2];if(k<1)requestAnimationFrame(f)})(t0)}
+function count(el){var m=el.textContent.match(/^(\d+)([^\/]*)$/);if(!m||RM)return;var n=+m[1],t0=performance.now();(function f(t){var k=cl((t-t0)/1400,0,1);k=1-Math.pow(1-k,3);el.textContent=Math.round(n*k)+m[2];if(k<1)requestAnimationFrame(f)})(t0)}
 /* éléments animés au défilement */
 var dive=d.querySelector('.dive'),diveIn=dive&&dive.querySelector('.dive-in');
 var hs=[].slice.call(d.querySelectorAll('.hs'));
