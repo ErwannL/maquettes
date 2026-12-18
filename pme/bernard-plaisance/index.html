@@ -3,6 +3,7 @@
 <head>
 <meta name="robots" content="noindex">
 <meta charset="utf-8">
+<meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bernard Plaisance · Location de bateaux à Hyères</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://images.unsplash.com">
@@ -15,7 +16,7 @@
 .marq{overflow:hidden;white-space:nowrap}.marq div{display:inline-block;animation:mq 38s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
 .grain:after{content:"";position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(4) infinite}
 @keyframes gr{50%{transform:translate(3%,-4%)}}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.marq div,.grain:after{animation:none}}
+
 
 :root{--navy:#0d2a2a;--blue:#2f6bff;--white:#f4f4ee;--sand:#e9e1d2;--line:#0d2a2a22}
 body{background:var(--white);color:var(--navy);font:400 16px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
@@ -81,7 +82,7 @@ footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin-top
 .depth{position:fixed;right:18px;top:50%;z-index:45;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;mix-blend-mode:difference;font:500 12px 'JetBrains Mono',monospace}
 .depth i{display:block;width:1px;height:28vh;background:linear-gradient(currentColor var(--d,0%),#ffffff33 0)}
 @media(max-width:860px){.zw{height:190vh}.tun{height:210vh}.depth{display:none}}
-@media (prefers-reduced-motion:reduce){.zw,.tun{height:auto}.zw .zt,.zw .hero .ph,.tun .ph,.tun .w,.pz>.ph{transform:none!important;opacity:1!important}.cr{clip-path:none}.zw .veil{display:none}}
+
 
 </style>
 </head>
@@ -106,7 +107,7 @@ window.pos=f=>{const s=f.item;if(!s)return;const o=s.options[s.selectedIndex],d=
 document.querySelectorAll('.chat').forEach(c=>{const log=c.querySelector('.log');c.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const q=document.createElement('div');q.className='msg me';q.textContent=b.textContent;log.appendChild(q);log.scrollTop=log.scrollHeight;
 setTimeout(()=>{const a=document.createElement('div');a.className='msg';a.textContent=b.dataset.a;log.appendChild(a);log.scrollTop=log.scrollHeight},500)})});addEventListener("scroll",()=>{const h=document.querySelector("header.top");if(h)h.classList.toggle("sc",scrollY>innerHeight*.6)},{passive:true});
 
-(function(){const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(rm)return;let tk=0;const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+(function(){let tk=0;const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
 const Z=[...document.querySelectorAll('.zw,.tun')],P=[...document.querySelectorAll('.pz,.cr')],D=document.querySelector('.depth');
 function f(){tk=0;const vh=innerHeight;Z.forEach(e=>{const r=e.getBoundingClientRect();e.style.setProperty('--p',cl(-r.top/(r.height-vh),0,1).toFixed(4))});
 P.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;e.style.setProperty('--y',cl((r.top+r.height/2-vh/2)/vh,-1.3,1.3).toFixed(4));e.style.setProperty('--c',cl((r.top-vh*.3)/(vh*.7),0,1).toFixed(4))});
