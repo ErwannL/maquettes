@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Pont images</title></head><body><p id="s">chargement...</p><script>
+window.files={};
+(async()=>{for(const n of ['icon.jpg','thumb1.jpg','thumb2.jpg','thumb3.jpg']){const b=await fetch(n).then(r=>r.blob());window.files[n]=new Blob([b],{type:'image/jpeg'});}
+document.getElementById('s').textContent='pret: '+Object.keys(window.files).join(', ');})();
+window.addEventListener('message',e=>{if(e.data&&e.data.want){e.source.postMessage({name:e.data.want,blob:window.files[e.data.want]},'*')}});
+</script></body></html>
