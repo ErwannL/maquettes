@@ -99,7 +99,7 @@ footer .cols b{display:block;font-size:11.5px;letter-spacing:.2em;text-transform
 </style>
 <meta name="noyau-maquette" content="pme/chateau-d-azur">
 <script defer src="https://noyau.unicorn-geological.ts.net/api/site/n.js" data-site="nys_-nLUzW1Wdi9lLkxgmLPhL7cd"></script>
-<link rel="stylesheet" href="../../_v4/pme.css?v=3">
+<link rel="stylesheet" href="../../_v4/pme.css?v=4">
 </head>
 <body class="grain">
 <header class="top"><a class="serif" style="font-size:26px" href="#">Château d'Azur</a><nav><a href="#reserver">Visites</a><a href="#vins">Les cuvées</a><span class="lang"><button data-lang="fr" class="on">FR</button> / <button data-lang="en">EN</button></span></nav></header>
@@ -138,6 +138,6 @@ f.onsubmit=e=>{e.preventDefault();const o=f.querySelector('.done');o.classList.a
 const cart={};document.querySelectorAll('[data-sku]').forEach(c=>{const o=c.querySelector('output');c.querySelectorAll('button').forEach(b=>b.onclick=()=>{cart[c.dataset.sku]=Math.max(0,(cart[c.dataset.sku]||0)+(+b.dataset.d));o.textContent=cart[c.dataset.sku];
 let t=0,n=0;document.querySelectorAll('[data-sku]').forEach(x=>{const q=cart[x.dataset.sku]||0;t+=q*+x.dataset.price;n+=q});const T=document.getElementById('cartT');if(T){T.textContent=eur(t);document.getElementById('cartN').textContent=n+(n>1?' bouteilles':' bouteille');document.getElementById('cartBar').classList.toggle('show',n>0)}})});
 </script>
-<script src="../../_v4/pme.js?v=3"></script>
+<script src="../../_v4/pme.js?v=4"></script>
 <script src="https://accueil-ia.erwannl.workers.dev/widget.js" data-client="m-pme--chateau-d-azur" data-label="Une question ?" async></script>
 </body></html>

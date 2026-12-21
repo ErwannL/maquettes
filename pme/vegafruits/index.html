@@ -96,7 +96,7 @@ html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}hea
 
 
 </style>
-<link rel="stylesheet" href="../../_v4/pme.css?v=3">
+<link rel="stylesheet" href="../../_v4/pme.css?v=4">
 </head>
 <body class="grain">
 <header class="top"><a class="logo x" href="#">Vegafruits</a><nav><a href="#savoir-faire">Savoir-faire</a><a href="#devis">Devis</a><a href="#suivi">Espace client</a><a href="#assistant">Assistant</a><span class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button></span><a class="cta" href="#devis" data-en="Get a quote">Devis</a></nav></header>
@@ -145,6 +145,6 @@ f.onsubmit=e=>{e.preventDefault();const o=f.querySelector('.done');o.classList.a
 const cart={};document.querySelectorAll('[data-sku]').forEach(c=>{const o=c.querySelector('output');c.querySelectorAll('button').forEach(b=>b.onclick=()=>{cart[c.dataset.sku]=Math.max(0,(cart[c.dataset.sku]||0)+(+b.dataset.d));o.textContent=cart[c.dataset.sku];
 let t=0,n=0;document.querySelectorAll('[data-sku]').forEach(x=>{const q=cart[x.dataset.sku]||0;t+=q*+x.dataset.price;n+=q});const T=document.getElementById('cartT');if(T){T.textContent=eur(t);document.getElementById('cartN').textContent=n+(n>1?' bouteilles':' bouteille');document.getElementById('cartBar').classList.toggle('show',n>0)}})});
 </script>
-<script src="../../_v4/pme.js?v=3"></script>
+<script src="../../_v4/pme.js?v=4"></script>
 <script src="https://accueil-ia.erwannl.workers.dev/widget.js" data-client="m-pme--vegafruits" data-label="Une question ?" async></script>
 </body></html>

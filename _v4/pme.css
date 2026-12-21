@@ -70,3 +70,6 @@ header.top.lux{mix-blend-mode:normal}
 .wide>.ph{z-index:0!important;filter:brightness(.5)}.wide>div:not(.ph){position:relative;z-index:1}
 .wide{height:auto;min-height:88vh}.wide .list{grid-template-columns:1fr!important;gap:0}
 .done:after{content:"Démonstration : rien n’est envoyé ni réservé.";display:block;margin-top:6px;font-size:13px;opacity:.75}
+
+/* l'assistant reste au-dessus de l'en-tête et de la mention */
+body>[data-accueil-ia]{position:static;z-index:auto;background:none}
