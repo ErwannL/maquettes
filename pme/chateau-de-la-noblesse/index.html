@@ -6,7 +6,7 @@
 <meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Château de la Noblesse · Bandol à La Cadière-d'Azur</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
@@ -93,10 +93,11 @@ html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}hea
 </style>
 <meta name="noyau-maquette" content="pme/chateau-de-la-noblesse">
 <script defer src="https://noyau.unicorn-geological.ts.net/api/site/n.js" data-site="nys_-nLUzW1Wdi9lLkxgmLPhL7cd"></script>
+<link rel="stylesheet" href="../../_v4/pme.css?v=1">
 </head>
 <body class="grain">
 <header class="top"><a class="serif" style="font-size:26px" href="#">La Noblesse</a><nav><a href="#vins">Boutique</a><a href="#reserver">Dégustation</a><span class="lang"><button data-lang="fr" class="on">FR</button> / <button data-lang="en">EN</button></span></nav></header>
-<div class="zw" style="--after:#f4efe7"><section class="hero"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1761489179799-c8ecad6ec719?auto=format&fit=crop&w=2400&q=80')"></div>
+<div class="zw" style="--after:#f4efe7"><section class="hero"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1761489179799-c8ecad6ec719?auto=format&fit=crop&w=1900&q=75')"></div>
 <div class="meta fade"><span>La Cadière-d'Azur</span><span>AOP Bandol</span><span>Famille depuis les années 1930</span></div>
 <h1 class="serif zt"><i data-en="Thirteen hectares of Bandol">Treize hectares de Bandol</i>Noblesse</h1><div class="veil"></div></section></div>
 <section class="intro"><div class="lbl rv">Le domaine</div><p class="big serif rv">Mourvèdre, grenache, cinsault : treize hectares sur les coteaux de La Cadière, une famille au domaine depuis les années 1930. <em>Des chiffres qui s'affichent enfin</em>, et une dégustation qui se réserve seule.</p></section>
@@ -110,7 +111,7 @@ html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}hea
 <form data-calc="x"><label>Expérience</label><select><option>Dégustation au caveau · gratuite</option><option>Visite de la cave et dégustation · 12 €</option><option>Dégustation commentée des cuvées · 20 €</option></select>
 <label>Date</label><input type="date" value="2027-04-17"><label>Créneau</label><div class="pick"><button type="button">10 h</button><button type="button" class=on>11 h 30</button><button type="button" disabled>15 h</button><button type="button">16 h 30</button></div>
 <label>Personnes</label><select><option>2</option><option>4</option><option>6</option><option>8 et plus</option></select>
-<button class="btn light" style="margin-top:36px">Réserver</button><div class="done">C'est réservé. Une confirmation vient de partir, et un rappel suivra la veille.</div></form></section><footer><div class="giant rv">La Noblesse</div><div class="cols"><div><b>Domaine</b>83740 La Cadière-d'Azur</div><div><b>Contact</b>04 94 98 72 07<br>chateau.noblesse@gmail.com</div><div><b>Superficie</b>13 hectares</div><div><b>Appellation</b>AOP Bandol</div></div></footer><div class="mq"><span>Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (erwann.laplante.pro@gmail.com). Ce n'est pas le site officiel de Château de la Noblesse.</span></div>
+<button class="btn light" style="margin-top:36px">Réserver</button><div class="done">C'est réservé. Une confirmation vient de partir, et un rappel suivra la veille.</div></form></section><footer><div class="giant rv">La Noblesse</div><div class="cols"><div><b>Domaine</b>83740 La Cadière-d'Azur</div><div><b>Contact</b>04 94 98 72 07<br>chateau.noblesse@gmail.com</div><div><b>Superficie</b>13 hectares</div><div><b>Appellation</b>AOP Bandol</div></div></footer><div class="mqf">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (erwann.laplante.pro@gmail.com). Ce n'est pas le site officiel de Château de la Noblesse.</div><div class="mq"><span>Maquette proposée par Erwann Laplante</span></div>
 <script>
 addEventListener("scroll",()=>{const h=document.querySelector("header.top");if(h)h.classList.toggle("sc",scrollY>innerHeight*.6)},{passive:true});
 
@@ -131,5 +132,6 @@ f.onsubmit=e=>{e.preventDefault();const o=f.querySelector('.done');o.classList.a
 const cart={};document.querySelectorAll('[data-sku]').forEach(c=>{const o=c.querySelector('output');c.querySelectorAll('button').forEach(b=>b.onclick=()=>{cart[c.dataset.sku]=Math.max(0,(cart[c.dataset.sku]||0)+(+b.dataset.d));o.textContent=cart[c.dataset.sku];
 let t=0,n=0;document.querySelectorAll('[data-sku]').forEach(x=>{const q=cart[x.dataset.sku]||0;t+=q*+x.dataset.price;n+=q});const T=document.getElementById('cartT');if(T){T.textContent=eur(t);document.getElementById('cartN').textContent=n+(n>1?' bouteilles':' bouteille');document.getElementById('cartBar').classList.toggle('show',n>0)}})});
 </script>
+<script src="../../_v4/pme.js?v=1"></script>
 <script src="https://accueil-ia.erwannl.workers.dev/widget.js" data-client="m-pme--chateau-de-la-noblesse" data-label="Une question ?" async></script>
 </body></html>
