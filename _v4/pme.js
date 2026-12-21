@@ -1,6 +1,9 @@
 (function(){var d=document,b=d.body,h=d.querySelector('header.top'),z=d.querySelector('.zw');
 if(z){var a=z.style.getPropertyValue('--after');if(a)b.style.setProperty('--after',a)}
 if(h&&getComputedStyle(h).mixBlendMode==='difference')h.classList.add('lux');
+// photos chargées à l'approche, à la bonne taille
+var L=[].slice.call(d.querySelectorAll('[data-bg]'));function put(e){var w=Math.max(320,Math.min(1900,Math.ceil((e.offsetWidth||innerWidth)*Math.min(devicePixelRatio||1,2)*1.15/160)*160));e.style.backgroundImage="url('"+e.dataset.bg.replace(/w=\d+&q=\d+/,'w='+w+'&q=72')+"')"}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);put(x.target)}})},{rootMargin:'900px 0px'});L.forEach(function(e){io.observe(e)})}else L.forEach(put);
 var t1=d.querySelector('.hero h1');d.querySelectorAll('.tun .w').forEach(function(e){var c=getComputedStyle(t1);e.style.fontFamily=c.fontFamily;e.style.fontWeight=c.fontWeight;e.style.fontVariationSettings=c.fontVariationSettings;e.style.fontStretch=c.fontStretch;e.style.textTransform=c.textTransform});
 // titres : jamais plus larges que leur colonne, jamais un mot coupé
 var T=[].slice.call(d.querySelectorAll('h1,h2,h3,.giant,.nums b,.steps b,.tun .w'));
