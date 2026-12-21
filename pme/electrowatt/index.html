@@ -6,7 +6,7 @@
 <meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Electrowatt · maquette</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
@@ -90,10 +90,11 @@ html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}hea
 
 
 </style>
+<link rel="stylesheet" href="../../_v4/pme.css?v=1">
 </head>
 <body class="grain">
 <header class="top"><a class="logo x" href="#">Electrowatt</a><nav><a href="#savoir-faire">Savoir-faire</a><a href="#devis">Devis</a><a href="#suivi">Espace client</a><a href="#assistant">Assistant</a><span class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button></span><a class="cta" href="#devis" data-en="Get a quote">Devis</a></nav></header>
-<div class="zw" style="--after:#f2efe9"><section class="hero"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=2400&q=80')"></div>
+<div class="zw" style="--after:#f2efe9"><section class="hero"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1900&q=75')"></div>
 <span class="mono fade">Muhlbach-sur-Bruche (67) · depuis 1984</span><h1 class="x zt">La chaleur sur mesure</h1>
 <div class="bar fade"><p>Résistances blindées, thermoplongeurs, batteries de chauffe et régulation : conçus et fabriqués en Alsace, de l&#x27;unité à la moyenne série.</p><span class="mono">Devis en ligne · réponse 48 h</span></div><div class="veil"></div></section></div>
 <div class="marq x"><div><span>Sur plan</span><span>Petite série</span><span>Prototype</span><span>Grande série</span><span>Délais tenus</span><span>Sur plan</span><span>Petite série</span><span>Prototype</span><span>Grande série</span><span>Délais tenus</span><span>Sur plan</span><span>Petite série</span><span>Prototype</span><span>Grande série</span><span>Délais tenus</span><span>Sur plan</span><span>Petite série</span><span>Prototype</span><span>Grande série</span><span>Délais tenus</span></div></div>
@@ -114,7 +115,7 @@ html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}hea
 <section class="split" id="assistant"><div class="chat"><h2 class="x">Un assistant qui répond la nuit</h2><p style="opacity:.75;max-width:30em">Il répond 24 h/24 à partir de vos propres informations, note les demandes et passe la main à l'équipe quand il le faut.</p>
 <div class="log"><div class="msg">Bonjour ! Je suis l'assistant de Electrowatt. Une question sur nos services ou un devis ?</div></div><div class="qs"><button type="button" data-a="Oui : envoyez votre plan (PDF, DXF ou STEP) avec la matière et la quantité, le bureau d&#x27;études revient vers vous sous 48 h avec un chiffrage.">Vous travaillez sur plan ?</button><button type="button" data-a="Ça dépend de la pièce et de la charge de l&#x27;atelier : je note votre besoin et un technicien vous rappelle avec un délai ferme.">Quels délais pour une série ?</button><button type="button" data-a="Avec plaisir : laissez votre nom, votre société et un numéro, je transmets à l&#x27;équipe commerciale.">Je veux être rappelé</button></div></div>
 <div class="pz side"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=80')"></div></div></section>
-<footer><div class="giant x">Electrowatt</div><div class="cols"><div><b>Adresse</b>9 rue de la Gare, 67130 Muhlbach-sur-Bruche</div><div><b>Téléphone</b>03 88 97 58 10</div><div><b>E-mail</b>info@electrowatt.fr</div><div><b>Maquette</b>Proposée par Erwann Laplante</div></div></footer><div class="mq"><span>Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (erwann.laplante.pro@gmail.com). Ce n'est pas le site officiel de Electrowatt.</span></div>
+<footer><div class="giant x">Electrowatt</div><div class="cols"><div><b>Adresse</b>9 rue de la Gare, 67130 Muhlbach-sur-Bruche</div><div><b>Téléphone</b>03 88 97 58 10</div><div><b>E-mail</b>info@electrowatt.fr</div><div><b>Maquette</b>Proposée par Erwann Laplante</div></div></footer><div class="mqf">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (erwann.laplante.pro@gmail.com). Ce n'est pas le site officiel de Electrowatt.</div><div class="mq"><span>Maquette proposée par Erwann Laplante</span></div>
 <script>
 window.dv=f=>{const r=f.querySelector('input[type=range]');if(r){document.getElementById('rv').textContent=(+r.value).toLocaleString('fr-FR')+' '+r.dataset.u}};
 document.querySelectorAll('.drop').forEach(d=>{const i=d.querySelector('input');d.onclick=()=>i.click();i.onchange=()=>{d.firstChild.textContent=i.files.length?('📎 '+i.files[0].name):d.dataset.t}});
@@ -138,5 +139,6 @@ f.onsubmit=e=>{e.preventDefault();const o=f.querySelector('.done');o.classList.a
 const cart={};document.querySelectorAll('[data-sku]').forEach(c=>{const o=c.querySelector('output');c.querySelectorAll('button').forEach(b=>b.onclick=()=>{cart[c.dataset.sku]=Math.max(0,(cart[c.dataset.sku]||0)+(+b.dataset.d));o.textContent=cart[c.dataset.sku];
 let t=0,n=0;document.querySelectorAll('[data-sku]').forEach(x=>{const q=cart[x.dataset.sku]||0;t+=q*+x.dataset.price;n+=q});const T=document.getElementById('cartT');if(T){T.textContent=eur(t);document.getElementById('cartN').textContent=n+(n>1?' bouteilles':' bouteille');document.getElementById('cartBar').classList.toggle('show',n>0)}})});
 </script>
+<script src="../../_v4/pme.js?v=1"></script>
 <script src="https://accueil-ia.erwannl.workers.dev/widget.js" data-client="m-pme--electrowatt" data-label="Une question ?" async></script>
 </body></html>

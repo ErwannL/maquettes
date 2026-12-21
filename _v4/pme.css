@@ -1,0 +1,66 @@
+/* Finitions communes aux maquettes PME */
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.x{line-height:1}
+.hero h1,.head h2,.split h2,.chap h2,.book h2,.sec h2,footer .giant{line-height:1}
+h1.x,h2.x,h3.x,.giant.x,.w.x{line-height:1.04}
+.hero h1.serif,.chap h2,.book h2,h2.serif{line-height:.98}
+.hero h1{padding-bottom:.06em}
+/* mention discrète : courte à l'écran, complète en pied de page */
+.mq{left:12px;bottom:12px;transition:opacity .4s,transform .4s}
+.mq span{font-size:12px;line-height:1.25;padding:7px 12px;border-radius:99px;background:#111d;max-width:none!important;white-space:nowrap}
+.mqf{position:relative;z-index:1;background:#111;color:#cfcfcf;font:400 13.5px/1.5 system-ui,sans-serif;padding:18px 3vw 84px}
+.mqf a{text-decoration:underline;text-underline-offset:3px}
+body.fin .mq,#cartBar.show~.mq{opacity:0;transform:translateY(20px);pointer-events:none}
+.hero{padding-bottom:max(4vh,66px)!important}
+.hero>h1.serif{bottom:max(5vh,70px)}
+/* en-tête lisible, qui s'efface en descendant */
+header.top{transition:background .35s,padding .35s,transform .45s cubic-bezier(.2,.7,.1,1),color .3s!important}
+header.top.up{transform:translateY(-105%)}
+header.top.lux.sc{mix-blend-mode:normal;background:var(--paper);color:var(--ink);padding-top:14px;padding-bottom:14px;box-shadow:0 1px 0 #0002}
+.lang button{min-width:36px;min-height:34px}
+header.top nav a{padding-top:10px;padding-bottom:10px}
+.cta{white-space:nowrap}
+/* le contenu glisse par-dessus la photo au lieu d'un écran vide */
+.zw{height:250vh;margin-bottom:-100vh}
+:where(.zw~*){position:relative;z-index:1}
+:where(.zw~section,.zw~div:not(.mq):not(.depth):not(#cartBar)){background-color:var(--after,#fff)}
+.zw .veil{background:#000;opacity:calc(var(--p,0)*.5)}
+.zw .zt{transform:scale(calc(1 + var(--p,0)*1.5)) translateY(calc(var(--p,0)*-6vh))}
+/* tunnel photo : mot toujours lisible */
+.tun .ph{filter:brightness(calc(.72 - var(--p,0)*.1))}
+.tun .w{mix-blend-mode:normal;color:#fff;text-shadow:0 4px 50px #0009;transform:scale(calc(.75 + var(--p,0)*.6));opacity:calc(2.4 - var(--p,0)*2.4)}
+.tun small{opacity:min(calc(var(--p,0)*6 - 2),calc(4 - var(--p,0)*4));font-size:13px;letter-spacing:.2em;width:90vw;text-align:center;text-shadow:0 1px 14px #000}
+.depth{right:16px}
+.tun .ph{transform:scale(calc(.66 + var(--p,0)*.95))}
+/* texte d'accueil lisible sur toutes les photos */
+.hero:before{background:linear-gradient(#0009,#0000 26%,#0000 36%,#000000b0 82%,#000c)}
+.hero h1,.hero .bar,.hero>.mono,.hero>.coord,.hero .meta{text-shadow:0 1px 22px #0008}
+.rng{flex-wrap:wrap}
+/* petits textes */
+.mono,.coord,.lbl{font-size:13px}
+form label{font-size:12.5px;opacity:.82}
+.boat small,.sum span{font-size:12.5px;opacity:.8}
+.pick button,.chat .qs button{min-height:44px}
+.cal button{min-height:40px}
+.btn{transition:background .3s,color .3s,transform .3s}.btn:active{transform:scale(.985)}
+.ph{background-color:#8a8a86}
+@media(max-width:860px){
+.zw{height:220vh}
+.hero h1{font-size:min(17vw,120px)}
+.hero .meta{top:86px;flex-wrap:wrap;gap:4px 18px;font-size:12px;letter-spacing:.12em}
+.head h2,.chap h2,.split h2,.book h2{font-size:min(14vw,96px)}
+.hero .bar{gap:12px}.hero .bar p{font-size:16px;line-height:1.45}
+.sec{padding-top:11vh;padding-bottom:11vh}
+.chap{padding-top:10vh}
+.mq span{font-size:11.5px;padding:6px 11px}
+.two{grid-template-columns:1fr}.split{grid-template-columns:1fr!important}
+header.top{gap:10px}header.top nav{gap:10px!important}header.top .cta{padding:10px 12px;font-size:12px;letter-spacing:.02em}
+.sec .nums{grid-template-columns:1fr 1fr}.sec .nums div{padding:3.4vh 12px 3.4vh 0}.sec .nums div+div{border-left:0}.sec .nums div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+.hero:before{background:linear-gradient(#0009,#0000 22%,#0000 34%,#000000b8 68%,#000d)}
+body.loin .mq{opacity:0;transform:translateY(20px);pointer-events:none}
+.tun{height:180vh}
+form select,form input{font-size:16px}
+}
+footer .cols,footer .cols *{overflow-wrap:anywhere}
+@media(max-width:860px){.kind{flex-wrap:wrap}.kind button{padding-left:6px!important;padding-right:6px!important;font-size:12.5px!important;letter-spacing:0!important}}
