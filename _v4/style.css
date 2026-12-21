@@ -374,3 +374,13 @@ footer{padding:clamp(70px,12vh,140px) var(--x) 40px;overflow:hidden}
  .mb .btn{min-height:52px;flex:1;padding:0 14px;box-shadow:0 14px 30px -10px rgba(0,0,0,.55);font-size:15.5px;white-space:nowrap}.mb .btn.t{border:1px solid var(--line);flex:0 0 56px;padding:0;background:var(--paper);color:var(--ink)}
 }
 @media (max-width:430px){.fo .h{grid-column:1/-1}.hd h2,.h2{font-size:clamp(37px,11.4vw,48px)}.caps .hd h2,.caps .h2,.caps .zo .h2,.caps .fq .h2,.caps .bk .h2{font-size:clamp(29px,8.9vw,38px)}.s-coach .hd h2,.s-coach .h2,.s-coach .zo .h2,.s-coach .bk .h2,.s-coach .fq .h2{font-size:clamp(42px,13vw,58px)}}
+/* téléphone tenu en largeur : l'accueil défile normalement au lieu d'être épinglé */
+@media(max-height:520px){
+.dive{height:auto}.dive-in{position:relative;height:540px}
+.dive h1{font-size:min(var(--f),86px)}
+.v-a .dive-t{left:var(--x);right:var(--x);bottom:70px;transform:none;opacity:1}
+.v-b .dive-t,.v-c .dive-t{left:var(--x);right:var(--x);width:auto;top:84px;bottom:auto;height:204px;align-content:center;gap:14px;opacity:1}
+.v-b .dive-ph,.v-c .dive-ph{clip-path:inset(304px var(--x) 20px round var(--r))}
+.v-b .dive-ph img,.v-c .dive-ph img{--sx:0px;--sy:80px}
+.dive-r{flex-direction:row;align-items:center;gap:14px 30px}
+}
