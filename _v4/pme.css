@@ -29,7 +29,7 @@ header.top nav a{padding-top:10px;padding-bottom:10px}
 .zw .zt{transform:scale(calc(1 + var(--p,0)*1.5)) translateY(calc(var(--p,0)*-6vh))}
 /* tunnel photo : mot toujours lisible */
 .tun .ph{filter:brightness(calc(.72 - var(--p,0)*.1))}
-.tun .w{mix-blend-mode:normal;color:#fff;text-shadow:0 4px 50px #0009;transform:scale(calc(.75 + var(--p,0)*.6));opacity:calc(2.4 - var(--p,0)*2.4)}
+.tun .w{mix-blend-mode:normal;color:#fff;text-shadow:0 4px 50px #0009;transform:scale(calc(.72 + var(--p,0)*.45));opacity:calc(2.4 - var(--p,0)*2.4)}
 .tun small{opacity:min(calc(var(--p,0)*6 - 2),calc(4 - var(--p,0)*4));font-size:13px;letter-spacing:.2em;width:90vw;text-align:center;text-shadow:0 1px 14px #000}
 .depth{right:16px}
 .tun .ph{transform:scale(calc(.66 + var(--p,0)*.95))}
@@ -70,3 +70,17 @@ header.top.lux{mix-blend-mode:normal}
 .wide>.ph{z-index:0!important;filter:brightness(.5)}.wide>div:not(.ph){position:relative;z-index:1}
 .wide{height:auto;min-height:88vh}.wide .list{grid-template-columns:1fr!important;gap:0}
 .done:after{content:"Démonstration : rien n’est envoyé ni réservé.";display:block;margin-top:6px;font-size:13px;opacity:.75}
+
+/* l'assistant reste au-dessus de l'en-tête et de la mention */
+body>[data-accueil-ia]{position:static;z-index:auto;background:none}
+
+/* ciel très clair : photo un peu assombrie pour garder le titre lisible */
+.hero .ph[style*="1543418219"],.hero .ph[style*="1540541338287"]{filter:brightness(.7)}
+.hero:has(>.in) .ph{filter:brightness(.8)}
+.fleet .t{gap:10px}
+@media(max-width:860px){
+.hero:has(>.in) .ph{filter:brightness(.62)}
+.hero:has(>.meta) .ph{filter:brightness(.86)}
+.lang{flex-shrink:0;white-space:nowrap}header.top .cta{max-width:42vw;overflow:hidden;text-overflow:ellipsis}
+header.top .cta{font-size:11px;padding:10px 9px}
+}
