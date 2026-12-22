@@ -5,5 +5,6 @@ textarea{width:100%;min-height:76px;border:1.5px solid #1c1f2288;border-radius:4
 .tu input+span{gap:9px;justify-content:flex-start;padding-left:10px;text-align:left}.tu i{width:26px;height:26px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px #0004}
 header.t .lo{overflow:hidden;text-overflow:ellipsis;padding:14px 15px;margin-left:-15px}
 @media(max-width:760px){.st .ct{margin-top:12px;font-size:20px}.ct li{padding:7px 0}}
-.st>div::before,.hero p::before{content:"";position:absolute;inset:-70px -90px -60px -60px;background:radial-gradient(closest-side,color-mix(in srgb,var(--sh) 58%,transparent),color-mix(in srgb,var(--sh) 34%,transparent) 55%,transparent);z-index:-1;pointer-events:none}
+.st>div::before,.hero p::before{content:"";position:absolute;inset:-150px -260px -150px -260px;background:radial-gradient(closest-side,color-mix(in srgb,var(--sh) 46%,transparent),color-mix(in srgb,var(--sh) 26%,transparent) 50%,color-mix(in srgb,var(--sh) 8%,transparent) 78%,transparent);z-index:-1;pointer-events:none}
 @media(max-width:760px){header.t .lo{font-size:18px}}
+header.t .btn{white-space:nowrap;flex:none}@media(max-width:760px){header.t .btn{padding:0 14px}header.t{gap:10px}}
