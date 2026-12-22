@@ -1,150 +1,120 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta name="robots" content="noindex">
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Electrowatt · maquette</title>
+<title>Electrowatt · Résistances électriques sur mesure</title>
+<meta name="theme-color" content="#ccd5d9">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Electrowatt">
+<meta property="og:title" content="Electrowatt · La chaleur sur mesure">
 <meta property="og:description" content="Une proposition de site pour Electrowatt, par Erwann Laplante.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70">
+<meta property="og:image" content="https://erwannl.github.io/maquettes/pme/electrowatt/apercu.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1116'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23f2efe9'%3EE%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23140d0b'/%3E%3Cpath d='M10 40 q5 -26 11 0 t11 0 t11 0 t11 0' fill='none' stroke='%23ff5a1c' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="../../_v5/f/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="../../_v5/three.js">
+<link rel="stylesheet" href="../../_v5/base.css?v=1">
 <style>
-*{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
-.mq{position:fixed;left:14px;bottom:14px;z-index:60;pointer-events:none}.mq span{display:block;pointer-events:auto;max-width:min(440px,80vw)!important;text-align:left!important;background:#111;color:#eee;font:500 11.5px/1.3 system-ui,sans-serif;letter-spacing:.02em;padding:8px 14px;border-radius:2px;max-width:92vw;text-align:center}
-.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s cubic-bezier(.2,.7,.1,1),transform 1.1s cubic-bezier(.2,.7,.1,1)}.rv.in{opacity:1;transform:none}
-.ph{background-size:cover;background-position:center}
-.marq{overflow:hidden;white-space:nowrap}.marq div{display:inline-block;animation:mq 38s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
-.grain:after{content:"";position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(4) infinite}
-@keyframes gr{50%{transform:translate(3%,-4%)}}
-
-
-:root{--ink:#0e1116;--acc:#ff5a1f;--paper:#f2efe9;--line:#0e111622}
-body{background:var(--paper);color:var(--ink);font:400 16px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
-.x{font-family:'Archivo',sans-serif;font-stretch:62%;font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
-header.top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:18px 3vw;color:#fff;--navy:var(--ink)}
-header.top .logo{font-size:24px;max-width:46vw;line-height:1}header.top nav{display:flex;gap:26px;align-items:center;font:600 13px 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.06em}
-.lang button{background:none;border:1px solid currentColor;color:inherit;padding:4px 8px;cursor:pointer;font-size:11px;opacity:.5}.lang button.on{opacity:1;background:#fff;color:var(--ink)}
-.cta{background:var(--acc);color:var(--ink);padding:12px 20px}
-.hero{position:relative;height:100svh;min-height:640px;color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:0 3vw 4vh}
-.hero .ph{position:absolute;inset:0;background-color:#222}
-.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,0) 35%,rgba(0,0,0,.7))}
-.hero>*{position:relative;z-index:2}
-.hero h1{font-size:clamp(64px,13vw,230px);line-height:1;max-width:14ch}
-.hero .bar{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;border-top:1px solid #ffffff55;padding-top:18px;margin-top:3vh;font-size:14px}
-.hero .bar p{max-width:34em;font-size:17px}
-.mono{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.05em;text-transform:uppercase}
-.marq{background:var(--acc);color:var(--ink);padding:16px 0;font-size:clamp(28px,3.6vw,54px)}.marq span{padding:0 .6em}.marq span:nth-child(even){-webkit-text-stroke:1.5px var(--ink);color:transparent}
-.sec{padding:15vh 3vw}
-.head{display:grid;grid-template-columns:1.1fr 1fr;gap:4vw;align-items:end;margin-bottom:8vh}
-.head h2{font-size:clamp(56px,8.5vw,150px);line-height:1}
-.head p{font-size:19px;max-width:30em}
-.nums{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
-.nums div{padding:5vh 2vw 5vh 0}.nums div+div{padding-left:2vw;border-left:1px solid var(--line)}
-.nums b{display:block;font-size:clamp(54px,6vw,100px);line-height:1;color:var(--ink)}.nums span{font-size:15px;opacity:.7}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--ink)}
-.card{background:var(--paper);display:flex;flex-direction:column}
-.card .pz{aspect-ratio:4/3;background:#999}.card .t{padding:22px 22px 30px}
-.card h3{font-size:clamp(28px,2.6vw,40px);line-height:1;margin:10px 0 10px}.card p{opacity:.75;font-size:15px}
-.split{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;background:var(--ink);color:#fff}
-.split form,.split .chat{padding:12vh 4vw;display:flex;flex-direction:column}
-.split h2{font-size:clamp(54px,7vw,120px);line-height:1;margin-bottom:3vh}
-form label{font:500 11.5px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.08em;opacity:.6;margin:22px 0 10px;display:block}
-form select,form input{width:100%;background:none;border:1px solid #ffffff40;padding:14px 16px;font:600 17px 'Inter',sans-serif;outline:none;color-scheme:dark;border-radius:0}form option{color:#000}
-.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{background:none;border:1px solid #ffffff40;padding:12px 16px;cursor:pointer;font-size:15px;transition:.2s}.pick button.on{background:var(--acc);color:var(--ink);border-color:var(--acc)}
-.drop{border:1px dashed #ffffff60;padding:22px;text-align:center;font-size:15px;opacity:.85;cursor:pointer}.drop:hover{border-color:var(--acc)}
-.rng{display:flex;align-items:center;gap:16px}.rng input{padding:0;border:0;accent-color:var(--acc)}.rng b{font-size:30px;white-space:nowrap}
-.btn{margin-top:30px;background:var(--acc);color:var(--ink);border:0;padding:20px;font-size:24px;cursor:pointer;display:flex;justify-content:space-between;transition:background .3s}.btn:hover{background:#fff}.btn:after{content:"→"}
-.done{display:none;margin-top:18px;padding:16px;border:1px solid #ffffff40;font-size:15px}.done.show{display:block}
-.auto{background:var(--paper)}
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--ink);margin-bottom:8vh}
-.flow div{background:var(--paper);padding:30px 22px 36px}.flow b{font-size:64px;line-height:1;color:var(--acc);-webkit-text-stroke:1px var(--ink)}.flow h3{font-size:26px;line-height:1;margin:14px 0 8px}.flow p{font-size:15px;opacity:.75}
-.portal{border:1px solid var(--ink);background:#fff}.portal .bar2{display:flex;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line);font:500 12px 'JetBrains Mono',monospace}
-.portal table{width:100%;border-collapse:collapse;font-size:15px}.portal td,.portal th{padding:16px 20px;border-bottom:1px solid var(--line);text-align:left}.portal th{font:500 11px 'JetBrains Mono',monospace;text-transform:uppercase;opacity:.55}
-.prog{height:6px;background:var(--line);min-width:120px}.prog i{display:block;height:100%;background:var(--acc);width:0;transition:width 1.6s cubic-bezier(.2,.7,.1,1)}.in .prog i{width:var(--w)}
-.tag{display:inline-block;padding:3px 10px;font:500 11px 'JetBrains Mono',monospace;background:var(--ink);color:#fff;text-transform:uppercase}
-.chat .log{flex:1;min-height:280px;max-height:44vh;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:18px;border:1px solid #ffffff30;margin:22px 0}
-.msg{max-width:84%;padding:12px 16px;background:#ffffff14;font-size:15px}.msg.me{align-self:flex-end;background:var(--acc);color:var(--ink)}
-.chat .qs{display:flex;gap:8px;flex-wrap:wrap}.chat .qs button{background:none;border:1px solid #ffffff50;padding:10px 14px;cursor:pointer;font-size:14px;transition:.2s}.chat .qs button:hover{background:#fff;color:var(--ink)}
-.pz.side{min-height:60vh}
-footer{background:var(--ink);color:#fff;padding:10vh 3vw 8vh;overflow:hidden}
-footer .giant{font-size:clamp(60px,12vw,220px);line-height:1;color:var(--acc)}
-footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin-top:8vh;padding-top:20px;border-top:1px solid #ffffff44;font-size:14px}
-footer .cols b{display:block;font:500 11px 'JetBrains Mono',monospace;text-transform:uppercase;opacity:.55;margin-bottom:6px}
-@media(max-width:860px){header.top nav a:not(.cta){display:none}.head,.split,.nums,.flow,footer .cols{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.nums div+div{border-left:0;padding-left:0;border-top:1px solid var(--line)}.hero .bar{flex-direction:column;align-items:flex-start}.portal td:nth-child(3),.portal th:nth-child(3){display:none}}
-html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}header.top.sc{background:var(--navy);padding-top:12px;padding-bottom:12px}
-
-.zw{position:relative;height:235vh}.zw>.hero{position:sticky!important;top:0}
-.zw .hero .ph{animation:none!important;transform:scale(calc(1.04 + var(--p,0)*.95))!important;will-change:transform}
-.zw .zt{transform-origin:50% 75%;transform:scale(calc(1 + var(--p,0)*2.4)) translateY(calc(var(--p,0)*-6vh));opacity:calc(1 - var(--p,0)*1.7);will-change:transform,opacity}
-.zw .fade{opacity:calc(1 - var(--p,0)*2.6)}
-.zw .veil{position:absolute;inset:0;z-index:3;background:var(--after,#000);opacity:calc(var(--p,0)*1.25 - .25);pointer-events:none}
-.pz{overflow:hidden;position:relative}.pz>.ph{position:absolute;inset:-12% 0;transform:translateY(calc(var(--y,0)*-7%)) scale(calc(1.06 + (1 - var(--c,0))*.12));will-change:transform}
-.cr{clip-path:inset(calc(var(--c,1)*16%) calc(var(--c,1)*22%) calc(var(--c,1)*16%) calc(var(--c,1)*22%));will-change:clip-path}
-.tun{position:relative;height:260vh}.tun>div{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
-.tun .ph{position:absolute;inset:0;transform:scale(calc(.55 + var(--p,0)*1.1));border-radius:calc((1 - var(--p,0))*40px);filter:brightness(calc(1 - var(--p,0)*.25))}
-.tun .w{position:relative;z-index:2;font-size:clamp(70px,16vw,280px);line-height:1;text-align:center;color:#fff;mix-blend-mode:difference;transform:scale(calc(.6 + var(--p,0)*2.2));opacity:calc(1.6 - var(--p,0)*1.7);letter-spacing:-.03em;padding:0 3vw}
-.tun small{position:absolute;z-index:2;bottom:6vh;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:calc(1 - var(--p,0)*2)}
-.depth{position:fixed;right:18px;top:50%;z-index:45;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;mix-blend-mode:difference;font:500 12px 'JetBrains Mono',monospace}
-.depth i{display:block;width:1px;height:28vh;background:linear-gradient(currentColor var(--d,0%),#ffffff33 0)}
-@media(max-width:860px){.zw{height:190vh}.tun{height:210vh}.depth{display:none}}
-
-
+@font-face{font-family:Archivo;src:url(../../_v5/f/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--h:0;--ink:#12181b;--feu:#ff5a1c}
+body{background:#ccd5d9;color:var(--ink);font:450 18px/1.5 Archivo,system-ui,sans-serif;transition:color .5s}
+body.nuit{--ink:#f6ece6}
+.stage{background:#ccd5d9}
+/* le titre se dilate avec la température, comme le métal */
+h1,h2{line-height:.9;letter-spacing:-.035em;font-variation-settings:"wght" calc(180 + var(--h)*720),"wdth" calc(68 + var(--h)*50)}
+main{z-index:auto}
+/* noir sur le fond clair, blanc sur le métal sombre */
+@media(min-width:761px){h1 br{display:none}}
+h1{white-space:nowrap;font-size:min(14.8vw,40vh);text-align:center;position:relative;mix-blend-mode:difference;color:#cdd0d2}
+h2{font-size:clamp(44px,6.6vw,118px)}
+header.t{font-weight:550}
+header.t .lo{font-size:22px;font-variation-settings:"wght" 800,"wdth" 112;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;background:var(--ink);color:#fff;font-weight:650;border-radius:6px;transition:background .25s,color .25s}
+.nuit .btn{color:#140d0b}.btn:hover,.nuit .btn:hover{background:var(--feu);color:#160500}
+header.t .btn{min-height:44px;padding:0 18px}
+section{position:relative;padding:0 28px}
+.hero{min-height:125svh;padding-top:11svh}
+.hero p{position:absolute;left:28px;top:44svh;max-width:21ch;font-size:clamp(18px,1.5vw,22px);line-height:1.4}
+.hero p+p{left:auto;right:28px;text-align:right;max-width:24ch}
+.st{min-height:200svh}
+.st>div{position:sticky;top:26svh;margin-top:55svh;max-width:min(43vw,660px)}
+.st.d>div{margin-left:auto}
+.st p{max-width:38ch;margin:22px 0 26px;font-size:clamp(18px,1.4vw,21px)}
+.st ul{display:grid;gap:0;max-width:440px}.st li{padding:11px 0;border-top:1px solid currentColor;font-weight:600;display:flex;justify-content:space-between;gap:18px}.st li span{font-weight:400;opacity:.8;text-align:right}
+.calc .deg{opacity:0}
+.deg{position:fixed;z-index:6;left:50%;translate:-50% 0;bottom:26px;display:flex;align-items:flex-end;gap:14px;pointer-events:none;font-variant-numeric:tabular-nums;transition:opacity .4s}
+.deg i{width:6px;height:92px;border-radius:3px;background:#8886;position:relative;overflow:hidden}.deg i:after{content:"";position:absolute;inset:0;background:var(--feu);transform-origin:bottom;transform:inherit}
+.deg i b{position:absolute;inset:0;background:var(--feu);transform-origin:bottom}
+.deg i:after{display:none}
+.deg span{font-size:54px;line-height:.86;letter-spacing:-.04em;font-variation-settings:"wght" calc(250 + var(--h)*600),"wdth" 80}
+.deg small{font-size:22px}
+/* calcul */
+.cal{padding-top:18svh;padding-bottom:16svh;min-height:150svh}
+form{max-width:560px;background:#f4f1ec;color:#161210;border-radius:14px;padding:30px;margin-top:34px}
+form fieldset{margin-bottom:22px}legend,.rg label{font-weight:650}legend{margin-bottom:9px}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:#e0dad1;border-radius:9px;padding:4px}
+.seg label{position:relative;text-align:center}.seg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.seg span{display:grid;place-items:center;min-height:44px;border-radius:6px;font-weight:600;font-size:16px;padding:0 4px;line-height:1.1}.seg input:checked+span{background:#161210;color:#fff}.seg input:focus-visible+span{outline:2px solid var(--feu)}
+.rg{margin-bottom:16px}.rg div{display:flex;justify-content:space-between}.rg output{font-weight:650;font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:36px;background:none;cursor:pointer;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:#161210;border-radius:2px}input[type=range]::-moz-range-track{height:4px;background:#161210;border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-12px;border-radius:50%;background:var(--feu);border:4px solid #f4f1ec;box-shadow:0 0 0 2px #161210}input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--feu);border:4px solid #f4f1ec;box-shadow:0 0 0 2px #161210}
+.res{border-top:2px solid #161210;padding-top:16px;margin:8px 0 18px}
+.res strong{font-size:58px;line-height:1;letter-spacing:-.03em;font-variation-settings:"wght" 700,"wdth" 85;font-variant-numeric:tabular-nums}
+.res .j{height:12px;border-radius:6px;overflow:hidden;margin:12px 0;background:linear-gradient(90deg,#e0dad1 62.5%,#ffb79a 62.5%)}.res .j b{display:block;height:100%;background:#161210;transform-origin:left;transition:transform .35s}
+.trop .res .j b{background:#d4330a}.trop #avis{color:#b32805}#avis{font-weight:650}
+.em{display:grid;gap:8px;margin-bottom:12px}.em input{min-height:52px;border:1.5px solid #161210;border-radius:8px;padding:0 14px;background:#fff}
+form .btn{width:100%;background:#161210;color:#fff!important}form .btn:hover{background:#b32805}
+.ok{margin-top:14px;font-weight:650}form small{display:block;margin-top:12px;font-size:14px;opacity:.78}
+/* incandescence */
+.fin{padding:26svh 28px 12svh;min-height:120svh;color:#1b0600;display:flex;flex-direction:column;justify-content:space-between;gap:12svh}
+.fin h2{font-size:min(13vw,200px);font-variation-settings:"wght" 900,"wdth" 118}
+.fin .g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;border-top:2px solid;padding-top:20px;font-weight:600}
+.fin a{display:inline-flex;min-height:36px;align-items:center;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){
+section{padding-inline:16px}h1{font-size:23vw;margin-top:4svh}h2{font-size:12.4vw}
+.hero p{max-width:none;left:16px;right:16px;top:calc(100svh - 250px)}.hero p+p{display:none}
+.st>div{max-width:none;top:13svh}.st.d>div{margin:55svh 0 0}.st p{margin:14px 0 16px}
+.deg{left:16px;translate:none;bottom:16px}.deg i{height:56px}.deg span{font-size:38px}
+.cal{padding-top:56svh}form{padding:22px 16px}.seg span{font-size:15px}
+.cal{padding-top:10svh}.cal h2{font-size:11vw}form{background:none;color:inherit;padding:0;margin-top:20svh;display:flex;flex-direction:column}
+form .res{order:-1;border:0;margin:0 0 12px;padding:0}.res .j{margin:6px 0;height:8px}.res .j b{background:#fff}.trop #avis{color:#ff9a78}
+.ctl,.env{background:#f4f1ec;color:#161210;padding:16px 14px 6px;border-radius:14px}.env{margin-top:12px;padding-bottom:16px}
+form fieldset{margin-bottom:12px}legend{margin-bottom:5px}.rg{margin-bottom:4px}
+.st li{display:none}.fin{padding-inline:16px}.fin .g{grid-template-columns:1fr}.fin h2{font-size:15.4vw}}
+.no3d .stage{background:linear-gradient(#ccd5d9,#ff5a1c)}
 </style>
-<link rel="stylesheet" href="../../_v4/pme.css?v=6">
 </head>
-<body class="grain">
-<header class="top"><a class="logo x" href="#">Electrowatt</a><nav><a href="#savoir-faire">Savoir-faire</a><a href="#devis">Devis</a><a href="#suivi">Espace client</a><a href="#assistant">Assistant</a><span class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button></span><a class="cta" href="#devis" data-en="Get a quote">Devis</a></nav></header>
-<div class="zw" style="--after:#f2efe9"><section class="hero"><div class="ph" style="--bg:url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1900&q=75');--bgm:url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=70')"></div>
-<span class="mono fade">Muhlbach-sur-Bruche (67) · depuis 1984</span><h1 class="x zt">La chaleur sur mesure</h1>
-<div class="bar fade"><p>Résistances blindées, thermoplongeurs, batteries de chauffe et régulation : conçus et fabriqués en Alsace, de l&#x27;unité à la moyenne série.</p><span class="mono">Devis en ligne · réponse 48 h</span></div><div class="veil"></div></section></div>
-<div class="marq x"><div><span>Résistances blindées</span><span>Thermoplongeurs</span><span>Batteries de chauffe</span><span>Régulation</span><span>Sur mesure</span><span>Résistances blindées</span><span>Thermoplongeurs</span><span>Batteries de chauffe</span><span>Régulation</span><span>Sur mesure</span><span>Résistances blindées</span><span>Thermoplongeurs</span><span>Batteries de chauffe</span><span>Régulation</span><span>Sur mesure</span><span>Résistances blindées</span><span>Thermoplongeurs</span><span>Batteries de chauffe</span><span>Régulation</span><span>Sur mesure</span></div></div>
-<section class="sec" style="padding-bottom:0"><div class="nums"><div class="rv"><b class="x">43 ans</b><span>d&#x27;expérience, depuis 1984</span></div><div class="rv"><b class="x">20-49</b><span>collaborateurs</span></div><div class="rv"><b class="x">48 h</b><span>pour un devis chiffré</span></div><div class="rv"><b class="x">24/7</b><span>assistant en ligne</span></div></div></section>
-<section class="sec" id="savoir-faire"><div class="head"><h2 class="x rv">Ce que nous faisons</h2><p class="rv">Un bureau d&#x27;études à l&#x27;origine de plus de 80 % de la production : chaque résistance est adaptée aux spécifications du client.</p></div><div class="grid"><article class="card rv"><div class="pz"><div class="ph" data-bg="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=1100&q=80"></div></div><div class="t"><span class="mono" style="opacity:.55">01</span><h3 class="x">Résistances blindées</h3><p>Droites, formées, à ailettes, pour l’air, les gaz et les liquides.</p></div></article><article class="card rv"><div class="pz"><div class="ph" data-bg="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1100&q=80"></div></div><div class="t"><span class="mono" style="opacity:.55">02</span><h3 class="x">Thermoplongeurs</h3><p>Pour cuves et réservoirs industriels.</p></div></article><article class="card rv"><div class="pz"><div class="ph" data-bg="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1100&q=80"></div></div><div class="t"><span class="mono" style="opacity:.55">03</span><h3 class="x">Batteries de chauffe</h3><p>Sous-ensembles prêts à monter.</p></div></article><article class="card rv"><div class="pz"><div class="ph" data-bg="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1100&q=80"></div></div><div class="t"><span class="mono" style="opacity:.55">04</span><h3 class="x">Régulation</h3><p>Thermostats et coffrets de commande de puissance.</p></div></article><article class="card rv"><div class="pz"><div class="ph" data-bg="https://images.unsplash.com/photo-1589792923962-537704632910?auto=format&fit=crop&w=1100&q=80"></div></div><div class="t"><span class="mono" style="opacity:.55">05</span><h3 class="x">Étude thermique</h3><p>Le bureau d’études dimensionne avec vous.</p></div></article><article class="card rv"><div class="pz"><div class="ph" data-bg="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=1100&q=80"></div></div><div class="t"><span class="mono" style="opacity:.55">06</span><h3 class="x">Pièces de rechange</h3><p>Recommande en ligne d’une référence déjà livrée.</p></div></article></div></section>
-<section class="tun"><div><div class="ph" data-bg="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=2200&q=80"></div><div class="w x">Chaleur</div><small>De l’unité à la moyenne série</small></div></section>
-<section class="split" id="devis"><div class="pz side"><div class="ph" data-bg="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1600&q=80"></div></div>
-<form data-calc="dv"><h2 class="x">Votre devis, sans appel</h2><p style="opacity:.75;max-width:30em">Trois questions, une pièce jointe si besoin : la demande arrive complète chez Electrowatt, et vous recevez un accusé de réception tout de suite.</p>
-<label>Votre besoin</label><div class="pick"><button type="button" class=on>Résistance blindée</button><button type="button">Thermoplongeur</button><button type="button">Batterie de chauffe</button><button type="button">Pièce de rechange</button></div>
-<label>Puissance</label><div class="rng"><input type="range" min="100" max="20000" value="2000" data-u="W"><b class="x" id="rv"></b></div>
-<label>Délai</label><div class="pick"><button type="button">Urgent</button><button type="button" class=on>Sous 1 mois</button><button type="button">Sous 3 mois</button><button type="button">Pas pressé</button></div>
-<label>Plan, cahier des charges, photo</label><div class="drop" data-t="Déposer un fichier (PDF, DXF, JPG…)">Déposer un fichier (PDF, DXF, JPG…)<input type="file" hidden></div>
-<label>Votre e-mail professionnel</label><input type="email" placeholder="vous@societe.fr">
-<button class="btn x">Envoyer la demande</button><div class="done">Demande reçue. Elle est déjà dans le tableau de suivi de l'équipe, et votre devis chiffré arrive sous 48 h.</div></form></section>
-<section class="sec auto" id="suivi"><div class="head"><h2 class="x rv">Ce qui se fait tout seul</h2><p class="rv">Aujourd'hui, une demande passe par le téléphone, un e-mail, puis une ressaisie. Ici, elle suit un circuit automatique, du formulaire jusqu'à la facture.</p></div>
-<div class="flow"><div class="rv"><b class="x">01</b><h3 class="x">Demande</h3><p>Le formulaire et l’assistant récupèrent tout ce qu’il faut pour chiffrer.</p></div><div class="rv"><b class="x">02</b><h3 class="x">Devis</h3><p>Pré-rempli à partir de la demande, validé en un clic par l’équipe.</p></div><div class="rv"><b class="x">03</b><h3 class="x">Relance</h3><p>Le client reçoit un rappel automatique s’il n’a pas répondu.</p></div><div class="rv"><b class="x">04</b><h3 class="x">Suivi</h3><p>Il suit sa commande dans son espace, sans appeler.</p></div></div>
-<div class="portal rv"><div class="bar2"><span>Espace client · Electrowatt</span><span>Exemple</span></div><table><tr><th>N°</th><th>Objet</th><th>Avancement</th><th>Statut</th></tr><tr><td class="mono">D-2027-0142</td><td>Résistance blindée</td><td><div class="prog"><i style="--w:100%"></i></div></td><td><span class="tag">Devis envoyé</span></td></tr><tr><td class="mono">C-2027-0098</td><td>Thermoplongeur</td><td><div class="prog"><i style="--w:62%"></i></div></td><td><span class="tag">En cours</span></td></tr><tr><td class="mono">C-2027-0091</td><td>Batterie de chauffe</td><td><div class="prog"><i style="--w:100%"></i></div></td><td><span class="tag">Terminé</span></td></tr></table></div></section>
-<section class="split" id="assistant"><div class="chat"><h2 class="x">Un assistant qui répond la nuit</h2><p style="opacity:.75;max-width:30em">Il répond 24 h/24 à partir de vos propres informations, note les demandes et passe la main à l'équipe quand il le faut.</p>
-<div class="log"><div class="msg">Bonjour ! Je suis l'assistant de Electrowatt. Une question sur nos services ou un devis ?</div></div><div class="qs"><button type="button" data-a="Donnez-moi la référence ou les dimensions, la tension et la puissance : l’atelier vous chiffre la pièce.">Remplacer une résistance</button><button type="button" data-a="Indiquez le volume, le liquide et la température : un technicien dimensionne le thermoplongeur.">Chauffer une cuve</button><button type="button" data-a="Laissez votre nom, votre société et un numéro, on vous rappelle.">Être rappelé</button></div></div>
-<div class="pz side"><div class="ph" data-bg="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=80"></div></div></section>
-<footer><div class="giant x">Electrowatt</div><div class="cols"><div><b>Adresse</b>9 rue de la Gare, 67130 Muhlbach-sur-Bruche</div><div><b>Téléphone</b>03 88 97 58 10</div><div><b>E-mail</b>info@electrowatt.fr</div><div><b>Maquette</b>Proposée par Erwann Laplante</div></div></footer><div class="mqf">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (erwann.laplante.pro@gmail.com). Ce n'est pas le site officiel de Electrowatt.</div><div class="mq"><span>Maquette proposée par Erwann Laplante</span></div>
-<script>
-window.dv=f=>{const r=f.querySelector('input[type=range]');if(r){document.getElementById('rv').textContent=(+r.value).toLocaleString('fr-FR')+' '+r.dataset.u}};
-document.querySelectorAll('.drop').forEach(d=>{const i=d.querySelector('input');d.onclick=()=>i.click();i.onchange=()=>{d.firstChild.textContent=i.files.length?('📎 '+i.files[0].name):d.dataset.t}});
-document.querySelectorAll('.chat').forEach(c=>{const log=c.querySelector('.log');c.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const q=document.createElement('div');q.className='msg me';q.textContent=b.textContent;log.appendChild(q);log.scrollTop=log.scrollHeight;
-setTimeout(()=>{const a=document.createElement('div');a.className='msg';a.textContent=b.dataset.a;log.appendChild(a);log.scrollTop=log.scrollHeight},500)})});addEventListener("scroll",()=>{const h=document.querySelector("header.top");if(h)h.classList.toggle("sc",scrollY>innerHeight*.6)},{passive:true});
+<body>
+<div class="stage" aria-hidden="true"><picture><source media="(max-width:760px)" srcset="fond-m.jpg"><img class="po" src="fond.jpg" alt=""></picture><canvas id="c"></canvas></div>
+<header class="t"><a class="lo" href="#">Electrowatt</a>
+<nav><a href="#formes" data-en="Elements">Résistances</a><a href="#plongeurs" data-en="Immersion heaters">Thermoplongeurs</a><a href="#batteries" data-en="Heater banks">Batteries</a></nav>
+<div class="lang"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+<a class="btn" href="#calcul" data-en="Size mine">Dimensionner</a></header>
+<main>
+<section class="hero" data-s><h1 data-en="Heat, made <br>to measure">La chaleur <br>sur mesure</h1><p data-en="Heating elements designed and made in Alsace since 1984, from one-offs to medium series. Scroll: we are switching the power on.">Résistances électriques conçues et fabriquées en Alsace depuis 1984, de l'unité à la moyenne série. Faites défiler : on met sous tension.</p></section>
+<section class="st d" id="formes" data-s><div><h2 data-en="It bends to your part">Elle épouse votre pièce</h2><p data-en="Straight, bent, coiled or finned: a sheathed element takes the shape your machine leaves it.">Droite, formée, enroulée ou à ailettes : une résistance blindée prend la place que votre machine lui laisse.</p><ul><li data-en="Air<span>ovens, dryers, tunnels</span>">Air<span>fours, étuves, tunnels</span></li><li data-en="Liquids<span>tanks, baths, circuits</span>">Liquides<span>cuves, bains, circuits</span></li><li data-en="Gases<span>heating in ducts</span>">Gaz<span>réchauffage en gaine</span></li></ul></div></section>
+<section class="st" id="plongeurs" data-s><div><h2 data-en="Straight into the tank">Plongée dans la cuve</h2><p data-en="Immersion heaters for industrial tanks and vessels, delivered wired with thermostat and control box if you wish.">Des thermoplongeurs pour cuves et réservoirs industriels, livrés câblés, avec thermostat et coffret de puissance si vous le souhaitez.</p></div></section>
+<section class="st d" id="batteries" data-s><div><h2 data-en="Cold air in, hot air out">L'air entre froid, il sort chaud</h2><p data-en="Heater banks arrive as complete sub-assemblies. You fit them, you plug them in.">Les batteries de chauffe arrivent en sous-ensembles complets. Vous les montez, vous les branchez.</p><p data-en="More than 80% of our production starts at our own design office."><strong>Plus de 80 % de la production</strong> sort de notre bureau d'études : votre cas particulier est notre cas habituel.</p></div></section>
+<section class="cal" id="calcul" data-s><h2 data-en="Size yours">Dimensionnez<br>la vôtre</h2>
+<form id="cfg" data-ok>
+<div class="ctl"><fieldset><legend data-en="Shape">Forme</legend><div class="seg"><label><input type="radio" name="forme" value="droite"><span data-en="Straight">Droite</span></label><label><input type="radio" name="forme" value="epingle"><span data-en="Hairpin">Épingle</span></label><label><input type="radio" name="forme" value="spirale" checked><span data-en="Coil">Spirale</span></label><label><input type="radio" name="forme" value="ailettes"><span data-en="Finned">Ailettes</span></label></div></fieldset>
+<fieldset><legend data-en="It heats">Elle chauffe</legend><div class="seg"><label><input type="radio" name="milieu" value="air"><span data-en="Still air">Air calme</span></label><label><input type="radio" name="milieu" value="pulse"><span data-en="Moving air">Air pulsé</span></label><label><input type="radio" name="milieu" value="eau" checked><span data-en="Water">Eau</span></label><label><input type="radio" name="milieu" value="huile"><span data-en="Oil">Huile</span></label></div></fieldset>
+<div class="rg"><div><label for="L" data-en="Heated length">Longueur chauffante</label><output id="oL"></output></div><input type="range" id="L" name="L" min="20" max="300" step="5" value="120"></div>
+<div class="rg"><div><label for="d" data-en="Diameter">Diamètre</label><output id="od"></output></div><input type="range" id="d" name="d" min="6.5" max="16" step=".5" value="10"></div>
+<div class="rg"><div><label for="P" data-en="Power">Puissance</label><output id="oP"></output></div><input type="range" id="P" name="P" min="100" max="6000" step="50" value="2500"></div>
+</div>
+<div class="res"><strong id="wcm"></strong> <b>W/cm²</b><div class="j"><b id="jau"></b></div><p id="avis" aria-live="polite"></p></div>
+<div class="env"><div class="em"><label for="mail" id="rec"></label><input id="mail" type="email" required placeholder="vous@entreprise.fr" autocomplete="email"></div>
+<button class="btn" data-en="Send to the design office">Envoyer au bureau d'études</button><p class="ok" tabindex="-1" hidden data-en="Sent. The design office receives your shape, dimensions and load, ready to quote.">C'est parti. Le bureau d'études reçoit la forme, les cotes et la charge, prêtes à chiffrer.</p>
+<small data-en="Indicative limits, to be set with your design office.">Seuils indicatifs, à régler avec votre bureau d'études.</small></div></form></section>
+<section class="fin" data-s><h2 data-en="We're warm">On est<br>chauds</h2><div class="g"><div>9 rue de la Gare<br>67130 Muhlbach-sur-Bruche</div><div><a href="tel:+33388975810">03 88 97 58 10</a><br><a href="mailto:info@electrowatt.fr">info@electrowatt.fr</a></div><div data-en="Made in Alsace<br>since 1984">Fabriqué en Alsace<br>depuis 1984</div></div></section>
+</main>
+<div class="deg" aria-hidden="true"><i><b id="mer"></b></i><span><span id="deg" style="font:inherit;font-variation-settings:inherit">20</span><small> °C</small></span></div>
+<div class="mq5">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (<a href="mailto:erwann.laplante.pro@gmail.com">erwann.laplante.pro@gmail.com</a>). Ce n'est pas le site officiel d'Electrowatt.</div>
+<script type="module" src="scene.js?v=1"></script>
 
-(function(){let tk=0;const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
-const Z=[...document.querySelectorAll('.zw,.tun')],P=[...document.querySelectorAll('.pz,.cr')],D=document.querySelector('.depth');
-function f(){tk=0;const vh=innerHeight;Z.forEach(e=>{const r=e.getBoundingClientRect();e.style.setProperty('--p',cl(-r.top/(r.height-vh),0,1).toFixed(4))});
-P.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;e.style.setProperty('--y',cl((r.top+r.height/2-vh/2)/vh,-1.3,1.3).toFixed(4));e.style.setProperty('--c',cl((r.top-vh*.3)/(vh*.7),0,1).toFixed(4))});
-if(D){const t=scrollY/(document.documentElement.scrollHeight-vh);D.style.setProperty('--d',(t*100).toFixed(1)+'%');D.querySelector('b').textContent='−'+Math.round(t*D.dataset.max)+' m'}}
-addEventListener('scroll',()=>{if(!tk){tk=1;requestAnimationFrame(f)}},{passive:true});addEventListener('resize',f);f()})();
-
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
-document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{const en=b.dataset.lang==='en';document.documentElement.lang=en?'en':'fr';document.querySelectorAll('[data-lang]').forEach(x=>x.classList.toggle('on',x===b));
-document.querySelectorAll('[data-en]').forEach(e=>{if(!e.dataset.fr)e.dataset.fr=e.innerHTML;e.innerHTML=en?e.dataset.en:e.dataset.fr})});
-const eur=n=>n.toLocaleString('fr-FR')+' €';
-document.querySelectorAll('.pick').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.disabled)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');g.dispatchEvent(new Event('input',{bubbles:true}))}));
-document.querySelectorAll('form[data-calc]').forEach(f=>{const run=()=>{const fn=window[f.dataset.calc];if(fn)fn(f)};f.addEventListener('input',run);f.addEventListener('change',run);run();
-f.onsubmit=e=>{e.preventDefault();const o=f.querySelector('.done');o.classList.add('show');setTimeout(()=>o.scrollIntoView({block:'nearest',behavior:'smooth'}),50)}});
-const cart={};document.querySelectorAll('[data-sku]').forEach(c=>{const o=c.querySelector('output');c.querySelectorAll('button').forEach(b=>b.onclick=()=>{cart[c.dataset.sku]=Math.max(0,(cart[c.dataset.sku]||0)+(+b.dataset.d));o.textContent=cart[c.dataset.sku];
-let t=0,n=0;document.querySelectorAll('[data-sku]').forEach(x=>{const q=cart[x.dataset.sku]||0;t+=q*+x.dataset.price;n+=q});const T=document.getElementById('cartT');if(T){T.textContent=eur(t);document.getElementById('cartN').textContent=n+(n>1?' bouteilles':' bouteille');document.getElementById('cartBar').classList.toggle('show',n>0)}})});
-</script>
-<script src="../../_v4/pme.js?v=6"></script>
 <script src="https://accueil-ia.erwannl.workers.dev/widget.js" data-client="m-pme--electrowatt" data-label="Une question ?" async></script>
 </body></html>
