@@ -35,25 +35,25 @@ header.top .logo{font-size:26px}header.top nav{display:flex;gap:26px;align-items
 .hero .ph{position:absolute;inset:0;background-color:#1d4d6e;animation:kb 20s ease-out forwards;transform:scale(1.1)}@keyframes kb{to{transform:scale(1)}}
 .hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(5,15,25,.35),rgba(5,15,25,0) 35%,rgba(5,15,25,.55))}
 .hero>*{position:relative;z-index:2}
-.hero h1{font-size:clamp(90px,19vw,330px);line-height:.8}
+.hero h1{font-size:clamp(90px,19vw,330px);line-height:1}
 .hero .bar{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;border-top:1px solid #f5f6f266;padding-top:18px;margin-top:2vh;font-size:14px}
 .hero .bar p{max-width:30em;font-size:17px}
 .coord{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.05em}
 .marq{background:var(--blue);color:#fff;padding:16px 0;font-size:clamp(30px,4vw,60px)}.marq span{padding:0 .6em}.marq span:nth-child(even){-webkit-text-stroke:1.5px #fff;color:transparent}
 .sec{padding:16vh 3vw}
 .head{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:end;margin-bottom:8vh}
-.head h2{font-size:clamp(70px,11vw,190px);line-height:.82}
+.head h2{font-size:clamp(70px,11vw,190px);line-height:1}
 .head p{font-size:19px;max-width:28em}
 .fleet{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--navy)}
 .boat{background:var(--white);display:flex;flex-direction:column}
 .boat .ph{aspect-ratio:4/5;background-color:#7fa6bf;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}.boat .im{overflow:hidden}.boat:hover .ph{transform:scale(1.05)}
 .boat .t{padding:22px 22px 26px;display:grid;grid-template-columns:1fr auto;gap:6px 16px}
-.boat h3{font-size:44px;line-height:.9}.boat .p{font-size:44px;line-height:.9;color:var(--blue)}
+.boat h3{font-size:44px;line-height:1}.boat .p{font-size:44px;line-height:1;color:var(--blue)}
 .boat small{font:500 12px 'JetBrains Mono',monospace;opacity:.6;text-transform:uppercase}
 .split{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;background:var(--navy);color:var(--white)}
 .split .ph{background-color:#2a5675}
 .split form{padding:12vh 4vw;display:flex;flex-direction:column}
-.split h2{font-size:clamp(64px,8vw,140px);line-height:.82;margin-bottom:5vh}
+.split h2{font-size:clamp(64px,8vw,140px);line-height:1;margin-bottom:5vh}
 form label{font:500 11.5px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.08em;opacity:.6;margin:22px 0 10px;display:block}
 form select,form input{width:100%;background:none;border:1px solid #f5f6f240;padding:14px 16px;font:600 17px Inter,sans-serif;outline:none;color-scheme:dark;border-radius:0}form option{color:#000}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -67,7 +67,7 @@ form select,form input{width:100%;background:none;border:1px solid #f5f6f240;pad
 .steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--navy)}.steps div{padding:6vh 2vw 8vh 0}.steps div+div{padding-left:2vw;border-left:1px solid var(--line)}
 .steps b{font-size:80px;line-height:1;color:var(--blue)}.steps h3{font-size:34px;line-height:1;margin:16px 0 10px}
 footer{background:var(--blue);color:#fff;padding:10vh 3vw 8vh;overflow:hidden}
-footer .giant{font-size:clamp(80px,17vw,300px);line-height:.8;white-space:nowrap}
+footer .giant{font-size:clamp(80px,17vw,300px);line-height:1;white-space:nowrap}
 footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin-top:8vh;padding-top:20px;border-top:1px solid #ffffff66;font-size:14px}
 @media(max-width:860px){header.top nav a:not(.cta){display:none}.head,.split,.steps,footer .cols{grid-template-columns:1fr}.fleet{grid-template-columns:1fr}.split .ph{min-height:50vh}.steps div+div{border-left:0;padding-left:0;border-top:1px solid var(--line)}.hero .bar{flex-direction:column;align-items:flex-start}}
 .chat{padding:12vh 4vw;display:flex;flex-direction:column}.chat .log{flex:1;min-height:300px;max-height:46vh;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:18px;border:1px solid #f5f6f230;margin:22px 0}
@@ -83,7 +83,7 @@ footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin-top
 .cr{clip-path:inset(calc(var(--c,1)*16%) calc(var(--c,1)*22%) calc(var(--c,1)*16%) calc(var(--c,1)*22%));will-change:clip-path}
 .tun{position:relative;height:260vh}.tun>div{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
 .tun .ph{position:absolute;inset:0;transform:scale(calc(.55 + var(--p,0)*1.1));border-radius:calc((1 - var(--p,0))*40px);filter:brightness(calc(1 - var(--p,0)*.25))}
-.tun .w{position:relative;z-index:2;font-size:clamp(70px,16vw,280px);line-height:.85;text-align:center;color:#fff;mix-blend-mode:difference;transform:scale(calc(.6 + var(--p,0)*2.2));opacity:calc(1.6 - var(--p,0)*1.7);letter-spacing:-.03em;padding:0 3vw}
+.tun .w{position:relative;z-index:2;font-size:clamp(70px,16vw,280px);line-height:1;text-align:center;color:#fff;mix-blend-mode:difference;transform:scale(calc(.6 + var(--p,0)*2.2));opacity:calc(1.6 - var(--p,0)*1.7);letter-spacing:-.03em;padding:0 3vw}
 .tun small{position:absolute;z-index:2;bottom:6vh;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:calc(1 - var(--p,0)*2)}
 .depth{position:fixed;right:18px;top:50%;z-index:45;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;mix-blend-mode:difference;font:500 12px 'JetBrains Mono',monospace}
 .depth i{display:block;width:1px;height:28vh;background:linear-gradient(currentColor var(--d,0%),#ffffff33 0)}
@@ -93,7 +93,7 @@ footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin-top
 </style>
 <meta name="noyau-maquette" content="pme/hotel-key-largo">
 <script defer src="https://noyau.unicorn-geological.ts.net/api/site/n.js" data-site="nys_-nLUzW1Wdi9lLkxgmLPhL7cd"></script>
-<link rel="stylesheet" href="../../_v4/pme.css?v=4">
+<link rel="stylesheet" href="../../_v4/pme.css?v=6">
 </head>
 <body class="grain">
 <header class="top"><a class="logo x" href="#">Key Largo</a><nav><a href="#chambres">Chambres</a><a href="#reserver">Réserver</a><span class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button></span><a class="cta" href="#reserver" data-en="Book">Réserver</a></nav></header>
@@ -101,10 +101,10 @@ footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin-top
 <span class="coord fade">Bandol · Face à l'île de Bendor</span><h1 class="x zt" data-en="Feet&lt;br&gt;in the water">Les pieds<br>dans l'eau</h1>
 <div class="bar fade"><p data-en="Twenty-four rooms facing Bendor island. Bilingual site, direct booking.">Vingt-quatre chambres face à l'île de Bendor. Un site bilingue, la réservation directe, et vos avis Google affichés automatiquement.</p><span class="coord">Île de Bendor · 400 m</span></div><div class="veil"></div></section></div>
 <div class="marq x"><div><span>Bendor</span><span>Bandol</span><span>Avis Google</span><span>Vue mer</span><span>Direct</span><span>Bendor</span><span>Bandol</span><span>Avis Google</span><span>Vue mer</span><span>Direct</span><span>Bendor</span><span>Bandol</span><span>Avis Google</span><span>Vue mer</span><span>Direct</span><span>Bendor</span><span>Bandol</span><span>Avis Google</span><span>Vue mer</span><span>Direct</span></div></div>
-<section class="sec" id="chambres"><div class="head"><h2 class="x rv">Les chambres</h2><p class="rv">Nos meilleurs vendeurs, ce sont nos avis. Ils sont enfin visibles, à côté de chaque chambre.</p></div><div class="fleet"><article class="boat rv"><div class="im pz" style="aspect-ratio:4/5;background:#7fa6bf"><div class="ph" data-bg="https://images.unsplash.com/photo-1772902362618-c45e3e804001?auto=format&fit=crop&w=1000&q=80"></div></div><div class="t"><h3 class="x">Vue mer</h3><span class="p x">135€</span><small>Double · face à Bendor</small><small>/ nuit</small></div></article><article class="boat rv"><div class="im pz" style="aspect-ratio:4/5;background:#7fa6bf"><div class="ph" data-bg="https://images.unsplash.com/photo-1671739961405-add4f0ece0c3?auto=format&fit=crop&w=1000&q=80"></div></div><div class="t"><h3 class="x">Classique</h3><span class="p x">105€</span><small>Double · au calme</small><small>/ nuit</small></div></article><article class="boat rv"><div class="im pz" style="aspect-ratio:4/5;background:#7fa6bf"><div class="ph" data-bg="https://images.unsplash.com/photo-1660150658369-4583580ca659?auto=format&fit=crop&w=1000&q=80"></div></div><div class="t"><h3 class="x">Familiale</h3><span class="p x">165€</span><small>4 pers.</small><small>/ nuit</small></div></article></div>
+<section class="sec" id="chambres"><div class="head"><h2 class="x rv">Les chambres</h2><p class="rv">Nos meilleurs vendeurs, ce sont nos avis. Ils sont enfin visibles, à côté de chaque chambre.</p></div><div class="fleet"><article class="boat rv"><div class="im pz" style="aspect-ratio:4/5;background:#7fa6bf"><div class="ph" data-bg="https://images.unsplash.com/photo-1772902362618-c45e3e804001?auto=format&fit=crop&w=1000&q=80"></div></div><div class="t"><h3 class="x">Vue mer</h3><span class="p x">135€</span><small>Double · face à Bendor</small><small>/ nuit</small></div></article><article class="boat rv"><div class="im pz" style="aspect-ratio:4/5;background:#7fa6bf"><div class="ph" data-bg="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=80"></div></div><div class="t"><h3 class="x">Classique</h3><span class="p x">105€</span><small>Double · au calme</small><small>/ nuit</small></div></article><article class="boat rv"><div class="im pz" style="aspect-ratio:4/5;background:#7fa6bf"><div class="ph" data-bg="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1000&q=80"></div></div><div class="t"><h3 class="x">Familiale</h3><span class="p x">165€</span><small>4 pers.</small><small>/ nuit</small></div></article></div>
 <p style="font:500 12px 'JetBrains Mono',monospace;opacity:.5;margin-top:14px">Offres et tarifs d’exemple, à remplacer par les vôtres.</p></section>
-<section class="tun"><div><div class="ph" data-bg="https://images.unsplash.com/photo-1719558605998-b6c2218d975d?auto=format&fit=crop&w=2200&q=80"></div><div class="w" data-en="Bendor">Bendor</div><small>Juste en face</small></div></section>
-<section class="split" id="reserver"><div class="pz" style="min-height:60vh;background:#2a5675"><div class="ph" data-bg="https://images.unsplash.com/photo-1709744873177-714d7ab0fe02?auto=format&fit=crop&w=1600&q=80"></div></div>
+<section class="tun"><div><div class="ph" data-bg="https://images.unsplash.com/photo-1594420467533-bb56919ba856?auto=format&fit=crop&w=2200&q=80"></div><div class="w" data-en="Bendor">Bendor</div><small>Juste en face</small></div></section>
+<section class="split" id="reserver"><div class="pz" style="min-height:60vh;background:#2a5675"><div class="ph" data-bg="https://images.unsplash.com/photo-1700588084990-8913403426c5?auto=format&fit=crop&w=1600&q=80"></div></div>
 <form data-calc="pos"><h2 class="x">Réservez<br>en direct</h2><label>Chambre</label><select name="item"><option data-p="135">Vue mer · 135 € / nuit</option><option data-p="105">Classique · 105 € / nuit</option><option data-p="165">Familiale · 165 € / nuit</option></select>
 <div class="two"><div><label>Juillet 2027 · arrivée</label></div><div><label>Nuits</label></div></div>
 <div class="two" style="align-items:start"><div class="cal pick"><b>L</b><b>M</b><b>M</b><b>J</b><b>V</b><b>S</b><b>D</b><button type="button">1</button><button type="button" disabled>2</button><button type="button" disabled>3</button><button type="button" disabled>4</button><button type="button">5</button><button type="button">6</button><button type="button">7</button><button type="button">8</button><button type="button" disabled>9</button><button type="button" disabled>10</button><button type="button">11</button><button type="button" class=on>12</button><button type="button">13</button><button type="button">14</button><button type="button">15</button><button type="button" disabled>16</button><button type="button" disabled>17</button><button type="button" disabled>18</button><button type="button" disabled>19</button><button type="button">20</button><button type="button">21</button><button type="button">22</button><button type="button">23</button><button type="button" disabled>24</button><button type="button" disabled>25</button><button type="button">26</button><button type="button">27</button><button type="button">28</button></div><div><input type="number" name="days" value="3" min="1" max="14"><p style="font-size:13px;opacity:.6;margin-top:12px">Les dates hachurées sont déjà prises.</p></div></div>
@@ -133,6 +133,6 @@ f.onsubmit=e=>{e.preventDefault();const o=f.querySelector('.done');o.classList.a
 const cart={};document.querySelectorAll('[data-sku]').forEach(c=>{const o=c.querySelector('output');c.querySelectorAll('button').forEach(b=>b.onclick=()=>{cart[c.dataset.sku]=Math.max(0,(cart[c.dataset.sku]||0)+(+b.dataset.d));o.textContent=cart[c.dataset.sku];
 let t=0,n=0;document.querySelectorAll('[data-sku]').forEach(x=>{const q=cart[x.dataset.sku]||0;t+=q*+x.dataset.price;n+=q});const T=document.getElementById('cartT');if(T){T.textContent=eur(t);document.getElementById('cartN').textContent=n+(n>1?' bouteilles':' bouteille');document.getElementById('cartBar').classList.toggle('show',n>0)}})});
 </script>
-<script src="../../_v4/pme.js?v=4"></script>
+<script src="../../_v4/pme.js?v=6"></script>
 <script src="https://accueil-ia.erwannl.workers.dev/widget.js" data-client="m-pme--hotel-key-largo" data-label="Une question ?" async></script>
 </body></html>

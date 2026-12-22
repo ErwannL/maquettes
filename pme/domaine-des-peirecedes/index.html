@@ -35,7 +35,7 @@ header.top nav{display:flex;gap:34px;font-size:13px;letter-spacing:.14em;text-tr
 @keyframes kb{to{transform:scale(1)}}
 .hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,14,8,.35),rgba(20,14,8,.05) 40%,rgba(20,14,8,.65))}
 .hero .meta{position:absolute;z-index:2;top:110px;left:4vw;right:4vw;display:flex;justify-content:space-between;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
-.hero h1{position:absolute;z-index:2;left:3vw;right:3vw;bottom:5vh;font-size:clamp(84px,17.5vw,300px);line-height:.82;letter-spacing:-.035em}
+.hero h1{position:absolute;z-index:2;left:3vw;right:3vw;bottom:5vh;font-size:clamp(84px,17.5vw,300px);line-height:1;letter-spacing:-.035em}
 .hero h1 i{display:block;font-size:.34em;letter-spacing:-.01em;margin:0 0 .25em .12em;line-height:1}
 .intro{display:grid;grid-template-columns:1fr 2fr;gap:6vw;padding:16vh 4vw 12vh;border-bottom:1px solid var(--line)}
 .lbl{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
@@ -48,7 +48,7 @@ header.top nav{display:flex;gap:34px;font-size:13px;letter-spacing:.14em;text-tr
 .marq{border-bottom:1px solid var(--line);padding:3vh 0;font:400 clamp(40px,6vw,92px)/1 'Instrument Serif',serif;font-style:italic}
 .marq span{padding:0 .5em}.marq span:nth-child(even){color:var(--ox);font-style:normal}
 .chap{display:flex;justify-content:space-between;align-items:baseline;padding:14vh 4vw 6vh}
-.chap h2{font-size:clamp(64px,10vw,170px);line-height:.88;letter-spacing:-.035em}
+.chap h2{font-size:clamp(64px,10vw,170px);line-height:1;letter-spacing:-.035em}
 .chap .n{font:400 18px 'Instrument Serif',serif}
 .wines{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
 .wine{border-right:1px solid var(--line);padding:4vh 2.6vw 5vh;display:flex;flex-direction:column}.wine:last-child{border-right:0}
@@ -63,10 +63,10 @@ header.top nav{display:flex;gap:34px;font-size:13px;letter-spacing:.14em;text-tr
 .stay{display:grid;grid-template-columns:1.35fr 1fr;min-height:92vh;border-top:1px solid var(--line)}
 .stay .ph{background-color:#8c7a5c}
 .stay .txt{padding:10vh 4vw;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
-.stay h2{font-size:clamp(56px,6.5vw,110px);line-height:.9;letter-spacing:-.03em}
+.stay h2{font-size:clamp(56px,6.5vw,110px);line-height:1;letter-spacing:-.03em}
 .gites{border-top:1px solid var(--line)}.gites a{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line);font:400 30px 'Instrument Serif',serif;transition:padding .3s}.gites a:hover{padding-left:14px;color:var(--ox)}.gites small{font:400 14px 'Inter Tight',sans-serif;color:var(--mute)}
 .book{background:var(--ink);color:var(--paper);display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:14vh 4vw}
-.book h2{font-size:clamp(60px,8vw,140px);line-height:.88;letter-spacing:-.035em}.book h2 em{color:#d9a38c}
+.book h2{font-size:clamp(60px,8vw,140px);line-height:1;letter-spacing:-.035em}.book h2 em{color:#d9a38c}
 .book .lbl{color:#b3a898}
 form label{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.65;margin:26px 0 10px}
 form input,form select{width:100%;background:none;border:0;border-bottom:1px solid currentColor;padding:10px 0;font-size:22px;font-family:'Instrument Serif',serif;outline:none;border-radius:0;color-scheme:dark}
@@ -89,7 +89,7 @@ html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}hea
 .cr{clip-path:inset(calc(var(--c,1)*16%) calc(var(--c,1)*22%) calc(var(--c,1)*16%) calc(var(--c,1)*22%));will-change:clip-path}
 .tun{position:relative;height:260vh}.tun>div{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
 .tun .ph{position:absolute;inset:0;transform:scale(calc(.55 + var(--p,0)*1.1));border-radius:calc((1 - var(--p,0))*40px);filter:brightness(calc(1 - var(--p,0)*.25))}
-.tun .w{position:relative;z-index:2;font-size:clamp(70px,16vw,280px);line-height:.85;text-align:center;color:#fff;mix-blend-mode:difference;transform:scale(calc(.6 + var(--p,0)*2.2));opacity:calc(1.6 - var(--p,0)*1.7);letter-spacing:-.03em;padding:0 3vw}
+.tun .w{position:relative;z-index:2;font-size:clamp(70px,16vw,280px);line-height:1;text-align:center;color:#fff;mix-blend-mode:difference;transform:scale(calc(.6 + var(--p,0)*2.2));opacity:calc(1.6 - var(--p,0)*1.7);letter-spacing:-.03em;padding:0 3vw}
 .tun small{position:absolute;z-index:2;bottom:6vh;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:calc(1 - var(--p,0)*2)}
 .depth{position:fixed;right:18px;top:50%;z-index:45;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;mix-blend-mode:difference;font:500 12px 'JetBrains Mono',monospace}
 .depth i{display:block;width:1px;height:28vh;background:linear-gradient(currentColor var(--d,0%),#ffffff33 0)}
@@ -99,7 +99,7 @@ html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}hea
 </style>
 <meta name="noyau-maquette" content="pme/domaine-des-peirecedes">
 <script defer src="https://noyau.unicorn-geological.ts.net/api/site/n.js" data-site="nys_-nLUzW1Wdi9lLkxgmLPhL7cd"></script>
-<link rel="stylesheet" href="../../_v4/pme.css?v=4">
+<link rel="stylesheet" href="../../_v4/pme.css?v=6">
 </head>
 <body class="grain">
 <header class="top"><a class="serif" style="font-size:26px" href="#">Peirecèdes</a><nav><a href="#vins">Les vins</a><a href="#sejour">Séjourner</a><a href="#reserver">Réserver</a><span class="lang"><button data-lang="fr" class="on">FR</button> / <button data-lang="en">EN</button></span></nav></header>
@@ -108,7 +108,7 @@ html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}hea
 <h1 class="serif zt"><i data-en="Organic wines &amp;amp; gîtes">Vins bio &amp; gîtes</i>Peirecèdes</h1><div class="veil"></div></section></div>
 <section class="intro"><div class="lbl rv">Le domaine</div><p class="big serif rv">Soixante hectares au pied des collines de Cuers. La famille Baccino les cultive depuis <em>cinq générations</em>, tout en bio, du Domaine des Peirecèdes au Château la Tulipe Noire.</p></section>
 <section class="nums"><div class="rv"><b>60</b><span>hectares de vignes</span></div><div class="rv"><b>5</b><span>générations Baccino</span></div><div class="rv"><b>3</b><span>gîtes dans les vignes</span></div><div class="rv"><b>AB</b><span>sur tous nos vins</span></div></section>
-<div class="marq"><div><span>Rosé</span><span>Vigne école</span><span>Chai à barriques</span><span>Gîtes</span><span>Séminaires</span><span>Art et Vin</span><span>Rosé</span><span>Vigne école</span><span>Chai à barriques</span><span>Gîtes</span><span>Séminaires</span><span>Art et Vin</span><span>Rosé</span><span>Vigne école</span><span>Chai à barriques</span><span>Gîtes</span><span>Séminaires</span><span>Art et Vin</span><span>Rosé</span><span>Vigne école</span><span>Chai à barriques</span><span>Gîtes</span><span>Séminaires</span><span>Art et Vin</span></div></div><section id="vins"><div class="chap"><h2 class="serif rv" data-en="The wines">Les vins</h2><span class="n">01 — Boutique</span></div><div class="wines"><article class="wine rv" data-sku="0" data-price="14"><div class="pz" style="aspect-ratio:3/4;margin-bottom:28px;background:#c9b79c"><div class="ph" data-bg="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=80"></div></div>
+<div class="marq"><div><span>Rosé</span><span>Vigne école</span><span>Chai à barriques</span><span>Gîtes</span><span>Séminaires</span><span>Art et Vin</span><span>Rosé</span><span>Vigne école</span><span>Chai à barriques</span><span>Gîtes</span><span>Séminaires</span><span>Art et Vin</span><span>Rosé</span><span>Vigne école</span><span>Chai à barriques</span><span>Gîtes</span><span>Séminaires</span><span>Art et Vin</span><span>Rosé</span><span>Vigne école</span><span>Chai à barriques</span><span>Gîtes</span><span>Séminaires</span><span>Art et Vin</span></div></div><section id="vins"><div class="chap"><h2 class="serif rv" data-en="The wines">Les vins</h2><span class="n">01 — Boutique</span></div><div class="wines"><article class="wine rv" data-sku="0" data-price="14"><div class="pz" style="aspect-ratio:3/4;margin-bottom:28px;background:#c9b79c"><div class="ph" data-bg="https://images.unsplash.com/photo-1547595628-c61a29f496f0?auto=format&fit=crop&w=900&q=80"></div></div>
 <div class="lbl">Rosé</div><h3>Le rosé du domaine</h3><p>Pâle, net, salin. Celui qu'on sert dès les premiers beaux jours.</p><div class="row"><span class="serif" style="font-size:30px">14&nbsp;€</span><div class="qty"><button data-d="-1" aria-label="Retirer">−</button><output>0</output><button data-d="1" aria-label="Ajouter">+</button></div></div></article><article class="wine rv" data-sku="1" data-price="16"><div class="pz" style="aspect-ratio:3/4;margin-bottom:28px;background:#c9b79c"><div class="ph" data-bg="https://images.unsplash.com/photo-1585553616435-2dc0a54e271d?auto=format&fit=crop&w=900&q=80"></div></div>
 <div class="lbl">Blanc</div><h3>Le blanc du domaine</h3><p>Fleurs blanches et agrumes, une finale qui rappelle la pierre chaude.</p><div class="row"><span class="serif" style="font-size:30px">16&nbsp;€</span><div class="qty"><button data-d="-1" aria-label="Retirer">−</button><output>0</output><button data-d="1" aria-label="Ajouter">+</button></div></div></article><article class="wine rv" data-sku="2" data-price="19"><div class="pz" style="aspect-ratio:3/4;margin-bottom:28px;background:#c9b79c"><div class="ph" data-bg="https://images.unsplash.com/photo-1474722883778-792e7990302f?auto=format&fit=crop&w=900&q=80"></div></div>
 <div class="lbl">Rouge</div><h3>Le rouge du domaine</h3><p>Fruits noirs et garrigue, à garder quelques années.</p><div class="row"><span class="serif" style="font-size:30px">19&nbsp;€</span><div class="qty"><button data-d="-1" aria-label="Retirer">−</button><output>0</output><button data-d="1" aria-label="Ajouter">+</button></div></div></article></div>
@@ -139,6 +139,6 @@ f.onsubmit=e=>{e.preventDefault();const o=f.querySelector('.done');o.classList.a
 const cart={};document.querySelectorAll('[data-sku]').forEach(c=>{const o=c.querySelector('output');c.querySelectorAll('button').forEach(b=>b.onclick=()=>{cart[c.dataset.sku]=Math.max(0,(cart[c.dataset.sku]||0)+(+b.dataset.d));o.textContent=cart[c.dataset.sku];
 let t=0,n=0;document.querySelectorAll('[data-sku]').forEach(x=>{const q=cart[x.dataset.sku]||0;t+=q*+x.dataset.price;n+=q});const T=document.getElementById('cartT');if(T){T.textContent=eur(t);document.getElementById('cartN').textContent=n+(n>1?' bouteilles':' bouteille');document.getElementById('cartBar').classList.toggle('show',n>0)}})});
 </script>
-<script src="../../_v4/pme.js?v=4"></script>
+<script src="../../_v4/pme.js?v=6"></script>
 <script src="https://accueil-ia.erwannl.workers.dev/widget.js" data-client="m-pme--domaine-des-peirecedes" data-label="Une question ?" async></script>
 </body></html>
