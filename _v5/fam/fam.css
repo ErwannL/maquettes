@@ -8,3 +8,4 @@ header.t .lo{overflow:hidden;text-overflow:ellipsis;padding:14px 15px;margin-lef
 .st>div::before,.hero p::before{content:"";position:absolute;inset:-150px -260px -150px -260px;background:radial-gradient(closest-side,color-mix(in srgb,var(--sh) 46%,transparent),color-mix(in srgb,var(--sh) 26%,transparent) 50%,color-mix(in srgb,var(--sh) 8%,transparent) 78%,transparent);z-index:-1;pointer-events:none}
 @media(max-width:760px){header.t .lo{font-size:18px}}
 header.t .btn{white-space:nowrap;flex:none}@media(max-width:760px){header.t .btn{padding:0 14px}header.t{gap:10px}}
+header.t .lang{flex:none}header.t .lo{min-width:0}
