@@ -6,3 +6,4 @@
 .nb.un{grid-template-columns:1fr;margin-bottom:18px}
 @media(max-width:760px){.re.d>div{max-width:none}.ct{font-size:21px;gap:6px;margin:12px 0 8px}.ct li{padding-bottom:6px}.hs span{font-size:15px}}
 @media(max-width:360px){.hs div{grid-template-columns:1fr 1fr}}
+@media(min-width:761px){.hr{left:28px;right:auto;transform:none}}
