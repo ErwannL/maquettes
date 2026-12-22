@@ -1,144 +1,86 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta name="robots" content="noindex">
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Domaine de Terrebrune · Bandol et table à Ollioules</title>
+<meta name="theme-color" content="#e8b987">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Domaine de Terrebrune · Bandol et table à Ollioules">
-<meta property="og:description" content="Une proposition de site pour Domaine de Terrebrune, par Erwann Laplante.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1596142332133-327e2a0ff006?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70">
+<meta property="og:title" content="Domaine de Terrebrune · De la vigne au verre">
+<meta property="og:description" content="Une proposition de site pour le Domaine de Terrebrune, par Erwann Laplante.">
+<meta property="og:image" content="https://erwannl.github.io/maquettes/pme/domaine-de-terrebrune/apercu.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2326170f'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23f0e9e0'%3ET%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235c0f1e'/%3E%3Cpath d='M20 12h24c2 18-4 24-11 25v13h9v4H22v-4h9V37c-7-1-13-7-11-25z' fill='%23f7f1e4'/%3E%3C/svg%3E">
+<link rel="preload" href="../../_v5/f/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="../../_v5/three.js">
+<link rel="stylesheet" href="../../_v5/base.css?v=2">
 <style>
-*{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
-.mq{position:fixed;left:14px;bottom:14px;z-index:60;pointer-events:none}.mq span{display:block;pointer-events:auto;max-width:min(440px,80vw)!important;text-align:left!important;background:#111;color:#eee;font:500 11.5px/1.3 system-ui,sans-serif;letter-spacing:.02em;padding:8px 14px;border-radius:2px;max-width:92vw;text-align:center}
-.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s cubic-bezier(.2,.7,.1,1),transform 1.1s cubic-bezier(.2,.7,.1,1)}.rv.in{opacity:1;transform:none}
-.ph{background-size:cover;background-position:center}
-.marq{overflow:hidden;white-space:nowrap}.marq div{display:inline-block;animation:mq 38s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
-.grain:after{content:"";position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(4) infinite}
-@keyframes gr{50%{transform:translate(3%,-4%)}}
-
-
-:root{--paper:#f0e9e0;--ink:#26170f;--mute:#6f5c50;--ox:#8f3a17;--line:#26170f33}
-body{background:var(--paper);color:var(--ink);font:400 17px/1.6 'Work Sans',system-ui,sans-serif;overflow-x:clip}
-.serif{font-family:'Abril Fatface',Georgia,serif;font-weight:400}
-header.top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:22px 4vw;color:#f6efe4;mix-blend-mode:difference}
-header.top nav{display:flex;gap:34px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-.lang button{background:none;border:0;cursor:pointer;opacity:.5;font-size:13px;letter-spacing:.14em}.lang button.on{opacity:1;text-decoration:underline;text-underline-offset:4px}
-.hero{position:relative;height:100svh;min-height:640px;color:#f6efe4;overflow:hidden}
-.hero .ph{position:absolute;inset:0;transform:scale(1.08);animation:kb 18s ease-out forwards;background-color:#4a3a28}
-@keyframes kb{to{transform:scale(1)}}
-.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,14,8,.35),rgba(20,14,8,.05) 40%,rgba(20,14,8,.65))}
-.hero .meta{position:absolute;z-index:2;top:110px;left:4vw;right:4vw;display:flex;justify-content:space-between;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
-.hero h1{position:absolute;z-index:2;left:3vw;right:3vw;bottom:5vh;font-size:clamp(84px,17.5vw,300px);line-height:1;letter-spacing:-.035em}
-.hero h1 i{display:block;font-size:.34em;letter-spacing:-.01em;margin:0 0 .25em .12em;line-height:1}
-.intro{display:grid;grid-template-columns:1fr 2fr;gap:6vw;padding:16vh 4vw 12vh;border-bottom:1px solid var(--line)}
-.lbl{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
-.intro p.big{font-size:clamp(30px,3.6vw,54px);line-height:1.12;letter-spacing:-.01em}
-.intro p.big em{color:var(--ox)}
-.nums{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
-.nums div{padding:5vh 4vw 6vh;border-right:1px solid var(--line)}.nums div:last-child{border:0}
-.nums b{display:block;font:400 clamp(56px,7vw,110px)/1 'Abril Fatface',serif;letter-spacing:-.03em}
-.nums span{font-size:14px;color:var(--mute)}
-.marq{border-bottom:1px solid var(--line);padding:3vh 0;font:400 clamp(40px,6vw,92px)/1 'Abril Fatface',serif;font-style:italic}
-.marq span{padding:0 .5em}.marq span:nth-child(even){color:var(--ox);font-style:normal}
-.chap{display:flex;justify-content:space-between;align-items:baseline;padding:14vh 4vw 6vh}
-.chap h2{font-size:clamp(64px,10vw,170px);line-height:1;letter-spacing:-.035em}
-.chap .n{font:400 18px 'Abril Fatface',serif}
-.wines{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-.wine{border-right:1px solid var(--line);padding:4vh 2.6vw 5vh;display:flex;flex-direction:column}.wine:last-child{border-right:0}
-.wine .ph{aspect-ratio:3/4;margin-bottom:28px;background-color:#c9b79c;filter:saturate(.9)}
-.wine h3{font:400 46px/1 'Abril Fatface',serif;letter-spacing:-.02em}.wine p{color:var(--mute);margin:10px 0 24px;font-size:15.5px}
-.wine .row{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px}
-.qty{display:flex;align-items:center;gap:16px}.qty button{width:34px;height:34px;border:1px solid var(--ink);background:none;border-radius:50%;cursor:pointer;font-size:16px;transition:.2s}.qty button:hover{background:var(--ink);color:var(--paper)}
-#cartBar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 4vw;background:var(--ink);color:var(--paper);transform:translateY(110%);transition:transform .5s cubic-bezier(.2,.7,.1,1)}#cartBar.show{transform:none}
-#cartBar b{font:400 34px 'Abril Fatface',serif}
-.btn{display:inline-flex;align-items:center;gap:14px;background:var(--ox);color:#f6efe4;border:0;padding:17px 28px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:gap .3s}.btn:hover{gap:22px}.btn:after{content:"→"}
-.btn.light{background:var(--paper);color:var(--ink)}
-.stay{display:grid;grid-template-columns:1.35fr 1fr;min-height:92vh;border-top:1px solid var(--line)}
-.stay .ph{background-color:#8c7a5c}
-.stay .txt{padding:10vh 4vw;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
-.stay h2{font-size:clamp(56px,6.5vw,110px);line-height:1;letter-spacing:-.03em}
-.gites{border-top:1px solid var(--line)}.gites a{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line);font:400 30px 'Abril Fatface',serif;transition:padding .3s}.gites a:hover{padding-left:14px;color:var(--ox)}.gites small{font:400 14px 'Work Sans',sans-serif;color:var(--mute)}
-.book{background:var(--ink);color:var(--paper);display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:14vh 4vw}
-.book h2{font-size:clamp(60px,8vw,140px);line-height:1;letter-spacing:-.035em}.book h2 em{color:#f0ad84}
-.book .lbl{color:#b3a898}
-form label{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.65;margin:26px 0 10px}
-form input,form select{width:100%;background:none;border:0;border-bottom:1px solid currentColor;padding:10px 0;font-size:22px;font-family:'Abril Fatface',serif;outline:none;border-radius:0;color-scheme:dark}
-form select option{color:#000}
-.pick{display:flex;flex-wrap:wrap;gap:0}.pick button{flex:1 1 25%;background:none;border:1px solid #f6efe433;padding:16px 8px;cursor:pointer;font-size:15px;transition:.25s}.pick button.on{background:var(--paper);color:var(--ink)}.pick button:disabled{opacity:.28;text-decoration:line-through;cursor:not-allowed}
-.done{display:none;margin-top:24px;padding:20px 0;border-top:1px solid #f6efe455;font:400 26px/1.25 'Abril Fatface',serif}.done.show{display:block}
-footer{padding:14vh 4vw 9vh}
-footer .giant{font:400 clamp(90px,20vw,340px)/.8 'Abril Fatface',serif;letter-spacing:-.045em;color:var(--ox)}
-footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:4vw;margin-top:8vh;padding-top:4vh;border-top:1px solid var(--line);font-size:15px}
-footer .cols b{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:10px;font-weight:500}
-@media(max-width:860px){header.top nav a{display:none}.intro,.stay,.book{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr}.nums div:nth-child(2){border-right:0}.nums div{border-bottom:1px solid var(--line)}.wines{grid-template-columns:1fr}.wine{border-right:0;border-bottom:1px solid var(--line)}.stay .ph{min-height:60vh}footer .cols{grid-template-columns:1fr 1fr}.chap{flex-direction:column;gap:10px}}
-.serif,.hero h1,.chap h2,.nums b,.wine h3,footer .giant{letter-spacing:-.03em!important}html,body{overflow-x:clip}header.top{transition:background .35s,padding .35s}header.top.sc{background:var(--navy);padding-top:12px;padding-bottom:12px}
-
-.zw{position:relative;height:235vh}.zw>.hero{position:sticky!important;top:0}
-.zw .hero .ph{animation:none!important;transform:scale(calc(1.04 + var(--p,0)*.95))!important;will-change:transform}
-.zw .zt{transform-origin:50% 75%;transform:scale(calc(1 + var(--p,0)*2.4)) translateY(calc(var(--p,0)*-6vh));opacity:calc(1 - var(--p,0)*1.7);will-change:transform,opacity}
-.zw .fade{opacity:calc(1 - var(--p,0)*2.6)}
-.zw .veil{position:absolute;inset:0;z-index:3;background:var(--after,#000);opacity:calc(var(--p,0)*1.25 - .25);pointer-events:none}
-.pz{overflow:hidden;position:relative}.pz>.ph{position:absolute;inset:-12% 0;transform:translateY(calc(var(--y,0)*-7%)) scale(calc(1.06 + (1 - var(--c,0))*.12));will-change:transform}
-.cr{clip-path:inset(calc(var(--c,1)*16%) calc(var(--c,1)*22%) calc(var(--c,1)*16%) calc(var(--c,1)*22%));will-change:clip-path}
-.tun{position:relative;height:260vh}.tun>div{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
-.tun .ph{position:absolute;inset:0;transform:scale(calc(.55 + var(--p,0)*1.1));border-radius:calc((1 - var(--p,0))*40px);filter:brightness(calc(1 - var(--p,0)*.25))}
-.tun .w{position:relative;z-index:2;font-size:clamp(70px,16vw,280px);line-height:1;text-align:center;color:#fff;mix-blend-mode:difference;transform:scale(calc(.6 + var(--p,0)*2.2));opacity:calc(1.6 - var(--p,0)*1.7);letter-spacing:-.03em;padding:0 3vw}
-.tun small{position:absolute;z-index:2;bottom:6vh;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:calc(1 - var(--p,0)*2)}
-.depth{position:fixed;right:18px;top:50%;z-index:45;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;mix-blend-mode:difference;font:500 12px 'JetBrains Mono',monospace}
-.depth i{display:block;width:1px;height:28vh;background:linear-gradient(currentColor var(--d,0%),#ffffff33 0)}
-@media(max-width:860px){.zw{height:190vh}.tun{height:210vh}.depth{display:none}}
-
-
+@font-face{font-family:Bodoni;src:url(../../_v5/f/bodoni.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:BodoniI;src:url(../../_v5/f/bodonii.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:Hanken;src:url(../../_v5/f/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--l:#5c0f1e;--p:#fff9ee;--sh:#2a1206}
+body{background:#d9a877;color:var(--p);font:500 18.5px/1.5 Hanken,system-ui,sans-serif}
+.stage{background:#dfae7c}
+h1,h2{font-family:Bodoni,serif;font-weight:500;line-height:.9;letter-spacing:-.035em;font-variation-settings:"opsz" 22}
+h1{font-size:min(18.2vw,42vh);text-align:center;letter-spacing:-.05em}
+h2{font-size:clamp(50px,7vw,124px)}
+h1,h2{text-shadow:0 0 34px #2a12068c,0 0 6px #2a120661}.cu,.bt,.ac,.st p,.hero p,header.t{text-shadow:0 0 14px color-mix(in srgb,var(--sh) 75%,transparent),0 0 34px color-mix(in srgb,var(--sh) 55%,transparent),0 0 6px color-mix(in srgb,var(--sh) 38%,transparent)}
+header.t{font-weight:600}header.t .lo{font:600 25px Bodoni;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;background:var(--l);color:var(--p);font-weight:650;text-shadow:none;transition:background .25s}.btn:hover{background:#8c1c33}
+header.t .btn{min-height:44px;padding:0 18px}
+section{position:relative;padding:0 28px}
+.hero{min-height:130svh;padding-top:11svh}
+.hero p{position:absolute;left:0;right:0;margin:auto;padding:0 28px;top:calc(100svh - 190px);max-width:44ch;text-align:center;font-size:clamp(19px,1.6vw,24px);line-height:1.4}
+.st{min-height:215svh}.st>div{position:sticky;top:23svh;margin-top:60svh;max-width:min(43vw,660px)}.st.d>div{margin-left:auto}
+.st p{max-width:34ch;margin:20px 0 26px;font-size:clamp(18.5px,1.45vw,22px)}
+.st.c{min-height:290svh}.st.c>div{margin-inline:auto;text-align:center;max-width:800px;top:20svh}.st.c p{margin-inline:auto}
+/* boutique */
+.cu{display:flex;gap:26px;margin:26px 0 20px}.cu label{position:relative;font:500 clamp(25px,2.2vw,36px)/1.2 Bodoni,serif;padding:6px 0;opacity:.72;border-bottom:2px solid transparent;transition:opacity .2s}.cu label:has(:checked){opacity:1;border-color:currentColor}.cu input,.op input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.cu label:focus-within{outline:2px solid;outline-offset:4px}
+.bt{display:flex;align-items:baseline;gap:22px}.bt b{font:500 clamp(40px,4vw,68px)/1 Bodoni,serif}
+.ac{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}.ac button.q{width:50px;height:50px;border:1.5px solid;font-size:22px}.ac output{min-width:1.6em;text-align:center;font:500 30px Bodoni}.ac .btn:disabled{opacity:.6;cursor:default}.st small{display:block;margin-top:16px;font-size:14.5px;text-shadow:0 0 6px #2a1206}
+/* réservation */
+.re{padding-top:16svh;padding-bottom:16svh;min-height:140svh}
+form{max-width:540px;margin-top:28px;background:var(--p);color:#2b1712;padding:28px}
+legend,form .f label>span{font-weight:700}legend{margin-bottom:9px}form fieldset{margin-bottom:20px}
+.op{display:grid;gap:6px}.op label{position:relative}.op span{display:flex;justify-content:space-between;gap:14px;padding:13px 16px;background:#efe2cd;font-weight:600}.op input:checked+span{background:var(--l);color:var(--p)}.op input:focus-visible+span{outline:2px solid var(--l);outline-offset:2px}.op.h{grid-template-columns:repeat(4,1fr)}.op.h span{justify-content:center;padding:12px 4px;white-space:nowrap}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}.f label{display:grid;gap:5px}.f input,.f select{min-height:50px;border:1.5px solid #2b1712;padding:0 12px;background:#fff;width:100%}
+form .btn{width:100%}.ok{margin-top:14px;font-weight:700}form small{display:block;margin-top:12px;font-size:14px;opacity:.8}
+.fin{min-height:115svh;padding:16svh 28px 9svh;display:flex;flex-direction:column;justify-content:space-between}
+.fin h2{text-align:center;font-size:min(12vw,170px)}.fin .g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;font-weight:600;border-top:1px solid #fff9ee88;padding-top:20px}.fin .g>:nth-child(2){text-align:center}.fin .g>:nth-child(3){text-align:right}
+.fin a{display:inline-flex;min-height:36px;align-items:center;text-decoration:underline;text-underline-offset:4px}
+/* le verre qui se remplit */
+.vr{position:fixed;z-index:5;left:50%;translate:-50% 0;bottom:20px;display:flex;align-items:center;gap:12px;pointer-events:none;font:500 22px Bodoni,serif;color:var(--p);background:#2a1206b8;padding:9px 22px 9px 14px;transition:opacity .4s}.calc .vr{opacity:0}
+.vr svg{width:30px;height:52px;overflow:visible}
+@media(max-width:760px){section{padding-inline:16px}h1{font-size:18.4vw;margin-top:3svh}h2{font-size:15vw}
+.hero p{padding:0 16px;top:calc(100svh - 230px)}.st>div,.st.d>div{max-width:none;top:11svh}.st p{margin:12px 0 16px}.st.c>div{top:13svh}
+.cu{margin:12px 0 10px}.vr{left:14px;translate:none;bottom:14px;font-size:18px;padding:6px 16px 6px 10px}.vr svg{width:22px;height:38px}
+.re{padding-top:8svh}.re h2{font-size:13vw}form{margin-top:36svh;padding:20px 14px}.fin{padding-inline:16px}.fin .g{grid-template-columns:1fr;gap:12px}.fin .g>*{text-align:left!important}.fin h2{font-size:17vw}}
+.no3d .stage{background:linear-gradient(#5f9ad0,#ffd3a0 50%,#5c6a2a)}
 </style>
-<meta name="noyau-maquette" content="pme/domaine-de-terrebrune">
-<script defer src="https://noyau.unicorn-geological.ts.net/api/site/n.js" data-site="nys_-nLUzW1Wdi9lLkxgmLPhL7cd"></script>
-<link rel="stylesheet" href="../../_v4/pme.css?v=6">
 </head>
-<body class="grain">
-<header class="top"><a class="serif" style="font-size:26px" href="#">Terrebrune</a><nav><a href="#vins">Boutique</a><a href="#table">La Table</a><a href="#reserver">Visiter</a><span class="lang"><button data-lang="fr" class="on">FR</button> / <button data-lang="en">EN</button></span></nav></header>
-<div class="zw" style="--after:#f0e9e0"><section class="hero"><div class="ph" style="--bg:url('https://images.unsplash.com/photo-1596142332133-327e2a0ff006?auto=format&fit=crop&w=1900&q=75');--bgm:url('https://images.unsplash.com/photo-1596142332133-327e2a0ff006?auto=format&fit=crop&w=900&q=70')"></div>
-<div class="meta fade"><span>Ollioules</span><span>AOP Bandol</span><span>La Table de Terrebrune</span></div>
-<h1 class="serif zt"><i data-en="The right wine, the right button">Le bon vin, au bon bouton</i>Terrebrune</h1><div class="veil"></div></section></div>
-<section class="intro"><div class="lbl rv">Le domaine</div><p class="big serif rv">Chaque bouton « Acheter » ouvre le bon vin, au bon millésime. Et à côté du chai, <em>La Table de Terrebrune se réserve sur la même page</em>.</p></section>
-<section class="nums"><div class="rv"><b>4</b><span>cuvées</span></div><div class="rv"><b>1</b><span>panier unique</span></div><div class="rv"><b>FR·EN</b><span>site bilingue</span></div><div class="rv"><b>0</b><span>lien cassé</span></div></section>
-<div class="marq"><div><span>Terrebrune</span><span>Terreblonde</span><span>La Table</span><span>Ollioules</span><span>Bandol</span><span>Terrebrune</span><span>Terreblonde</span><span>La Table</span><span>Ollioules</span><span>Bandol</span><span>Terrebrune</span><span>Terreblonde</span><span>La Table</span><span>Ollioules</span><span>Bandol</span><span>Terrebrune</span><span>Terreblonde</span><span>La Table</span><span>Ollioules</span><span>Bandol</span></div></div><section id="vins"><div class="chap"><h2 class="serif rv" data-en="The wines">La boutique</h2><span class="n">01 — Boutique</span></div><div class="wines"><article class="wine rv" data-sku="0" data-price="23"><div class="pz" style="aspect-ratio:3/4;margin-bottom:28px;background:#c9b79c"><div class="ph" data-bg="https://images.unsplash.com/photo-1558001373-7b93ee48ffa0?auto=format&fit=crop&w=900&q=80"></div></div>
-<div class="lbl">Rosé</div><h3>Terrebrune rosé 2025</h3><p>Pâle, net, salin. Celui qu'on sert dès les premiers beaux jours.</p><div class="row"><span class="serif" style="font-size:30px">23&nbsp;€</span><div class="qty"><button data-d="-1" aria-label="Retirer">−</button><output>0</output><button data-d="1" aria-label="Ajouter">+</button></div></div></article><article class="wine rv" data-sku="1" data-price="32"><div class="pz" style="aspect-ratio:3/4;margin-bottom:28px;background:#c9b79c"><div class="ph" data-bg="https://images.unsplash.com/photo-1585553616435-2dc0a54e271d?auto=format&fit=crop&w=900&q=80"></div></div>
-<div class="lbl">Blanc</div><h3>Terrebrune blanc 2025</h3><p>Fleurs blanches et agrumes, une finale qui rappelle la pierre chaude.</p><div class="row"><span class="serif" style="font-size:30px">32&nbsp;€</span><div class="qty"><button data-d="-1" aria-label="Retirer">−</button><output>0</output><button data-d="1" aria-label="Ajouter">+</button></div></div></article><article class="wine rv" data-sku="2" data-price="39"><div class="pz" style="aspect-ratio:3/4;margin-bottom:28px;background:#c9b79c"><div class="ph" data-bg="https://images.unsplash.com/photo-1474722883778-792e7990302f?auto=format&fit=crop&w=900&q=80"></div></div>
-<div class="lbl">Rouge</div><h3>Terrebrune rouge 2021</h3><p>Fruits noirs et garrigue, à garder quelques années.</p><div class="row"><span class="serif" style="font-size:30px">39&nbsp;€</span><div class="qty"><button data-d="-1" aria-label="Retirer">−</button><output>0</output><button data-d="1" aria-label="Ajouter">+</button></div></div></article></div>
-<p style="padding:14px 4vw;font-size:13px;color:var(--mute)">Cuvées et prix d'exemple, à remplacer par ceux du domaine.</p></section>
-<div id="cartBar"><div><div class="lbl" style="color:#b3a898" id="cartN">0 bouteille</div><b id="cartT">0 €</b></div><div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span style="font-size:14px;opacity:.7">Retrait au domaine ou livraison</span><button class="btn light" onclick="this.textContent='Commande envoyée ✓'">Commander</button></div></div><section class="stay" id="table"><div class="pz cr" style="min-height:60vh"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=80');background-color:#8c7a5c"></div></div>
-<div class="txt"><div><div class="lbl">02 — La Table</div><h2 class="serif" style="margin-top:22px">Déjeuner au domaine</h2></div><div><p style="color:var(--mute);margin-bottom:28px;max-width:30em">La Table de Terrebrune, à deux pas du chai. Réservez la table et la visite en même temps.</p><div class="gites"><a href="#reserver"><span>Déjeuner</span><small>sur réservation</small></a><a href="#reserver"><span>Groupes</span><small>sur demande</small></a><a href="#reserver"><span>Visite + déjeuner</span><small>la formule complète</small></a></div></div></div></section><section class="tun"><div><div class="ph" data-bg="https://images.unsplash.com/photo-1534655882117-f9eff36a1574?auto=format&fit=crop&w=2200&q=80"></div><div class="w" data-en="The cellar">Le chai</div><small>Là où vieillit le rouge</small></div></section><section class="book" id="reserver"><div><div class="lbl">03 — Réserver</div><h2 class="serif" style="margin-top:22px">Venez<br><em>au domaine</em>.</h2><p style="opacity:.7;margin-top:28px;max-width:26em">Visite et dégustation, réservées en ligne. La confirmation arrive aussitôt.</p></div>
-<form data-calc="x"><label>Expérience</label><select><option>Dégustation au caveau · gratuite</option><option>Visite de la cave et dégustation · 12 €</option><option>Dégustation commentée des cuvées · 20 €</option></select>
-<label>Date</label><input type="date" value="2027-04-17"><label>Créneau</label><div class="pick"><button type="button">10 h</button><button type="button" class=on>11 h 30</button><button type="button" disabled>15 h</button><button type="button">16 h 30</button></div>
-<label>Personnes</label><select><option>2</option><option>4</option><option>6</option><option>8 et plus</option></select>
-<button class="btn light" style="margin-top:36px">Réserver</button><div class="done">C'est réservé. Une confirmation vient de partir, et un rappel suivra la veille.</div></form></section><footer><div class="giant rv">Terrebrune</div><div class="cols"><div><b>Domaine</b>83190 Ollioules</div><div><b>Contact</b>04 94 74 01 30<br>domaine@terrebrune.fr</div><div><b>La Table</b>Sur réservation</div><div><b>Appellation</b>AOP Bandol</div></div></footer><div class="mqf">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (erwann.laplante.pro@gmail.com). Ce n'est pas le site officiel de Domaine de Terrebrune.</div><div class="mq"><span>Maquette proposée par Erwann Laplante</span></div>
-<script>
-addEventListener("scroll",()=>{const h=document.querySelector("header.top");if(h)h.classList.toggle("sc",scrollY>innerHeight*.6)},{passive:true});
-
-(function(){let tk=0;const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
-const Z=[...document.querySelectorAll('.zw,.tun')],P=[...document.querySelectorAll('.pz,.cr')],D=document.querySelector('.depth');
-function f(){tk=0;const vh=innerHeight;Z.forEach(e=>{const r=e.getBoundingClientRect();e.style.setProperty('--p',cl(-r.top/(r.height-vh),0,1).toFixed(4))});
-P.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;e.style.setProperty('--y',cl((r.top+r.height/2-vh/2)/vh,-1.3,1.3).toFixed(4));e.style.setProperty('--c',cl((r.top-vh*.3)/(vh*.7),0,1).toFixed(4))});
-if(D){const t=scrollY/(document.documentElement.scrollHeight-vh);D.style.setProperty('--d',(t*100).toFixed(1)+'%');D.querySelector('b').textContent='−'+Math.round(t*D.dataset.max)+' m'}}
-addEventListener('scroll',()=>{if(!tk){tk=1;requestAnimationFrame(f)}},{passive:true});addEventListener('resize',f);f()})();
-
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
-document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{const en=b.dataset.lang==='en';document.documentElement.lang=en?'en':'fr';document.querySelectorAll('[data-lang]').forEach(x=>x.classList.toggle('on',x===b));
-document.querySelectorAll('[data-en]').forEach(e=>{if(!e.dataset.fr)e.dataset.fr=e.innerHTML;e.innerHTML=en?e.dataset.en:e.dataset.fr})});
-const eur=n=>n.toLocaleString('fr-FR')+' €';
-document.querySelectorAll('.pick').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.disabled)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');g.dispatchEvent(new Event('input',{bubbles:true}))}));
-document.querySelectorAll('form[data-calc]').forEach(f=>{const run=()=>{const fn=window[f.dataset.calc];if(fn)fn(f)};f.addEventListener('input',run);f.addEventListener('change',run);run();
-f.onsubmit=e=>{e.preventDefault();const o=f.querySelector('.done');o.classList.add('show');setTimeout(()=>o.scrollIntoView({block:'nearest',behavior:'smooth'}),50)}});
-const cart={};document.querySelectorAll('[data-sku]').forEach(c=>{const o=c.querySelector('output');c.querySelectorAll('button').forEach(b=>b.onclick=()=>{cart[c.dataset.sku]=Math.max(0,(cart[c.dataset.sku]||0)+(+b.dataset.d));o.textContent=cart[c.dataset.sku];
-let t=0,n=0;document.querySelectorAll('[data-sku]').forEach(x=>{const q=cart[x.dataset.sku]||0;t+=q*+x.dataset.price;n+=q});const T=document.getElementById('cartT');if(T){T.textContent=eur(t);document.getElementById('cartN').textContent=n+(n>1?' bouteilles':' bouteille');document.getElementById('cartBar').classList.toggle('show',n>0)}})});
-</script>
-<script src="../../_v4/pme.js?v=6"></script>
+<body>
+<div class="stage" aria-hidden="true"><picture><source media="(max-width:760px)" srcset="fond-m.jpg"><img class="po" src="fond.jpg" alt=""></picture><canvas id="c"></canvas></div>
+<header class="t"><a class="lo" href="#">Terrebrune</a>
+<nav><a href="#chai" data-en="The cellar">Le chai</a><a href="#boutique" data-en="Our wines">Nos vins</a><a href="#table" data-en="The restaurant">La Table</a></nav>
+<div class="lang"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+<a class="btn" href="#table" data-en="Visit">Venir</a></header>
+<main>
+<section class="hero" data-s><h1>Terrebrune</h1><p data-en="A Bandol estate in Ollioules. Follow the grape: from the vine to your glass, it is a short walk.">Un domaine de Bandol, à Ollioules. Suivez le raisin : de la vigne au verre, il n'y a que quelques pas.</p></section>
+<section class="st" data-s><div><h2 data-en="First, we wait">D'abord, on attend</h2><p data-en="The berries turn one by one. Scroll slowly, you will see them change colour.">Les grains tournent un par un. Descendez doucement, vous les verrez changer de couleur.</p></div></section>
+<section class="st c" id="chai" data-s><div><h2 data-en="Then it's cool inside">Puis il fait frais</h2><p data-en="The red sleeps here, in oak. Come and see it: the cellar can be visited, glass in hand.">Le rouge dort ici, sous bois. Venez le voir : le chai se visite, un verre à la main.</p><a class="btn" href="#table" data-go="cave" data-en="Visit the cellar, €12">Visiter le chai, 12 €</a></div></section>
+<section class="st d" id="boutique" data-s><div><h2 data-en="Which one shall we open?">On ouvre lequel ?</h2><div class="cu"><label><input type="radio" name="cu" value="rouge" checked><span data-en="Red">Rouge</span></label><label><input type="radio" name="cu" value="rose">Rosé</label><label><input type="radio" name="cu" value="blanc"><span data-en="White">Blanc</span></label></div><div class="bt"><b id="vn"></b><b id="vp"></b></div><p id="vt" aria-live="polite"></p><div class="ac"><button class="q" data-q="-1" aria-label="Une bouteille de moins">−</button><output id="q">0</output><button class="q" data-q="1" aria-label="Une bouteille de plus">+</button><button class="btn" id="cmd" data-en="Order">Commander</button><span id="pan" aria-live="polite"></span></div><small data-en="Sample wines and prices, to be replaced with yours.">Cuvées et prix d'exemple, à remplacer par ceux du domaine.</small></div></section>
+<section class="re" id="table" data-s><h2 data-en="Your table<br>is ready">La table<br>est mise</h2>
+<form data-ok><fieldset><legend data-en="What would you like?">Qu'est-ce qui vous ferait plaisir ?</legend><div class="op"><label><input type="radio" name="x" value="dej" checked><span><i style="font-style:normal" data-en="Lunch at La Table">Déjeuner à La Table</i></span></label><label><input type="radio" name="x" value="cave"><span><i style="font-style:normal" data-en="Cellar visit and tasting">Visite du chai et dégustation</i><b>12 €</b></span></label><label><input type="radio" name="x" value="cuv"><span><i style="font-style:normal" data-en="Guided tasting">Dégustation commentée</i><b>20 €</b></span></label></div></fieldset>
+<fieldset><legend data-en="How many?">Combien serez-vous ?</legend><div class="op h"><label><input type="radio" name="n" value="2" checked><span>2</span></label><label><input type="radio" name="n" value="4"><span>4</span></label><label><input type="radio" name="n" value="6"><span>6</span></label><label><input type="radio" name="n" value="8"><span data-en="8 or more">8 et plus</span></label></div></fieldset>
+<div class="f"><label><span>Date</span><input type="date" name="d" value="2027-06-12" required></label><label><span data-en="Time">Heure</span><select name="h"><option>10 h</option><option>11 h 30</option><option selected>12 h 30</option><option>16 h 30</option></select></label></div>
+<button class="btn" data-en="Book">Réserver</button><p class="ok" tabindex="-1" hidden data-en="It's booked. A confirmation has just been sent, with a reminder the day before.">C'est réservé. La confirmation vient de partir, un rappel suivra la veille.</p><small data-en="Sample options and prices.">Formules et tarifs d'exemple.</small></form></section>
+<section class="fin" data-s><h2 data-en="See you soon">À bientôt</h2><div class="g"><div>Domaine de Terrebrune<br>83190 Ollioules</div><div><a href="tel:+33494740130">04 94 74 01 30</a></div><div><a href="mailto:domaine@terrebrune.fr">domaine@terrebrune.fr</a></div></div></section>
+</main>
+<div class="vr" aria-hidden="true"><svg viewBox="0 0 30 52"><defs><clipPath id="gc"><path d="M6 3h18c1.6 14-1 26-9 27C7 29 4.400 17 6 3z"/></clipPath></defs><rect id="vin" x="0" y="36" width="30" height="2" fill="#a3203c" clip-path="url(#gc)"/><path d="M6 3h18c1.600 14-1 26-9 27C7 29 4.400 17 6 3zM15 30v18M7 49h16" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span id="et">La vigne</span></div>
+<div class="mq5">Maquette proposée par Erwann Laplante, développeur web à La Valette-du-Var (<a href="mailto:erwann.laplante.pro@gmail.com">erwann.laplante.pro@gmail.com</a>). Ce n'est pas le site officiel du Domaine de Terrebrune. L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</div>
+<script type="module" src="scene.js?v=1"></script>
+<script defer src="https://noyau.unicorn-geological.ts.net/api/site/n.js" data-site="nys_-nLUzW1Wdi9lLkxgmLPhL7cd"></script>
 <script src="https://accueil-ia.erwannl.workers.dev/widget.js" data-client="m-pme--domaine-de-terrebrune" data-label="Une question ?" async></script>
 </body></html>
