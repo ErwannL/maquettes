@@ -1,0 +1,9 @@
+/* Voyages par famille de métiers : compléments à voyage.css */
+.hero h1{line-height:.9}
+.st .ct{margin:22px 0 0;font:var(--fw,700) clamp(22px,1.9vw,31px)/1.2 var(--ft);display:grid;text-shadow:var(--h)}.ct li{border-top:1px solid color-mix(in srgb,var(--p) 45%,transparent);padding:11px 0}
+textarea{width:100%;min-height:76px;border:1.5px solid #1c1f2288;border-radius:4px;padding:10px 12px;background:#fff;font-weight:500;resize:vertical;display:block}
+.tu input+span{gap:9px;justify-content:flex-start;padding-left:10px;text-align:left}.tu i{width:26px;height:26px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px #0004}
+header.t .lo{overflow:hidden;text-overflow:ellipsis;padding:14px 15px;margin-left:-15px}
+@media(max-width:760px){.st .ct{margin-top:12px;font-size:20px}.ct li{padding:7px 0}}
+.st>div::before,.hero p::before{content:"";position:absolute;inset:-70px -90px -60px -60px;background:radial-gradient(closest-side,color-mix(in srgb,var(--sh) 58%,transparent),color-mix(in srgb,var(--sh) 34%,transparent) 55%,transparent);z-index:-1;pointer-events:none}
+@media(max-width:760px){header.t .lo{font-size:18px}}
